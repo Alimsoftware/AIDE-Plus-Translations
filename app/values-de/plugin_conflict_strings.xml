@@ -3,6 +3,7 @@
     <string name="plugin_conflict_summary">Einige Funktionen kollidieren mit %1$s und wurden übersprungen: %2$s</string>
     <string name="plugin_conflict_separator">", "</string>
     <string name="plugin_conflict_more">%1$s und %2$d weitere</string>
+    <string name="plugin_conflict_needs_rebuild">Dieses Plugin wurde für ein älteres AIDE+ gebaut, dessen Klassen inzwischen in anderen Paketen liegen. Installieren Sie eine neue Version oder bauen Sie es mit der aktuellen Plugin-API neu.</string>
     <string name="plugin_conflict_owner_builtin">integrierten Funktionen</string>
     <string name="plugin_conflict_section">Konflikte</string>
     <string name="plugin_conflict_import_hint">Kollidierende Einträge werden beim Laden des Plugins übersprungen. Welcher Handler einen Dateityp bearbeitet, lässt sich später unter „Dateitypen und Handler“ ändern.</string>

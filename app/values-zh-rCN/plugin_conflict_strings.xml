@@ -3,6 +3,7 @@
     <string name="plugin_conflict_summary">部分功能与 %1$s 冲突，已跳过：%2$s</string>
     <string name="plugin_conflict_separator">、</string>
     <string name="plugin_conflict_more">%1$s 等（另有 %2$d 项）</string>
+    <string name="plugin_conflict_needs_rebuild">这个插件是按旧版 AIDE+ 编译的，它用到的类已经换了包名。请安装新版本，或用当前的插件接口重新编译。</string>
     <string name="plugin_conflict_owner_builtin">内置功能</string>
     <string name="plugin_conflict_section">冲突</string>
     <string name="plugin_conflict_import_hint">冲突的项在插件加载时跳过；各类文件由谁处理，以后可在“文件类型与处理者”中更改。</string>

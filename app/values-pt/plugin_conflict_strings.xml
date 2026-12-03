@@ -3,6 +3,7 @@
     <string name="plugin_conflict_summary">Alguns recursos entram em conflito com %1$s e foram ignorados: %2$s</string>
     <string name="plugin_conflict_separator">", "</string>
     <string name="plugin_conflict_more">%1$s e mais %2$d</string>
+    <string name="plugin_conflict_needs_rebuild">Este plugin foi compilado para um AIDE+ anterior, cujas classes mudaram de pacote. Instale uma versão atualizada ou recompile-o com a API de plugins atual.</string>
     <string name="plugin_conflict_owner_builtin">recursos integrados</string>
     <string name="plugin_conflict_section">Conflitos</string>
     <string name="plugin_conflict_import_hint">Os itens em conflito são ignorados ao carregar o plugin. Qual manipulador trata cada tipo de arquivo pode ser alterado depois em “Tipos de arquivo e manipuladores”.</string>

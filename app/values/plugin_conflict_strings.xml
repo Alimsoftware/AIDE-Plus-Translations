@@ -3,6 +3,7 @@
     <string name="plugin_conflict_summary">Some features conflict with %1$s and were skipped: %2$s</string>
     <string name="plugin_conflict_separator">", "</string>
     <string name="plugin_conflict_more">%1$s and %2$d more</string>
+    <string name="plugin_conflict_needs_rebuild">This plugin was built for an earlier AIDE+, whose classes have since moved to other packages. Install an updated version, or rebuild it with the current plugin API.</string>
     <string name="plugin_conflict_owner_builtin">built-in features</string>
     <string name="plugin_conflict_section">Conflicts</string>
     <string name="plugin_conflict_import_hint">Conflicting items are skipped when the plugin loads. Which handler a file type uses can be changed later in File types and handlers.</string>
