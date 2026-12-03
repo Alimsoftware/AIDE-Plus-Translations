@@ -9,11 +9,8 @@
     <string name="module_android_resources_locale_invalid">Introduza um qualificador de idioma válido, por exemplo en, zh-rCN ou b+sr+Latn.</string>
     <string name="module_android_resources_parameters_note">Argumentos adicionais de aapt2 link. Adicione cada argumento separadamente; a opção e o valor ficam em itens distintos.</string>
     <string name="module_android_resources_ignore_note">Separe os padrões aapt com : (sem distinguir maiúsculas). ! suprime mensagens; &lt;dir&gt;/&lt;file&gt; limita o tipo; * no início/fim corresponde ao sufixo/prefixo. Uma cadeia vazia desativa a filtragem. Predefinição AGP: %1$s</string>
-    <string name="module_android_resources_default">Restaurar predefinição / não declarado</string>
     <string name="module_android_resources_empty_pattern">Cadeia vazia (sem filtragem de assets)</string>
     <string name="module_android_resources_locale_config_note">Quando ativo, res/resources.properties tem de declarar unqualifiedResLocale (por exemplo en-US).</string>
-    <string name="module_android_resources_inactive_note">Guardado apenas por compatibilidade; esta opção não tem efeito em aapt2/AIDE+.</string>
-    <string name="module_android_resources_add">Adicionar item</string>
     <string name="module_android_resources_create">Criar resources.properties</string>
     <string name="module_android_resources_open_locale">Abrir resources.properties</string>
     <string name="module_android_resources_default_locale">Idioma predefinido (BCP 47)</string>

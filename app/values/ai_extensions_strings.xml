@@ -16,7 +16,6 @@
     <string name="ai_ext_description">Description</string>
     <string name="ai_ext_body">Skill instructions (Markdown)</string>
     <string name="ai_ext_required">This field is required.</string>
-    <string name="ai_ext_loading">Loading…</string>
     <string name="ai_ext_saved">Settings saved</string>
     <string name="ai_ext_failed">Operation failed</string>
     <string name="ai_ext_error">Could not complete the operation: %1$s</string>
@@ -28,11 +27,9 @@
     <string name="ai_ext_install_link">Install from a link</string>
     <string name="ai_ext_install_local">Install from a local path</string>
     <string name="ai_ext_new_skill">Create skill</string>
-    <string name="ai_ext_skills_empty">No skills found. Put project skills in .aide/skills/&lt;name&gt;/SKILL.md, or install a global skill here. Tap the description to read; long-press a global skill to uninstall.</string>
     <string name="ai_ext_uninstall">Uninstall skill</string>
     <string name="ai_ext_remove_named">Delete %1$s?</string>
     <string name="ai_ext_replace_named">Replace the existing profile %1$s?</string>
-    <string name="ai_ext_delete_failed">The entry could not be deleted.</string>
     <string name="ai_ext_file_large">The file is too large to preview.</string>
     <string name="ai_ext_installed">Installed skill: %1$s</string>
     <string name="ai_ext_install_warning">Only install skills you trust. An installed skill with the same name will be replaced.</string>
@@ -53,7 +50,6 @@
     <string name="ai_ext_fetch_tools">Fetch tools</string>
     <string name="ai_ext_tools">Tools</string>
     <string name="ai_ext_tools_empty">No cached tools. Fetch tools from the service first.</string>
-    <string name="ai_ext_read_only_tool">Read-only</string>
     <string name="ai_ext_mutating_tool">May make changes</string>
     <string name="ai_ext_item_changed">This entry was removed or changed. Refresh and try again.</string>
     <string name="ai_ext_add_agent">Add agent</string>
@@ -72,8 +68,6 @@
     <string name="ai_ext_read_only">Read-only mode (block all modifying tools)</string>
     <string name="ai_ext_auto">Do not ask before making changes</string>
     <string name="ai_ext_security_hint">Read-only mode takes priority over tool overrides. The automatic-changes switch affects defaults only; explicit confirmation remains in force. Changes apply to the next message.</string>
-    <string name="ai_ext_default_mutating">Default: confirm (or automatic when automatic changes are enabled)</string>
-    <string name="ai_ext_default_read">Default: automatic (read-only tool)</string>
     <string name="ai_ext_default">Default</string>
     <string name="ai_ext_mode_auto">Automatic</string>
     <string name="ai_ext_mode_confirm">Confirm every time</string>
@@ -89,8 +83,6 @@
     <string name="ai_ext_code_block">Code block %1$d</string>
     <string name="ai_ext_todos">Task list</string>
     <string name="ai_ext_todo_progress">Tasks %1$d/%2$d</string>
-    <string name="ai_ext_todo_current">Tasks %1$d/%2$d · Working on: %3$s</string>
-    <string name="ai_ext_installed_view">Installed</string>
     <string name="ai_ext_discover">Discover</string>
     <string name="ai_ext_backups">Restore from backup</string>
     <string name="ai_ext_check_updates">Check for updates</string>
@@ -99,7 +91,6 @@
     <string name="ai_ext_updates">Updates available</string>
     <string name="ai_ext_all_sources">All sources</string>
     <string name="ai_ext_local">Local</string>
-    <string name="ai_ext_select_named">Select %1$s</string>
     <string name="ai_ext_batch">Batch actions</string>
     <string name="ai_ext_details">Details</string>
     <string name="ai_ext_update">Update</string>
@@ -171,9 +162,6 @@
     <string name="ai_ext_skill_count">Skills: %1$d</string>
     <string name="ai_ext_original_text">Original text</string>
     <string name="ai_ext_translation_named">Translation: %1$s</string>
-    <string name="ai_ext_toggle_named">Enable or disable %1$s</string>
-    <string name="ai_ext_selection">Selection</string>
-    <string name="ai_ext_selection_named">%1$s: %2$s</string>
     <string name="ai_ext_filter">Status</string>
     <string name="ai_ext_restore_target">Restore to</string>
     <string name="ai_ext_transport">Transport</string>
@@ -198,4 +186,13 @@
     <string name="ai_ext_effective_policy">Effective policy: %1$s</string>
     <string name="ai_ext_policy_pending">Save on the Security page to apply these choices to the next message. Read-only mode takes priority over overrides.</string>
     <string name="ai_ext_policy_applied">Policy changes here are saved immediately and apply to the next message. Read-only mode takes priority over overrides.</string>
+    <string name="ai_ext_batch_mode">Set permission for selected</string>
+    <string name="ai_ext_batch_enable">Enable selected</string>
+    <string name="ai_ext_batch_disable">Disable selected</string>
+    <string name="ai_ext_batch_delete">Delete selected</string>
+    <string name="ai_ext_select_shown">Select everything shown</string>
+    <string name="ai_ext_select_group">Select this group: %1$s</string>
+    <string name="ai_ext_batch_done">Changed: %1$d</string>
+    <string name="ai_ext_batch_auto_confirm">Selected tools that normally ask first: %1$d. They can change files, run commands or reach outside services, and will run without asking.</string>
+    <string name="ai_ext_batch_delete_servers">Delete the selected servers (%1$d)?</string>
 </resources>

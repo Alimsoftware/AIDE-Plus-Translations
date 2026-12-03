@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="quick_bar_title">Schnellleiste</string>
+    <string name="quick_bar_subtitle">Zum Sortieren ziehen · + oder − zum Hinzufügen oder Entfernen</string>
+    <string name="quick_bar_collapse">Schnellleiste einklappen</string>
+    <string name="quick_bar_expand">Schnellleiste anzeigen</string>
+    <string name="quick_bar_customize">Schnellleiste anpassen</string>
+    <string name="quick_bar_restore_defaults">Standard wiederherstellen</string>
+    <string name="quick_bar_search_hint">Aktionen suchen</string>
+    <string name="quick_bar_section_shown">In der Leiste</string>
+    <string name="quick_bar_section_common">Häufige Aktionen</string>
+    <string name="quick_bar_section_menu">Weitere Menüeinträge</string>
+    <string name="quick_bar_empty">Die Leiste ist leer. Füge unten Aktionen hinzu.</string>
+    <string name="quick_bar_no_match">Keine passenden Aktionen</string>
+    <string name="quick_bar_drag">„%1$s“ verschieben</string>
+    <string name="quick_bar_remove">„%1$s“ entfernen</string>
+    <string name="quick_bar_add">„%1$s“ hinzufügen</string>
+    <string name="quick_bar_goto_definition">Zur Definition springen</string>
+    <string name="quick_bar_expand_selection">Auswahl erweitern</string>
+    <string name="st_cat_quick_bar">Schnellleiste</string>
+    <string name="editor_quick_bar_title">Schnellleiste anzeigen</string>
+    <string name="editor_quick_bar_summary">Eine Zeile häufiger Aktionen unter der Titelleiste. Mit dem Pfeil rechts einklappen, mit der letzten Schaltfläche anpassen.</string>
+    <string name="editor_quick_bar_hide_menu_title">Leistenaktionen im Menü ausblenden</string>
+    <string name="editor_quick_bar_hide_menu_summary">Aktionen in der Schnellleiste erscheinen nicht mehr im Überlaufmenü. Schaltflächen der Titelleiste bleiben unverändert.</string>
+    <string name="quick_bar_wrap_title">In weitere Zeilen umbrechen</string>
+    <string name="quick_bar_wrap_summary">Aus: eine Zeile, den Rest seitlich wischen. Ein: Aktionen, die nicht passen, kommen in die nächste Zeile.</string>
+</resources>

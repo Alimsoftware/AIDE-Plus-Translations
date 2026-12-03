@@ -13,7 +13,7 @@
     <string name="vc_edit">Eintrag bearbeiten</string>
     <string name="vc_alias">Alias</string>
     <string name="vc_toml_value">TOML-Wert</string>
-    <string name="vc_edit_note">Der ursprüngliche TOML-Wert erhält komplexe Versionsbedingungen. Eine leere direkte Version kann aus einer BOM stammen. Änderungen bleiben bis zum Speichern der Datei ein Entwurf.</string>
+    <string name="vc_edit_note">Der ursprüngliche TOML-Wert erhält komplexe Versionsbedingungen. Eine leere direkte Version kann aus einer BOM stammen. Änderungen bleiben bis zum Speichern der Datei ein Entwurf. Beim Umbenennen eines Alias werden version.ref und Bundles mit angepasst; Gradle-Skripte, die ihn verwenden, werden beim Speichern zur Bestätigung aufgelistet.</string>
     <string name="vc_module">Modul (group:name)</string>
     <string name="vc_version_mode">Versionsmodus</string>
     <string name="vc_raw_mode">Ursprünglichen TOML-Wert verwenden</string>
@@ -29,9 +29,6 @@
     <string name="vc_saving">Wird gespeichert…</string>
     <string name="vc_saved">Katalog gespeichert; Projekt und Dateibrowser aktualisiert.</string>
     <string name="vc_conflict">Die Datei wurde außerhalb dieses Fensters geändert. Vor dem Speichern neu laden; der Entwurf wurde nicht geschrieben.</string>
-    <string name="vc_conflict_path">Externe Änderung · %1$s</string>
-    <string name="vc_unsaved_path">Ungespeicherter Entwurf · %1$s</string>
-    <string name="vc_path">Datei · %1$s</string>
     <string name="vc_error">Katalog kann nicht gelesen oder gespeichert werden: %1$s</string>
     <string name="vc_reload">Neu laden</string>
     <string name="vc_reload_confirm">Datei neu laden und aktuellen Entwurf verwerfen?</string>
@@ -57,4 +54,8 @@
     <string name="vc_file_hint">Zeigt lokale TOML-Dateien im gradle-Ordner und wörtliche from(files(...))-Importe aus settings. Dynamische oder veröffentlichte Kataloge werden nicht ausgewertet. Die Dateibearbeitung registriert keinen Katalog und ergänzt keine eigenen Accessors im Abhängigkeitsprüfer. Langes Drücken zeigt den vollständigen Pfad.</string>
     <plurals name="vc_entry_count"><item quantity="one">%1$d Eintrag</item><item quantity="other">%1$d Einträge</item></plurals>
     <plurals name="vc_members"><item quantity="one">%1$d Bibliothek</item><item quantity="other">%1$d Bibliotheken</item></plurals>
+    <string name="vc_references">Verweise aktualisieren</string>
+    <string name="vc_references_message">Diese Dateien verwenden die umbenannten Aliasse. Die Zahl gibt an, wie viele Verweise geändert werden.</string>
+    <string name="vc_references_update">Speichern und anpassen</string>
+    <string name="vc_references_skip">Nur Katalog speichern</string>
 </resources>

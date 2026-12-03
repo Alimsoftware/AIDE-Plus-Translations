@@ -49,16 +49,4 @@
     <string name="logcat_ui_rule_level">Linha %1$d: nível desconhecido %2$s</string>
     <string name="logcat_ui_rule_field">Linha %1$d: campo desconhecido %2$s</string>
     <string name="logcat_ui_rule_quote">Linha %1$d: aspas não fechadas</string>
-    <string-array name="logcat_ui_level_names">
-        <item>V · Detalhado (todos)</item>
-        <item>D · Depuração</item>
-        <item>I · Informação</item>
-        <item>W · Aviso</item>
-        <item>E · Erro</item>
-        <item>F · Fatal</item>
-    </string-array>
-    <plurals name="logcat_ui_copied">
-        <item quantity="one">%1$d linha copiada</item>
-        <item quantity="other">%1$d linhas copiadas</item>
-    </plurals>
 </resources>

@@ -9,7 +9,7 @@
     <string name="ai_mode_accept_edits_summary">File edits apply without asking; commands and builds still ask.</string>
     <string name="ai_mode_full_auto">Full auto</string>
     <string name="ai_mode_full_auto_summary">Edits and commands run without asking, except tools you set to confirm or block.</string>
-    <string name="ai_mode_note">Per-tool confirm and block settings stay in Extensions › Tools and safety.</string>
+    <string name="ai_mode_note">Per-tool confirm and block settings are in Manage › Extensions and safety › Safety.</string>
     <string name="ai_model_picker_title">Model</string>
     <string name="ai_model_current">Current: %1$s</string>
     <string name="ai_model_unset">Not set</string>
@@ -24,7 +24,6 @@
     <string name="ai_model_settings">Model settings</string>
     <string name="ai_model_applied">Switched to %1$s</string>
     <string name="ai_choice_title">Your choice</string>
-    <string name="ai_choice_answered">Answered</string>
     <string name="ai_choice_skipped">Not answered</string>
     <string name="ai_choice_submit">Send answer</string>
     <string name="ai_choice_skip">Skip</string>
@@ -45,9 +44,6 @@
     <string name="ai_plan_keep_planning">Not approved · still planning</string>
     <string name="ai_approve_deny_confirm">Send decline</string>
     <string name="ai_approve_reason_hint">Why not? (optional, goes to the assistant)</string>
-    <string name="ai_approve_allowed">Allowed %1$s</string>
-    <string name="ai_approve_denied">Declined %1$s</string>
-    <string name="ai_approve_denied_reason">Declined %1$s: %2$s</string>
     <string name="ai_changes_title">File changes</string>
     <plurals name="ai_changes_files">
         <item quantity="one">%1$d file changed</item>
@@ -84,13 +80,8 @@
     </plurals>
     <string name="ai_rewind_summarize">Summarize up to here</string>
     <string name="ai_rewind_summarize_message">Everything before this message is replaced by a summary; this message and the ones after it stay as they are.</string>
-    <string name="ai_queued_queue">Queue message</string>
     <string name="ai_queued_added">Queued — it goes out when this turn ends</string>
-    <string name="ai_queued_send">Send now</string>
     <string name="ai_queued_waiting">Wait for the current turn to finish.</string>
-    <string name="ai_queued_one">Queued: %1$s</string>
-    <string name="ai_queued_many">%1$d queued: %2$s</string>
-    <string name="ai_attach_title">Attach</string>
     <string name="ai_attach_image">Image from the gallery</string>
     <string name="ai_attach_camera">Take a photo</string>
     <string name="ai_attach_document">Document (PDF, text)</string>
@@ -106,7 +97,6 @@
     <string name="ai_attach_reading">Reading…</string>
     <string name="ai_attach_gone">This attachment is no longer on the device, so it cannot be sent again.</string>
     <string name="ai_attach_document_info">%1$s · %2$d KB. The assistant receives the file itself if the endpoint accepts documents.</string>
-    <string name="ai_attach_unsupported">This endpoint does not accept documents. The assistant is told that one was attached.</string>
     <string name="ai_usage_title">Usage and cost</string>
     <string name="ai_usage_total">About %1$s this conversation</string>
     <string name="ai_usage_tokens">%1$d requests · %2$d tokens in · %3$d out</string>
@@ -155,17 +145,6 @@
     <string name="ai_checkpoint_failed">Could not commit: %1$s</string>
     <string name="ai_checkpoint_no_git">This project is not a Git repository.</string>
     <string name="ai_agent_api_gemini">Gemini (Google native)</string>
-    <string name="ai_tool_verb_read">Read · %1$s</string>
-    <string name="ai_tool_verb_edit">Edit · %1$s</string>
-    <string name="ai_tool_verb_delete">Delete · %1$s</string>
-    <string name="ai_tool_verb_search">Search · %1$s</string>
-    <string name="ai_tool_verb_run">Run · %1$s</string>
-    <string name="ai_tool_verb_build">Build · %1$s</string>
-    <string name="ai_tool_verb_diagnose">Check · %1$s</string>
-    <string name="ai_tool_verb_plan">Plan · %1$s</string>
-    <string name="ai_tool_verb_agent">Subagent · %1$s</string>
-    <string name="ai_tool_verb_other">%1$s</string>
-    <string name="ai_reasoning_seconds">%1$d s</string>
     <string name="ai_voice_input">Dictate</string>
     <string name="ai_voice_prompt">Say what you want changed</string>
     <string name="ai_voice_unavailable">No speech recognition on this device.</string>

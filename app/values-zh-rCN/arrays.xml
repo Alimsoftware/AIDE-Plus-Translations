@@ -23,4 +23,8 @@
         <item>原始名称 + 本地化标签（TextView · 文本视图）</item>
         <item>本地化标签（文本视图）</item>
     </string-array>
+    <string-array name="cpp_language_server_entries">
+        <item>clangd（默认，使用已安装的 NDK）</item>
+        <item>clice（需安装，后台索引 + clang-tidy）</item>
+    </string-array>
 </resources>

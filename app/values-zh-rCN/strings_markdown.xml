@@ -5,4 +5,5 @@
     <string name="markdown_alert_important">重要</string>
     <string name="markdown_alert_warning">警告</string>
     <string name="markdown_alert_caution">小心</string>
+    <string name="markdown_mermaid_needs_plugin">思维导图与架构图需要安装“Mermaid 完整版”插件，下面显示原文。</string>
 </resources>

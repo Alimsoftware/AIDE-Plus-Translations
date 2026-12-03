@@ -5,4 +5,5 @@
     <string name="markdown_alert_important">Wichtig</string>
     <string name="markdown_alert_warning">Warnung</string>
     <string name="markdown_alert_caution">Vorsicht</string>
+    <string name="markdown_mermaid_needs_plugin">Mindmaps und Architekturdiagramme benötigen das Plugin „Mermaid (vollständig)“. Darunter steht der Quelltext.</string>
 </resources>

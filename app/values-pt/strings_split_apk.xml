@@ -29,7 +29,6 @@
     <string name="split_apk_merge">Juntar e assinar</string>
     <string name="split_apk_merging">A juntar…</string>
     <string name="split_apk_signing_progress">A assinar…</string>
-    <string name="split_apk_done">APK juntado</string>
     <string name="split_apk_done_detail">%1$s · assinado com %2$s</string>
     <string name="split_apk_install">Instalar</string>
     <string name="split_apk_removed">Removido ao juntar</string>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="course_plugin_name">Interaktive Kurse</string>
+    <string name="course_plugin_description">Programmierkurse Schritt für Schritt für Java, JavaScript, Webseiten und Android – mit Codeprüfung, Tipps und gespeichertem Fortschritt.</string>
+    <string name="course_plugin_unavailable">Kurse sind nicht verfügbar. Aktiviere das Plugin „Interaktive Kurse“ auf der Plugin-Seite.</string>
+    <string name="course_list_title">Lernen</string>
+    <string name="course_loading">Kurse werden geladen…</string>
+    <string name="course_continue_title">Weitermachen</string>
+    <string name="course_continue_summary">%1$s · Schritt %2$d von %3$d</string>
+    <string name="course_empty">Keine Kurse</string>
+    <string name="course_load_error">Einige Kursdateien konnten nicht gelesen werden: %1$s</string>
+    <string name="course_samples_only">Beispiele: %1$d</string>
+    <string name="course_lessons_done">Abgeschlossene Lektionen: %1$d/%2$d</string>
+    <string name="course_menu_sound">Töne</string>
+    <string name="course_menu_voice">Vorlesen</string>
+    <string name="course_section_lessons">Lektionen</string>
+    <string name="course_section_samples">Beispielprojekte</string>
+    <string name="course_section_code">Eigener Code</string>
+    <string name="course_new_project">Neues Projekt</string>
+    <string name="course_new_project_summary">Beginne ein eigenes Projekt mit einer Vorlage.</string>
+    <string name="course_lesson_title">%1$d. %2$s</string>
+    <string name="course_lesson_step">%1$d/%2$d</string>
+    <string name="course_lesson_minutes">%1$d Min.</string>
+    <string name="course_lesson_new">Neu</string>
+    <string name="course_lesson_details">Übungen: %1$d · Etwa %2$d Min.</string>
+    <string name="course_lesson_start">Starten</string>
+    <string name="course_lesson_error">Diese Lektion konnte nicht geöffnet werden: %1$s</string>
+    <string name="course_sample_opening">Beispiel wird geöffnet…</string>
+    <string name="course_samples_download_message">Beispielprojekte sind nicht in der App enthalten. Das Beispielarchiv wird einmal heruntergeladen (%1$s), danach lassen sich alle Beispiele offline öffnen. Lektionen und Codeprüfungen funktionieren auch ohne.</string>
+    <string name="course_samples_download">Herunterladen</string>
+    <string name="course_samples_choose_file">Datei auswählen</string>
+    <string name="course_samples_downloading">Beispiele werden heruntergeladen</string>
+    <string name="course_samples_importing">Datei wird geprüft</string>
+    <string name="course_samples_progress">%1$s von %2$s</string>
+    <string name="course_samples_failed">Beispiele nicht verfügbar</string>
+    <string name="course_samples_mismatch">Diese Datei ist nicht das Beispielarchiv oder sie ist beschädigt. Bitte erneut herunterladen.</string>
+    <string name="course_skip_title">Kommst du hier nicht weiter?</string>
+    <string name="course_skip_message">Du kannst zu „%1$s“ springen und später zurückkommen.</string>
+    <string name="course_skip_keep">Weiter üben</string>
+    <string name="course_source_builtin">Integrierte Kurse</string>
+    <string name="course_source_plugin_note">Aus dem Plugin „%1$s“ · Version %2$s</string>
+    <string name="course_pack_removed">Das Plugin, das „%1$s“ bereitstellt, wurde deaktiviert oder entfernt. Das Lektionsprojekt bleibt als normales Projekt geöffnet, dein Fortschritt bleibt erhalten.</string>
+    <string name="course_exit">Kurs verlassen</string>
+    <string name="course_exited">Kurs verlassen. Dein Fortschritt bleibt erhalten.</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="fix_msg_imports">Fix imports</string>
+    <string name="fix_msg_add_import">Add \'import %1$s\'</string>
+    <string name="fix_msg_insert_cast">Insert cast</string>
+    <string name="fix_msg_insert_break">Insert break statement</string>
+    <string name="fix_msg_insert_return">Insert return statement</string>
+    <string name="fix_msg_insert">Insert \'%1$s\'</string>
+    <string name="fix_msg_delete">Delete</string>
+    <string name="fix_msg_delete_catch">Delete catch clause</string>
+    <string name="fix_msg_replace">Replace with \'%1$s\'</string>
+    <string name="fix_msg_implement">Implement all abstract methods</string>
+    <string name="fix_msg_generify">Generify the whole project</string>
+    <string name="fix_msg_field">Create field \'%1$s\'</string>
+    <string name="fix_msg_field_in_class">Create field \'%1$s\' in class \'%2$s\'</string>
+    <string name="fix_msg_field_in_interface">Create field \'%1$s\' in interface \'%2$s\'</string>
+    <string name="fix_msg_variable">Create variable \'%1$s\'</string>
+    <string name="fix_msg_parameter">Create parameter \'%1$s\'</string>
+    <string name="fix_msg_method">Create method \'%1$s\'</string>
+    <string name="fix_msg_method_in_class">Create method \'%1$s\' in class \'%2$s\'</string>
+    <string name="fix_msg_method_in_interface">Create method \'%1$s\' in interface \'%2$s\'</string>
+    <string name="fix_msg_class">Create class %1$s in %2$s</string>
+    <string name="fix_msg_try_catch">Surround with try/catch</string>
+    <string name="fix_msg_throws">Add to throws clause</string>
+    <string name="fix_msg_initialize">Initialize variable</string>
+    <string name="fix_msg_remove_cast">Remove cast</string>
+    <string name="fix_msg_final">Make final</string>
+    <string name="fix_msg_quotes">Surround with quotes</string>
+</resources>

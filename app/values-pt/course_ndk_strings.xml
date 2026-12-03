@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="course_ndk_title">Desenvolvimento Android NDK</string>
+    <string name="course_ndk_code_section">Crie seus próprios apps Android com C/C++</string>
+    <string name="course_ndk_code_template">Comece com este modelo de projeto vazio para criar seu próprio programa.</string>
+    <string name="course_ndk_explore_section">Explore apps de exemplo para Android que usam o Native Development Kit e C/C++</string>
+    <string name="course_ndk_san_angeles_description">Explore o app de demonstração de animação 3D em OpenGL escrito em C/C++.</string>
+    <string name="course_ndk_native_audio_title">Áudio nativo</string>
+    <string name="course_ndk_native_audio_description">Explore este app de exemplo de áudio nativo, que toca sons com OpenSL ES a partir de código nativo.</string>
+</resources>

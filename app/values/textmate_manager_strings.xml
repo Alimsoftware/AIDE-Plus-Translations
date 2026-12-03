@@ -23,9 +23,6 @@
     <string name="tm_replace_import">Replace and import</string>
     <string name="tm_conflicts">The existing grammar scope or selected file mappings will be replaced. Other settings and built-in assets are kept.</string>
     <string name="tm_missing">Missing local includes: %1$s. They will not be downloaded.</string>
-    <string name="tm_enabled">Enabled</string>
-    <string name="tm_disabled">Disabled</string>
-    <string name="tm_empty">No matching entries</string>
     <string name="tm_details">Details</string>
     <string name="tm_remove">Uninstall external grammar</string>
     <string name="tm_restore">Restore built-in grammar</string>

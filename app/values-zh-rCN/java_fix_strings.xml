@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="java_fix_import">导入 %1$s</string>
+    <string name="java_fix_change_import">将导入改为 %1$s</string>
+    <string name="java_fix_remove_import">删除导入</string>
+    <string name="java_fix_add_throws">在方法上声明 throws %1$s</string>
+    <string name="java_fix_surround_try">用 try/catch 包围（%1$s）</string>
+    <string name="java_fix_implement_method">实现 %1$s</string>
+    <string name="java_fix_implement_all">实现全部 %1$s 个抽象方法</string>
+    <string name="java_fix_make_abstract">将 %1$s 改为抽象类</string>
+    <string name="java_fix_add_return">添加 return %1$s;</string>
+    <string name="java_fix_change_return_type">将返回类型改为 %1$s</string>
+    <string name="java_fix_add_cast">强制转换为 %1$s</string>
+    <string name="java_fix_change_type">将 %1$s 的类型改为 %2$s</string>
+    <string name="java_fix_create_method">创建方法 %1$s</string>
+    <string name="java_fix_create_local">创建局部变量 %1$s</string>
+    <string name="java_fix_create_field">创建字段 %1$s</string>
+    <string name="java_fix_rename">改为 %1$s</string>
+    <string name="java_fix_initialize">初始化 %1$s</string>
+    <string name="java_fix_insert">插入 %1$s</string>
+    <string name="java_fix_delete_token">删除 %1$s</string>
+    <string name="java_fix_replace_token">替换为 %1$s</string>
+    <string name="java_fix_add_override">添加 @Override</string>
+    <string name="java_fix_remove_override">删除 @Override</string>
+    <string name="java_fix_remove_final">去掉 %1$s 的 final</string>
+    <string name="java_fix_make_static">将 %1$s 改为 static</string>
+    <string name="java_fix_remove_private">去掉 %1$s 的 private</string>
+    <string name="java_fix_remove_cast">删除多余的类型转换</string>
+    <string name="java_fix_add_cases">补全缺少的 case</string>
+    <string name="java_fix_add_default">添加 default 分支</string>
+    <string name="java_fix_change_package">将包名改为 %1$s</string>
+    <string name="java_fix_rename_type">将类型重命名为 %1$s</string>
+    <string name="java_fix_add_void">添加返回类型 void</string>
+    <string name="java_fix_add_body">添加方法体</string>
+    <string name="java_fix_remove_value">删除返回值</string>
+    <string name="java_fix_remove_declaration">删除 %1$s</string>
+    <string name="java_fix_remove_unreachable">删除无法执行到的代码</string>
+    <string name="java_fix_add_serial_version">添加 serialVersionUID</string>
+</resources>

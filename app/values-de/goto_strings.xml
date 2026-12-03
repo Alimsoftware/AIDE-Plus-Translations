@@ -27,5 +27,5 @@
     <string name="goto_section_recent">Zuletzt</string>
     <string name="goto_clear_recent">Leeren</string>
     <string name="goto_tip">Name:Zeile öffnet eine Datei an einer Zeile, :Zeile springt in dieser Datei. Klasse oder Member lange drücken für die Dokumentation.</string>
-    <string name="goto_current_unavailable">Die aktuelle Datei ist keine Java- oder Kotlin-Datei oder enthält keine auflistbaren Deklarationen.</string>
+    <string name="goto_current_unavailable">Die aktuelle Datei enthält keine auflistbaren Deklarationen.</string>
 </resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="run_target_not_in_project">This file isn\'t part of the open project\'s sources, so it can\'t be run</string>
+    <string name="run_target_not_ready">The project is still loading. Try again in a moment</string>
+    <string name="run_target_downloading">Dependencies are being downloaded. Run again when the download finishes</string>
+    <string name="run_target_switch_title">Switch module?</string>
+    <string name="run_target_switch_message">This file belongs to module “%1$s”, which the open module “%2$s” doesn\'t depend on, so it isn\'t compiled with it. Open “%1$s” and run it there?</string>
+    <string name="run_target_switch_run">Switch and run</string>
+    <string name="run_java_dex_missing">Nothing to run: %1$s was not found. Build the project again.</string>
+    <string name="run_java_copy_failed">Couldn\'t prepare the program: %1$s</string>
+    <string name="run_java_class_missing">Class %1$s is not in the build output. Check that its file is in a source folder of the open project, then rebuild.</string>
+    <string name="run_java_main_missing">Class %1$s has no main method that can be run.</string>
+    <string name="run_java_constructor_missing">Class %1$s has an instance main method but no non-private constructor without parameters.</string>
+    <string name="run_java_abstract_class">Class %1$s is abstract, so its instance main method can\'t be run.</string>
+    <string name="run_java_arguments">Program arguments</string>
+    <string name="run_java_arguments_hint">Separated by spaces, quotes keep spaces</string>
+    <string name="run_java_arguments_save">Save</string>
+    <string name="run_java_again">Run again</string>
+</resources>

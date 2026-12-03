@@ -25,7 +25,6 @@
     <string name="compose_preview_compile_failed">A compilação falhou; a última pré-visualização que funcionava foi mantida. Toque num erro para ir à linha.</string>
     <string name="compose_preview_needs_full_build">%1$s mudou depois da última compilação. Recursos, manifesto ou dependências da pré-visualização podem estar desatualizados; compile o projeto.</string>
     <string name="compose_preview_incremental_unavailable">Não foi possível compilar a pré-visualização (%1$s); mostrando a última compilação.</string>
-    <string name="compose_preview_need_compiler">ative o ECJ e a compilação Kotlin nas configurações</string>
     <string name="compose_preview_not_in_module">o arquivo não está numa pasta de código de um módulo</string>
     <string name="compose_preview_engine_unavailable">o serviço de análise de código não está conectado</string>
 </resources>

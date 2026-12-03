@@ -58,9 +58,6 @@
     <string name="logcat_shizuku_start_failed">Não foi possível iniciar o serviço de registros do Shizuku: %1$s</string>
     <string name="logcat_shizuku_read_failed">Não foi possível ler os registros do Shizuku: %1$s</string>
     <string name="logcat_process_exited">Processo de registros terminado (estado %1$d)</string>
-    <string name="file_log_overlay_close">Fechar janela flutuante</string>
-    <string name="file_log_overlay_open">Abrir janela flutuante</string>
-    <string name="file_log_overlay_path">Alterar o caminho do arquivo de registros flutuante</string>
     <string name="git_commit_action">Criar commit…</string>
     <string name="git_discard_action">Descartar…</string>
     <string name="trainer_show_errors">Mostrar erros</string>
@@ -94,7 +91,6 @@
     <string name="api_deprecated">Obsoleto na API %1$d</string>
     <string name="api_removed">Removido na API %1$d</string>
     <string name="completion_view_docs">Ver documentação</string>
-    <string name="kotlin_no_fix">Não há correções Kotlin disponíveis na linha atual</string>
     <string name="logs_compressing">Comprimindo registros</string>
     <string name="app_main_activity_missing">O aplicativo foi instalada, mas a Activity principal não foi encontrada</string>
     <string name="app_install_failed">Falha na instalação</string>
@@ -117,10 +113,6 @@
     <string name="crash_share">Compartilhar</string>
     <string name="crash_share_image">Compartilhar imagem</string>
     <string name="crash_logs_saved">Registros de falhas salvos em %1$s</string>
-    <string name="log_inject_title">Injetar ferramentas de registro</string>
-    <string name="log_inject_done">Ferramentas de registro injetadas</string>
-    <string name="log_inject_failed">Falha na injeção</string>
-    <string name="log_inject_error">Falha na injeção: %1$s</string>
     <string name="errors_filter_errors">Erros</string>
     <string name="errors_filter_warnings">Avisos</string>
     <string name="errors_filter_all">Todos</string>
@@ -129,7 +121,6 @@
     <string name="module_kotlin_plugins_note">Escrever declarações padrão de plugins Gradle (plugins { id … }) para manter a compilação consistente entre Gradle e AIDE+; ativar Parcelize ou kotlinx.serialization também adiciona as dependências de execução necessárias</string>
     <string name="permission_notifications_required">Para usar o serviço em primeiro plano, conceda a permissão de notificações a %1$s. Toque em OK para abrir as Configurações, selecione %1$s e ative a permissão.</string>
     <string name="permission_all_files_required">Para acessar os arquivos do dispositivo, conceda o acesso a todos os arquivos a %1$s. Toque em OK para abrir as Configurações, selecione %1$s e ative o acesso.</string>
-    <string name="log_inject_message">Injetar ferramentas de registro no projeto atual.\n\nApós a injeção, verifique settings.gradle e build.gradle do módulo principal.\n\nUm módulo de biblioteca chamado liblog é extraído para a raiz do projeto. Certifique-se de que não existe um módulo com esse nome antes de gerá-lo, para evitar falhas no empacotamento.</string>
     <plurals name="module_dependencies_count">
         <item quantity="one">%1$d dependência · pressione sem soltar para selecionar várias</item>
         <item quantity="other">%1$d dependências · pressione sem soltar para selecionar várias</item>
@@ -203,10 +194,6 @@
     </plurals>
     <string name="build_errors_listed">%1$s (primeiros %2$d exibidos)</string>
     <string name="build_aapt2_phase">AAPT2: compilar e conectar recursos</string>
-    <string name="file_log_debug">Depuração (D)</string>
-    <string name="file_log_warning">Aviso (W)</string>
-    <string name="file_log_error">Erro (E)</string>
-    <string name="file_log_info">Informação (I)</string>
     <string name="project_library_added">Biblioteca adicionada</string>
     <string-array name="maven_query_modes">
         <item>Pesquisa aproximada</item>
@@ -243,22 +230,6 @@
     <string name="files_create_class">Criar classe</string>
     <string name="java_main_method_missing">Este projeto não contém um método main para executar!</string>
     <string name="build_error_clip_title">Erro de compilação do AIDE</string>
-    <string name="ndk_project_native_code">Este projeto contém código nativo.</string>
     <string name="ndk_native_development">Desenvolvimento nativo (C/C++)</string>
-    <string name="ndk_install_binaries">Instalar binários para código nativo (C/C++)</string>
-    <string name="ndk_binaries_outdated">O pacote AIDE NDK Binaries está desatualizado</string>
-    <string name="ndk_support_outdated">O pacote NDK Support está desatualizado</string>
-    <string name="ndk_aide_outdated">O AIDE está desatualizado</string>
-    <string name="ndk_install_support">Instalar suporte para código nativo (C/C++)</string>
-    <string name="ndk_download_support">Baixar suporte para código nativo (C/C++)</string>
-    <string name="ndk_insufficient_space">Parece não haver espaço suficiente no armazenamento interno. São necessários pelo menos 200 MB. Continuar mesmo assim?</string>
-    <string name="ndk_install_urls">%1$s\n\nInstale através de um destes URLs:\n%2$s\n\n%3$s</string>
-    <string name="ndk_x86_unsupported">%1$s\n\nO desenvolvimento nativo não é suportado em dispositivos x86 com Android 10 ou posterior.</string>
-    <string name="ndk_binaries_download_prompt">%1$s\n\nInstale AIDE NDK Binaries (para Android 10+) e AIDE NDK Support para compilar aplicativos em C ou C++. Baixar AIDE NDK Binaries (para Android 10+) agora?</string>
-    <string name="ndk_binaries_update_prompt">%1$s\n\nAIDE NDK Binaries (para Android 10+) está desatualizado. Abrir a Play Store para atualizar?</string>
-    <string name="ndk_support_update_prompt">%1$s\n\nAIDE NDK Support está desatualizado. Abrir a Play Store para atualizar?</string>
-    <string name="ndk_aide_update_prompt">%1$s\n\nA sua versão do AIDE está desatualizada e não suporta o pacote AIDE NDK Support atualizado. Abrir a Play Store para atualizar?</string>
-    <string name="ndk_support_incomplete_prompt">%1$s\n\nAIDE NDK Support não está totalmente instalado. Abrir para baixar o arquivo de expansão?</string>
-    <string name="ndk_support_download_prompt">%1$s\n\nO suporte para código nativo permite compilar aplicativos em C ou C++ e ocupa cerca de 750 MB no armazenamento interno após a instalação. Baixar o pacote agora?</string>
     <string name="terminal_show">Mostrar terminal</string>
 </resources>

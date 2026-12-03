@@ -9,4 +9,19 @@
     <string name="signing_settings_failed">Could not create or select the keystore. Check the path, storage access and certificate details.</string>
     <string name="signing_settings_backup">Keep a secure backup of this keystore and its password. Losing them may prevent future app updates.</string>
     <string name="signing_settings_saved">Keystore created. The file and password are now selected for custom signing.</string>
+    <string name="signing_settings_suffix">New keystores are saved in JKS format. Use the .jks or .keystore suffix; .bks, .p12, .pk8 and similar suffixes make Gradle and other tools read the file as the wrong format.</string>
+    <string name="preference_title_check_keystore">Check keystore for Gradle</string>
+    <string name="preference_summary_check_keystore">Check that Gradle and keytool on a computer can read the keystore set above. Incompatible keystores made by older versions can be saved in the standard format.</string>
+    <string name="signing_check_running">Checking…</string>
+    <string name="signing_check_missing">Set the keystore file and its password above first.</string>
+    <string name="signing_check_ok">%1$s can be used directly by Gradle, keytool and Android Studio.\nFormat: %2$s; aliases: %3$s</string>
+    <string name="signing_check_ok_bks">The file ends in .bks but contains JKS: do not set storeType \"BKS\" in signingConfigs.</string>
+    <string name="signing_check_alias">The alias %1$s contains capital letters (made by an older AIDE). Gradle and keytool on a computer cannot find its key (\"No key with alias\"). You can save it as a new file in the standard format; the original file and the signing certificate stay unchanged.</string>
+    <string name="signing_check_password">The keystore password does not match the file. Gradle reports \"Keystore was tampered with, or password was incorrect\". AIDE+ only checks the alias password when signing, so signing here may still work. Enter the password used when the keystore was created and check again.</string>
+    <string name="signing_check_bks">This is a BKS keystore. It can only be read on Android; Gradle and keytool on a computer do not support it.</string>
+    <string name="signing_check_key_file">This is a .pk8 / .x509.pem signing file, not a keystore. signingConfigs in Gradle needs a JKS or PKCS12 keystore.</string>
+    <string name="signing_check_unsupported">Unknown keystore format (not JKS, PKCS12 or BKS).</string>
+    <string name="signing_check_failed">Cannot check this keystore: %1$s</string>
+    <string name="signing_check_convert">Save in standard format</string>
+    <string name="signing_check_converted">Saved as %1$s with the same signing certificate. Use this file as storeFile in signingConfigs.</string>
 </resources>

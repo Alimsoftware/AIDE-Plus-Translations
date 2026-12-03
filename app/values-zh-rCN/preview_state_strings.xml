@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="preview_eruda_console">Eruda 控制台</string>
+    <string name="defer_theme_recreate_title">有对话框时推迟切换主题</string>
+    <string name="defer_theme_recreate_summary">切换主题或语言时如果有对话框开着，等它关闭后再重建主界面，不丢失未完成的输入</string>
+</resources>

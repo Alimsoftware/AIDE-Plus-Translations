@@ -6,7 +6,7 @@
     <string name="toolchain_mirror_custom_title">Prefixo de espelho personalizado</string>
     <string name="toolchain_mirror_hint">Prefixo HTTPS colocado antes do endereço do GitHub, por exemplo https://example.com/https://github.com/… Deixe vazio para ligação direta.</string>
     <string name="toolchain_mirror_invalid">Indique o prefixo HTTPS de um espelho, não um endereço do GitHub</string>
-    <string name="toolchain_mirror_note">Apenas as transferências do NDK e do CMake usam esta origem. Os ficheiros continuam a ser verificados pelo tamanho e pelo SHA-256 do catálogo, pelo que um espelho não pode entregar outro ficheiro. Os espelhos públicos podem limitar a velocidade, mudar de domínio ou encerrar; se um falhar, a instalação continua pela ligação direta.</string>
+    <string name="toolchain_mirror_note">As transferências do NDK, do CMake, dos servidores de linguagem e das ferramentas de IA usam esta origem. O NDK e o CMake continuam a ser verificados pelo tamanho e pelo SHA-256 registados na aplicação. A lista de versões dos outros componentes é lida primeiro do GitHub; se só for possível lê-la por esta origem, isso é indicado antes da instalação. Os espelhos públicos podem limitar a velocidade, mudar de domínio ou encerrar; se um falhar, a instalação continua pela ligação direta.</string>
     <string name="toolchain_filter_installed">Instalados</string>
     <string name="toolchain_filter_available">Disponíveis</string>
     <string name="toolchain_filter_stable">Estável</string>
@@ -14,18 +14,24 @@
     <string name="toolchain_filter_ollvm">OLLVM</string>
     <string name="toolchain_active">Ativo · ndk-build</string>
     <string name="toolchain_installing">A instalar…</string>
+    <string name="toolchain_queued">Na fila</string>
+    <string name="toolchain_queue_remove">Remover da fila</string>
+    <string name="toolchain_cancel_this">Cancelar esta instalação</string>
+    <plurals name="toolchain_queue_waiting">
+        <item quantity="one">Mais %d na fila</item>
+        <item quantity="other">Mais %d na fila</item>
+    </plurals>
     <string name="toolchain_update_available">Instalado · atualização disponível</string>
     <string name="toolchain_info">Detalhes do pacote</string>
     <string name="toolchain_package_summary">%1$s · %2$s</string>
     <string name="toolchain_package_info">Versão: %1$s\n\nURL: %2$s\n\nSHA-256: %3$s\n\nRaiz do arquivo: %4$s\nTamanho extraído: %5$s\n\nOrigem: %6$s\n\nPasta de instalação: %7$s</string>
     <string name="toolchain_local_title">%1$s %2$s</string>
     <string name="toolchain_local_source">Pasta local · fora do catálogo</string>
-    <string name="toolchain_bundled_source">Incluído na aplicação · sem download</string>
     <string name="toolchain_download_storage">Download e armazenamento</string>
     <string name="toolchain_no_matches">Nenhuma versão encontrada. Altere a pesquisa ou os filtros.</string>
     <string name="toolchain_compat_warning">O NDK ativo para ndk-build está ausente ou é incompatível. Instale ou ative um NDK compatível; o CMake continua a usar a versão configurada no projeto.</string>
     <string name="toolchain_refresh">Atualizar inventário</string>
-    <string name="toolchain_script_failed">O script de instalação falhou (saída %1$d). Abra os detalhes do estado para ver o diagnóstico.</string>
+    <string name="toolchain_extract_memory">Para descompactar esta versão são necessários cerca de %1$d MB de memória livre. Feche outros projetos e tente novamente ou escolha outra versão.</string>
     <string name="toolchain_busybox_missing">Falta libbusybox.so no APK. Verifique a extração das bibliotecas nativas.</string>
     <string name="toolchain_busybox_permission">Não foi possível definir as permissões do BusyBox.</string>
     <string name="toolchain_busybox_list_failed">Não foi possível ler a lista de applets do BusyBox (saída %1$d).</string>
@@ -33,9 +39,5 @@
     <string name="toolchain_busybox_installing">A instalar BusyBox…</string>
     <string name="toolchain_command_timeout">O comando excedeu o tempo limite: %1$s</string>
     <string name="toolchain_check_failed">A verificação da ferramenta falhou (saída %1$d): %2$s</string>
-    <string name="toolchain_extract_detail">A extrair %1$s\n%2$s</string>
     <string name="toolchain_unknown_version">Versão desconhecida da ferramenta.</string>
-    <string name="toolchain_kotlin_source">Compilador local</string>
-    <string name="toolchain_bundled_title">Kotlin incluído %1$s</string>
-    <string name="toolchain_removing">A desinstalar…</string>
 </resources>

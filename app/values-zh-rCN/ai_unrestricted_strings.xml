@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ai_mode_unrestricted">最高权限</string>
+    <string name="ai_mode_unrestricted_summary">所有操作都不再询问：改文件、执行命令与构建、联网、操控手机，连单独设为“确认”的工具也直接运行，只有设为“禁止”的不运行。首次启用前需读完风险声明。</string>
+    <string name="ai_unrestricted_title">启用最高权限前请完整阅读</string>
+    <string name="ai_unrestricted_statement">【阅读声明】\n\n一、启用后会发生什么\nAI 助手调用的所有工具都会立即执行，不再弹出确认，包括：修改、覆盖、删除项目文件；在终端里执行任意命令（以 AIDE+ 的权限，或你授权的 Shizuku / root 权限）；构建、安装与运行应用；访问网络，并把项目内容发送给外部服务；在你允许的情况下操控整台手机（点按、输入、打开应用）；修改记忆与待办、启动子代理。连你单独设为“确认”的工具也不再询问，只有设为“禁止”的工具不会运行。\n\n二、语言模型会出错\n模型可能误解你的意思、编造不存在的文件或命令，也可能被网页、文件、依赖库中的恶意文字（提示注入）诱导，执行与你的要求无关甚至有害的操作。启用后，这些操作在发生前不会有人检查。\n\n三、后果可能无法挽回\n撤销功能只能恢复本次对话改过的项目文件。删除的其他数据、执行过的命令、发出的网络请求与消息、产生的付款与费用、被修改的系统设置都无法撤回。\n\n四、使用建议\n只在你自己掌控的设备与项目上启用；先备份重要数据并提交到 Git；不要同时开启 root 或 Shizuku 操控手机；不要让 AI 处理来源不明的网页与文件；留意对话里的每一步，发现异常立即点停止；用完切回“询问”或“全自动”。\n\n五、仍然有效的限制\n单独设为“禁止”的工具不会运行；只读与计划模式优先于本模式；本机 MCP 服务的外部客户端不受本模式影响。\n\n【免责声明】\n\n一、最高权限是你主动选择的高风险功能。启用即表示你已理解上述风险，并对 AI 在本模式下执行的全部操作及其后果自行负责。\n\n二、AIDE+ 及其开发者、贡献者按“现状”提供本功能，不对其准确性、安全性或适用于特定用途作任何明示或暗示的保证。\n\n三、在适用法律允许的最大范围内，对于因启用或使用最高权限造成的任何数据丢失、设备或系统损坏、费用支出（包括模型与 API 费用）、账号或隐私泄露、第三方索赔以及其他直接或间接损失，AIDE+ 及其开发者、贡献者不承担责任。\n\n四、你使用的模型服务、终端环境与第三方工具由各自的提供方负责，其行为与条款与 AIDE+ 无关。\n\n五、你可以随时在模式菜单中关闭最高权限。声明内容更新后需要重新阅读并同意。</string>
+    <string name="ai_unrestricted_scroll_hint">请滑到最底部，读完全部内容后才能勾选。</string>
+    <string name="ai_unrestricted_agree">我已完整阅读并理解上述阅读声明与免责声明，自愿承担启用最高权限的全部风险与后果。</string>
+    <string name="ai_unrestricted_enable">启用最高权限</string>
+    <string name="ai_unrestricted_enable_wait">启用（%1$d 秒）</string>
+    <string name="ai_unrestricted_enabled">已启用最高权限：AI 的所有操作都不再询问，用完记得切回。</string>
+</resources>

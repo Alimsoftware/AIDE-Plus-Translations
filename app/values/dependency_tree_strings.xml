@@ -29,13 +29,6 @@
     <string name="dependency_tree_pom_error">Cannot read cached POM</string>
     <string name="dependency_tree_group_count">%1$s · %2$d</string>
     <string name="dependency_tree_group_counts">%1$s · %2$d direct · %3$d entries</string>
-    <string name="dependency_tree_category_androidx">AndroidX</string>
-    <string name="dependency_tree_category_network">Networking</string>
-    <string name="dependency_tree_category_images">Images</string>
-    <string name="dependency_tree_category_database">Databases</string>
-    <string name="dependency_tree_category_processors">Annotation processors</string>
-    <string name="dependency_tree_category_other">Other libraries</string>
-    <string name="dependency_tree_latest_tag">Latest %1$s</string>
     <string name="dependency_tree_bom_count">Managed coordinates: %1$d</string>
     <string name="dependency_tree_inheritance">Parent POMs or imported BOMs may declare additional dependencies. Edges shown here come from local POMs; cached project versions take precedence.</string>
     <string name="dependency_tree_actions">Tree actions</string>

@@ -23,9 +23,6 @@
     <string name="tm_replace_import">替换并导入</string>
     <string name="tm_conflicts">将替换已有的语法 scope 或所选文件映射；保留其它设置和内置 assets。</string>
     <string name="tm_missing">缺少本地 include：%1$s。不会自动下载。</string>
-    <string name="tm_enabled">启用</string>
-    <string name="tm_disabled">停用</string>
-    <string name="tm_empty">没有匹配项</string>
     <string name="tm_details">详情</string>
     <string name="tm_remove">卸载外部语法</string>
     <string name="tm_restore">恢复内置语法</string>

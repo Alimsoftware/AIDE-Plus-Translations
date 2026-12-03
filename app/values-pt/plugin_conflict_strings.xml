@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="plugin_conflict_summary">Alguns recursos entram em conflito com %1$s e foram ignorados: %2$s</string>
+    <string name="plugin_conflict_separator">", "</string>
+    <string name="plugin_conflict_more">%1$s e mais %2$d</string>
+    <string name="plugin_conflict_owner_builtin">recursos integrados</string>
+    <string name="plugin_conflict_section">Conflitos</string>
+    <string name="plugin_conflict_import_hint">Os itens em conflito são ignorados ao carregar o plugin. Qual manipulador trata cada tipo de arquivo pode ser alterado depois em “Tipos de arquivo e manipuladores”.</string>
+    <string name="plugin_conflict_shared_section">Tipos de arquivo compartilhados</string>
+    <string name="plugin_conflict_shared_hint">Os dois tratam esses arquivos; nada é ignorado. Qual deles é o principal pode ser alterado depois em “Tipos de arquivo e manipuladores”.</string>
+    <string name="plugin_conflict_kind_language">linguagem %1$s</string>
+    <string name="plugin_conflict_kind_language_file">realce de %1$s</string>
+    <string name="plugin_conflict_kind_preview">pré-visualização %1$s</string>
+    <string name="plugin_conflict_kind_markdown">extensão Markdown %1$s</string>
+    <string name="plugin_conflict_kind_markdown_asset">arquivo Markdown %1$s</string>
+    <string name="plugin_conflict_kind_build_task">tarefa de build %1$s</string>
+    <string name="plugin_conflict_kind_project_action">ação de projeto %1$s</string>
+    <string name="plugin_conflict_kind_file_action">item do menu de arquivos %1$s</string>
+    <string name="plugin_conflict_kind_goto">fonte de Ir para %1$s</string>
+    <string name="plugin_conflict_kind_settings_action">ação de configuração %1$s</string>
+    <string name="plugin_conflict_kind_language_server">servidor de linguagem %1$s</string>
+    <string name="plugin_conflict_kind_language_server_file">serviço de linguagem para %1$s</string>
+    <string name="plugin_conflict_kind_decompiler">descompilador %1$s</string>
+    <string name="plugin_conflict_kind_template">modelo de projeto %1$s</string>
+    <string name="plugin_conflict_kind_learning">entrada de aprendizado %1$s</string>
+    <string name="plugin_conflict_kind_guided">sessão guiada %1$s</string>
+    <string name="plugin_conflict_owner_items">%1$s: %2$s</string>
+    <string name="plugin_conflict_group_separator">"; "</string>
+    <string name="file_handlers_title">Tipos de arquivo e manipuladores</string>
+    <string name="file_handlers_summary">Escolha se um recurso integrado ou um plugin realça, analisa, formata e pré-visualiza cada tipo de arquivo</string>
+    <string name="file_handlers_search">Pesquisar tipos de arquivo</string>
+    <string name="file_handlers_show_all">Mostrar todos os tipos</string>
+    <string name="file_handlers_reset_all">Restaurar tudo ao padrão</string>
+    <string name="file_handlers_reset_all_confirm">Limpar todas as escolhas feitas nesta página? Cada tipo de arquivo volta aos manipuladores padrão.</string>
+    <string name="file_handlers_reset">Restaurar padrão</string>
+    <string name="file_handlers_group_other">Outros</string>
+    <string name="file_handlers_aspect_highlight">Realce</string>
+    <string name="file_handlers_aspect_lsp">Serviço de linguagem</string>
+    <string name="file_handlers_aspect_format">Formatação</string>
+    <string name="file_handlers_aspect_editor_preview">Pré-visualização no editor</string>
+    <string name="file_handlers_aspect_file_preview">Pré-visualização de arquivo</string>
+    <string name="file_handlers_aspect_line">%1$s: %2$s</string>
+    <string name="file_handlers_builtin">Integrado</string>
+    <string name="file_handlers_builtin_engine">Sem serviço de linguagem de plugin (usar o integrado)</string>
+    <string name="file_handlers_lsp_format">Servidor de linguagem (%1$s)</string>
+    <string name="file_handlers_by">%1$s (%2$s)</string>
+    <string name="file_handlers_follow_default">Padrão: %1$s</string>
+    <string name="file_handlers_customized">Personalizado</string>
+    <string name="file_handlers_choose_title">%2$s para %1$s</string>
+    <string name="file_handlers_empty">Nenhum tipo de arquivo precisa de escolha de manipulador</string>
+    <string name="file_handlers_empty_message">Só são listados tipos de arquivo com um plugin envolvido ou com vários candidatos. Ative “Mostrar todos os tipos” para ver todos.</string>
+    <string name="file_handlers_empty_search">Nenhum tipo de arquivo corresponde</string>
+    <string name="file_handlers_reopen_hint">A alteração vale para arquivos abertos a partir de agora</string>
+    <string name="file_handlers_preview_with">Pré-visualizar com…</string>
+    <plurals name="file_handlers_types">
+        <item quantity="one">%d tipo de arquivo</item>
+        <item quantity="other">%d tipos de arquivo</item>
+    </plurals>
+    <plurals name="file_handlers_customized_count">
+        <item quantity="one">%d personalizado</item>
+        <item quantity="other">%d personalizados</item>
+    </plurals>
+</resources>

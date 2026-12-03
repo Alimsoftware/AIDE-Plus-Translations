@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="fix_msg_imports">Corrigir importações</string>
+    <string name="fix_msg_add_import">Adicionar \'import %1$s\'</string>
+    <string name="fix_msg_insert_cast">Inserir conversão de tipo</string>
+    <string name="fix_msg_insert_break">Inserir instrução break</string>
+    <string name="fix_msg_insert_return">Inserir instrução return</string>
+    <string name="fix_msg_insert">Inserir \'%1$s\'</string>
+    <string name="fix_msg_delete">Eliminar</string>
+    <string name="fix_msg_delete_catch">Eliminar cláusula catch</string>
+    <string name="fix_msg_replace">Substituir por \'%1$s\'</string>
+    <string name="fix_msg_implement">Implementar todos os métodos abstratos</string>
+    <string name="fix_msg_generify">Adicionar genéricos em todo o projeto</string>
+    <string name="fix_msg_field">Criar campo \'%1$s\'</string>
+    <string name="fix_msg_field_in_class">Criar campo \'%1$s\' na classe \'%2$s\'</string>
+    <string name="fix_msg_field_in_interface">Criar campo \'%1$s\' na interface \'%2$s\'</string>
+    <string name="fix_msg_variable">Criar variável \'%1$s\'</string>
+    <string name="fix_msg_parameter">Criar parâmetro \'%1$s\'</string>
+    <string name="fix_msg_method">Criar método \'%1$s\'</string>
+    <string name="fix_msg_method_in_class">Criar método \'%1$s\' na classe \'%2$s\'</string>
+    <string name="fix_msg_method_in_interface">Criar método \'%1$s\' na interface \'%2$s\'</string>
+    <string name="fix_msg_class">Criar classe %1$s em %2$s</string>
+    <string name="fix_msg_try_catch">Envolver com try/catch</string>
+    <string name="fix_msg_throws">Adicionar à cláusula throws</string>
+    <string name="fix_msg_initialize">Inicializar variável</string>
+    <string name="fix_msg_remove_cast">Remover conversão de tipo</string>
+    <string name="fix_msg_final">Tornar final</string>
+    <string name="fix_msg_quotes">Colocar entre aspas</string>
+</resources>

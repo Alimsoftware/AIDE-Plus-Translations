@@ -29,7 +29,6 @@
     <string name="split_apk_merge">Merge and sign</string>
     <string name="split_apk_merging">Merging…</string>
     <string name="split_apk_signing_progress">Signing…</string>
-    <string name="split_apk_done">Merged APK</string>
     <string name="split_apk_done_detail">%1$s · signed with %2$s</string>
     <string name="split_apk_install">Install</string>
     <string name="split_apk_removed">Removed while merging</string>

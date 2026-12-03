@@ -27,5 +27,5 @@
     <string name="goto_section_recent">最近</string>
     <string name="goto_clear_recent">清除</string>
     <string name="goto_tip">“名称:行号”打开并跳到该行，“:行号”在本文件内跳转；长按类或成员查看文档。</string>
-    <string name="goto_current_unavailable">当前文件不是 Java 或 Kotlin 文件，或没有可列出的声明。</string>
+    <string name="goto_current_unavailable">当前文件没有可列出的声明。</string>
 </resources>

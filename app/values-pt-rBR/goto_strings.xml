@@ -27,5 +27,5 @@
     <string name="goto_section_recent">Recentes</string>
     <string name="goto_clear_recent">Limpar</string>
     <string name="goto_tip">Nome:linha abre um arquivo numa linha, :linha pula dentro deste arquivo. Toque e segure numa classe ou membro para ver a documentação.</string>
-    <string name="goto_current_unavailable">O arquivo atual não é Java nem Kotlin, ou não tem declarações para listar.</string>
+    <string name="goto_current_unavailable">O arquivo atual não tem declarações para listar.</string>
 </resources>

@@ -7,11 +7,9 @@
     <string name="module_apt_kapt_note">O kapt destina-se a código Kotlin. O ECJ do AIDE+ processa apenas código Java; use KSP para código Kotlin.</string>
     <string name="module_apt_lombok">O Lombok requer um agente do compilador que não pode ser executado com ECJ no ART. Anotações como @Data não terão efeito.</string>
     <string name="module_apt_butterknife">O ButterKnife requer APIs internas do javac e não funciona com ECJ. Use ViewBinding em alternativa.</string>
-    <string name="module_apt_unconfigured">Não configurado · Adicionar processador</string>
     <string name="module_apt_add">Adicionar processador</string>
     <string name="module_apt_arguments">Argumentos do processador (-A)</string>
     <string name="module_apt_complex">Argumentos complexos · Ver script (somente leitura)</string>
-    <string name="module_apt_arguments_unconfigured">Não configurado · Adicionar argumento</string>
     <string name="module_apt_argument_add">Adicionar argumento</string>
     <string name="module_apt_key">Chave do argumento</string>
     <string name="module_apt_value">Valor do argumento</string>

@@ -6,7 +6,7 @@
     <string name="mcp_tools_loading">Werkzeuge werden geladen…</string>
     <string name="mcp_tools_server_off">Der lokale MCP-Server ist aus. Diese Einstellungen gelten, sobald du ihn einschaltest.</string>
     <string name="mcp_tools_writes_off">Bearbeitungswerkzeuge bleiben gesperrt, bis „Dateiänderungen erlauben“ aktiv ist.</string>
-    <string name="mcp_tools_execute_note">Standardmäßig fragt AIDE+ jedes Mal nach, wenn ein externer Client eines dieser Werkzeuge aufruft (AIDE+ muss im Vordergrund sein). Tippen Sie auf ein Werkzeug und wählen Sie „Automatisch“, damit nicht mehr gefragt wird.</string>
+    <string name="mcp_tools_execute_note">Standardmäßig fragt AIDE+ jedes Mal nach, wenn ein externer Client eines dieser Werkzeuge aufruft (AIDE+ muss im Vordergrund sein). Wählen Sie in der Anfrage „Immer erlauben“, stellen Sie ein Werkzeug auf „Automatisch“ oder schalten Sie „Ohne Nachfrage erlauben“ ein, damit nicht mehr gefragt wird.</string>
     <string name="mcp_tools_group_read">Nur lesen</string>
     <string name="mcp_tools_group_write">Dateien bearbeiten</string>
     <string name="mcp_tools_group_execute">Befehle und externe Dienste</string>
@@ -17,4 +17,11 @@
     <string name="mcp_tools_empty">Keine Werkzeuge gefunden</string>
     <string name="mcp_tools_reload">Neu laden</string>
     <string name="mcp_tools_writes_needed">Schalte zuerst in den MCP-Server-Einstellungen „Dateiänderungen erlauben“ ein</string>
+    <string name="mcp_tools_silent">Ohne Nachfrage erlauben</string>
+    <string name="mcp_tools_silent_summary">Aufrufe externer Clients werden sofort ausgeführt, auch wenn AIDE+ im Hintergrund ist. Werkzeuge mit „Jedes Mal fragen“ oder gesperrte Werkzeuge behalten ihre Einstellung.</string>
+    <string name="mcp_tools_silent_confirm">Jedes Werkzeug ohne eigene Einstellung, auch Befehle, Builds und Webzugriffe, wird ausgeführt, sobald ein verbundener Client es anfordert, ohne dass Sie die Anfrage sehen. Schalten Sie das nur ein, wenn Sie jedem Client mit dem Token vertrauen.</string>
+    <string name="mcp_tools_silent_enable">Erlauben</string>
+    <string name="mcp_tools_batch_open">Auswahl für externe Clients freigeben</string>
+    <string name="mcp_tools_batch_close">Auswahl für externe Clients sperren</string>
+    <string name="mcp_tools_batch_blocked">Bis „Dateiänderungen erlauben“ aktiv ist, weiterhin gesperrt: %1$d</string>
 </resources>

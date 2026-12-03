@@ -26,8 +26,9 @@
     <string name="st_cat_terminal">终端</string>
     <string name="st_cat_git_identity">Git 身份</string>
     <string name="st_cat_git_credentials">凭据与 SSH</string>
-    <string name="st_cat_ai_assistant">AI 助手入口</string>
-    <string name="st_cat_mcp_server">MCP 服务</string>
+    <string name="st_cat_ai_assistant">AI 助手</string>
+    <string name="st_cat_mcp_server">对外 MCP 服务</string>
+    <string name="st_cat_mcp_permissions">外部调用的权限</string>
     <string name="st_cat_translation_engine">翻译引擎</string>
     <string name="st_cat_translation_cache">翻译缓存</string>
     <string name="st_cat_logging">日志</string>

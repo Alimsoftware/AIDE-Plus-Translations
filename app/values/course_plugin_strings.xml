@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="course_plugin_name">Interactive Courses</string>
+    <string name="course_plugin_description">Step-by-step programming lessons for Java, JavaScript, web pages and Android, with code checks, hints and saved progress.</string>
+    <string name="course_plugin_unavailable">Courses are not available. Enable the Interactive Courses plugin on the Plugins page.</string>
+    <string name="course_list_title">Learn</string>
+    <string name="course_loading">Loading courses…</string>
+    <string name="course_continue_title">Continue</string>
+    <string name="course_continue_summary">%1$s · step %2$d of %3$d</string>
+    <string name="course_empty">No courses</string>
+    <string name="course_load_error">Some course files could not be read: %1$s</string>
+    <string name="course_samples_only">Samples: %1$d</string>
+    <string name="course_lessons_done">Lessons finished: %1$d/%2$d</string>
+    <string name="course_menu_sound">Sound</string>
+    <string name="course_menu_voice">Read aloud</string>
+    <string name="course_section_lessons">Lessons</string>
+    <string name="course_section_samples">Sample projects</string>
+    <string name="course_section_code">Your own code</string>
+    <string name="course_new_project">New project</string>
+    <string name="course_new_project_summary">Start your own project from a template.</string>
+    <string name="course_lesson_title">%1$d. %2$s</string>
+    <string name="course_lesson_step">%1$d/%2$d</string>
+    <string name="course_lesson_minutes">%1$d min</string>
+    <string name="course_lesson_new">New</string>
+    <string name="course_lesson_details">Exercises: %1$d · About %2$d min</string>
+    <string name="course_lesson_start">Start</string>
+    <string name="course_lesson_error">This lesson could not be opened: %1$s</string>
+    <string name="course_sample_opening">Opening the sample…</string>
+    <string name="course_samples_download_message">Sample projects are not bundled with the app. Download the sample archive once (%1$s), then every sample opens offline. Lessons and code checks work without it.</string>
+    <string name="course_samples_download">Download</string>
+    <string name="course_samples_choose_file">Choose file</string>
+    <string name="course_samples_downloading">Downloading samples</string>
+    <string name="course_samples_importing">Checking the file</string>
+    <string name="course_samples_progress">%1$s of %2$s</string>
+    <string name="course_samples_failed">Samples are not available</string>
+    <string name="course_samples_mismatch">This file is not the sample archive, or it is damaged. Please download it again.</string>
+    <string name="course_skip_title">Stuck on this lesson?</string>
+    <string name="course_skip_message">You can skip ahead to “%1$s” and come back later.</string>
+    <string name="course_skip_keep">Keep practicing</string>
+    <string name="course_source_builtin">Built-in courses</string>
+    <string name="course_source_plugin_note">From the plugin “%1$s” · version %2$s</string>
+    <string name="course_pack_removed">The plugin that provides “%1$s” was turned off or removed. The lesson project stays open as a normal project, and your progress is kept.</string>
+    <string name="course_exit">Exit course</string>
+    <string name="course_exited">Left the course. Your progress is kept.</string>
+</resources>

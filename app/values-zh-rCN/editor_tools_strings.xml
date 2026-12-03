@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="et_hier_call_title">调用层次</string>
+    <string name="et_hier_type_title">类型层次</string>
+    <string name="et_hier_callers">调用方</string>
+    <string name="et_hier_callees">被调用方</string>
+    <string name="et_hier_supertypes">父类型</string>
+    <string name="et_hier_subtypes">子类型</string>
+    <string name="et_hier_refresh">刷新</string>
+    <string name="et_hier_expand">展开</string>
+    <string name="et_hier_collapse">收起</string>
+    <string name="et_hier_loading">正在分析…</string>
+    <string name="et_hier_not_connected">代码分析服务还没就绪，请稍后再试。</string>
+    <string name="et_hier_failed">代码分析出错，请重试。</string>
+    <string name="et_hier_no_symbol_call">请把光标放在方法、构造方法或字段上。</string>
+    <string name="et_hier_no_symbol_type">请把光标放在类、接口或其成员上。</string>
+    <string name="et_hier_empty_callers">项目里没有找到调用方。</string>
+    <string name="et_hier_empty_callees">这个方法没有调用其他方法。</string>
+    <string name="et_hier_empty_supertypes">没有父类型。</string>
+    <string name="et_hier_empty_subtypes">项目里没有子类型。</string>
+    <string name="et_hier_library">库</string>
+    <string name="et_hier_recursive">递归</string>
+    <string name="et_hier_truncated">只列出一部分</string>
+    <string name="et_hier_no_source">%1$s 声明在库中，没有源码。</string>
+    <string name="et_bm_title">书签</string>
+    <string name="et_bm_toggle">切换书签</string>
+    <string name="et_bm_added">已添加书签</string>
+    <string name="et_bm_removed">已去掉书签</string>
+    <string name="et_bm_jump">跳到书签 %1$d</string>
+    <string name="et_bm_edit_title">编辑书签</string>
+    <string name="et_bm_description">说明</string>
+    <string name="et_bm_mnemonic">编号（按 Alt+数字跳到这里）</string>
+    <string name="et_bm_mnemonic_none">无</string>
+    <string name="et_bm_mnemonic_taken">编号 %1$d 已用于 %2$s，保存后会移到这里。</string>
+    <string name="et_bm_delete">删除</string>
+    <string name="et_bm_delete_confirm">删除这个书签？</string>
+    <string name="et_bm_location">%1$s 第 %2$d 行</string>
+    <string name="et_bm_empty">还没有书签。按 F11 或在编辑器菜单里选“切换书签”标记当前行。</string>
+    <string name="et_bm_no_match">没有符合条件的书签。</string>
+    <string name="et_bm_search_hint">搜索书签</string>
+    <string name="et_bm_filter_all">全部</string>
+    <string name="et_bm_filter_current">当前文件</string>
+    <string name="et_bm_filter_numbered">有编号</string>
+    <string name="et_bm_missing">文件不存在</string>
+    <string name="et_bm_blank_line">（空行）</string>
+    <string name="et_lh_title">本地历史</string>
+    <string name="et_lh_setting_summary">保存、外部修改、删除文件以及 AI 助手改写文件时保留旧版本（保留 14 天）</string>
+    <string name="et_lh_all_files">全部文件</string>
+    <string name="et_lh_loading">正在读取…</string>
+    <string name="et_lh_reason_save">保存</string>
+    <string name="et_lh_reason_external">修改前</string>
+    <string name="et_lh_reason_reload">外部修改</string>
+    <string name="et_lh_reason_delete">删除前</string>
+    <string name="et_lh_reason_restore">恢复</string>
+    <string name="et_lh_reason_agent">AI 助手</string>
+    <string name="et_lh_today">今天</string>
+    <string name="et_lh_yesterday">昨天</string>
+    <string name="et_lh_empty_title">还没有历史版本</string>
+    <string name="et_lh_empty_message">保存文件后，旧版本会出现在这里。</string>
+    <string name="et_lh_disabled_note">本地历史已在设置中关闭，不再记录新版本。</string>
+    <string name="et_lh_deleted">已删除</string>
+    <string name="et_lh_clear">清除历史</string>
+    <string name="et_lh_clear_file_confirm">清除“%1$s”的全部历史版本？此操作不能撤销。</string>
+    <string name="et_lh_clear_dir_confirm">清除“%1$s”下列出的所有文件的历史？此操作不能撤销。</string>
+    <string name="et_lh_restore">恢复此版本</string>
+    <string name="et_lh_restore_confirm">用 %1$s 的版本替换当前文件？当前内容会先记进本地历史。</string>
+    <string name="et_lh_restored">已恢复</string>
+    <string name="et_lh_restore_failed">恢复失败：%1$s</string>
+    <string name="et_lh_read_failed">这个版本已损坏或已被清理，无法读取。</string>
+    <string name="et_lh_identical">与当前文件相同</string>
+    <string name="et_lh_diff_header">%1$s 的版本 → 当前文件</string>
+    <string name="et_lh_diff_header_deleted">%1$s 的版本（文件已删除）</string>
+    <string name="et_lh_copy">复制内容</string>
+    <string name="et_lh_copied">已复制</string>
+    <plurals name="et_hier_usages">
+        <item quantity="other">%1$d 处</item>
+    </plurals>
+    <plurals name="et_bm_count">
+        <item quantity="other">%1$d 个书签</item>
+    </plurals>
+    <plurals name="et_lh_versions">
+        <item quantity="other">%1$d 个版本</item>
+    </plurals>
+    <plurals name="et_lh_files">
+        <item quantity="other">%1$d 个文件有历史版本</item>
+    </plurals>
+    <plurals name="et_lh_lines">
+        <item quantity="other">%1$d 行</item>
+    </plurals>
+</resources>

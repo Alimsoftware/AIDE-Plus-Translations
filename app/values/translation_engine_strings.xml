@@ -27,5 +27,4 @@
     <string name="tx_too_large">The text or response exceeds the translation limit. Narrow the request.</string>
     <string name="tx_cancelled">Translation cancelled.</string>
     <string name="tx_open_settings">Configure translation engine</string>
-    <string name="tx_profile_selected">Profile: %1$s</string>
 </resources>

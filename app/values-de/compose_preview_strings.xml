@@ -25,7 +25,7 @@
     <string name="compose_preview_compile_failed">Kompilierung fehlgeschlagen; die letzte funktionierende Vorschau bleibt erhalten. Tippe auf einen Fehler, um zur Zeile zu springen.</string>
     <string name="compose_preview_needs_full_build">%1$s wurde nach dem letzten Build geändert. Ressourcen, Manifest oder Abhängigkeiten der Vorschau sind eventuell veraltet; erstelle das Projekt neu.</string>
     <string name="compose_preview_incremental_unavailable">Die Vorschau kann nicht kompiliert werden (%1$s); es wird der letzte Build angezeigt.</string>
-    <string name="compose_preview_need_compiler">ECJ und Kotlin-Kompilierung in den Einstellungen einschalten</string>
+    <string name="compose_preview_need_compiler">Kotlin-Kompilierung in den Einstellungen einschalten</string>
     <string name="compose_preview_not_in_module">die Datei liegt in keinem Quellordner eines Moduls</string>
     <string name="compose_preview_engine_unavailable">der Code-Analysedienst ist nicht verbunden</string>
 </resources>

@@ -4,7 +4,6 @@
     <string name="share_discover">Descobrir</string>
     <string name="share_all_tags">Todas as etiquetas</string>
     <string name="share_tags">Filtrar etiquetas</string>
-    <string name="share_search_tags">Pesquisar etiquetas</string>
     <string name="share_loading">A carregar…</string>
     <string name="share_empty">Nenhum projeto para mostrar</string>
     <string name="share_empty_hint">Tente outra pesquisa, atualize ou mude para Descobrir.</string>
@@ -13,8 +12,6 @@
     <string name="share_rate_limit">Pedido ao GitHub limitado. Tente novamente em %1$d segundos.</string>
     <string name="share_offline">Rede indisponível. Toque aqui para tentar novamente.</string>
     <string name="share_invalid">Dados do índice inválidos ou formato não suportado.</string>
-    <string name="share_count">%1$d projetos · Toque para atualizar</string>
-    <string name="share_count_more">%1$d projetos · Deslize ou toque para ver mais</string>
     <string name="share_cached">Em cache · %1$s</string>
     <string name="share_incomplete">%1$s · O GitHub devolveu resultados parciais</string>
     <string name="share_search">Pesquisar projetos</string>
@@ -28,16 +25,12 @@
     <string name="share_https_required">Introduza um endereço HTTPS válido sem credenciais.</string>
     <string name="share_details">Detalhes do projeto</string>
     <string name="share_row_title">%1$s · %2$s</string>
-    <string name="share_stars">★ %1$d</string>
     <string name="share_author">Autor: %1$s</string>
     <string name="share_example">Apenas dados de exemplo; não é um projeto importável.</string>
     <string name="share_unavailable">Este repositório está indisponível.</string>
     <string name="share_archived">Repositório arquivado</string>
-    <string name="share_info">%1$s · %2$s · ★ %3$d\nAtualizado: %4$s\nLicença: %5$s\nRamo / etiqueta: %6$s\nSDK mínimo: %7$s</string>
     <string name="share_default_branch">Predefinição do repositório</string>
     <string name="share_unknown">Não especificado</string>
-    <string name="share_tag_values">Etiquetas: %1$s</string>
-    <string name="share_added">Adicionado: %1$s</string>
     <string name="share_no_description">Sem descrição.</string>
     <string name="share_screenshots">Capturas de ecrã</string>
     <string name="share_screenshot">Captura de ecrã %1$d</string>

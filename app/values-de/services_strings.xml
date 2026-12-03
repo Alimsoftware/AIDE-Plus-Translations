@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="svc_channel_engine_name">Benachrichtigungen der Codeanalyse</string>
+    <string name="svc_channel_engine_description">Benachrichtigungen mit Fortschritt und Statistik der Fehlerprüfung.</string>
+    <string name="svc_channel_other_name">Weitere Benachrichtigungen</string>
+    <string name="svc_channel_other_description">Alle anderen Benachrichtigungen.</string>
+    <string name="svc_update_ticker">Neue Lektionen: %1$s!</string>
+    <string name="svc_update_text">Sieh dir die neuen Lektionen an</string>
+    <string name="svc_search_not_identified">Der ausgewählte Code kann nicht erkannt werden</string>
+    <string name="svc_refactor_modify_files">Dateien ändern</string>
+    <string name="svc_refactor_code_style_updated">Die Code-Stil-Einstellungen wurden aktualisiert</string>
+    <string name="svc_refactor_title">Refactoring</string>
+    <string name="svc_refactor_which_import">Welches \'%1$s\' soll importiert werden?</string>
+    <string name="svc_new_class_failed">Klasse hinzufügen</string>
+    <string name="svc_download_docs_title">Dokumentation herunterladen</string>
+    <string name="svc_download_docs_space">Auf diesem Dateisystem scheint nicht genug Platz zu sein. Vorübergehend werden mindestens %1$d MB benötigt. Trotzdem fortfahren?</string>
+    <string name="svc_download_installing_docs">Dokumentation wird installiert</string>
+    <string name="svc_download_downloading">%1$s wird heruntergeladen</string>
+    <string name="svc_download_extracting">%1$s wird entpackt</string>
+    <string name="svc_download_removing_old">Alte Bibliotheken werden entfernt</string>
+    <string name="svc_download_no_network">Es scheint keine aktive Netzwerkverbindung zu bestehen. Trotzdem fortfahren?</string>
+    <string name="svc_download_mobile_data">Möchtest du den Download wirklich über mobiles Internet fortsetzen?</string>
+    <string name="svc_download_error_title">Downloadfehler</string>
+    <string name="svc_download_host_not_found">Host nicht gefunden: %1$s</string>
+</resources>

@@ -6,7 +6,7 @@
     <string name="mcp_tools_loading">A carregar ferramentas…</string>
     <string name="mcp_tools_server_off">O servidor MCP local está desligado. Estas configurações valem quando você ligá-lo.</string>
     <string name="mcp_tools_writes_off">As ferramentas de edição ficam fechadas até ativar “Permitir alterações de ficheiros”.</string>
-    <string name="mcp_tools_execute_note">Por predefinição, o AIDE+ pede a sua aprovação sempre que um cliente externo chama uma destas ferramentas (o AIDE+ tem de estar em primeiro plano). Toque numa ferramenta e escolha “Automático” para deixar de perguntar.</string>
+    <string name="mcp_tools_execute_note">Por padrão, o AIDE+ pergunta sempre que um cliente externo chama uma destas ferramentas (o AIDE+ precisa estar em primeiro plano). Escolha “Permitir sempre” no pedido, defina a ferramenta como “Automático” ou ative “Permitir sem perguntar” para não perguntar mais.</string>
     <string name="mcp_tools_group_read">Somente leitura</string>
     <string name="mcp_tools_group_write">Editar ficheiros</string>
     <string name="mcp_tools_group_execute">Comandos e serviços externos</string>
@@ -17,4 +17,11 @@
     <string name="mcp_tools_empty">Nenhuma ferramenta encontrada</string>
     <string name="mcp_tools_reload">Recarregar</string>
     <string name="mcp_tools_writes_needed">Ative primeiro “Permitir alterações de ficheiros” nas configurações do servidor MCP</string>
+    <string name="mcp_tools_silent">Permitir sem perguntar</string>
+    <string name="mcp_tools_silent_summary">As chamadas de clientes externos são executadas imediatamente, mesmo com o AIDE+ em segundo plano. Ferramentas definidas como “Perguntar sempre” ou fechadas mantêm essa configuração.</string>
+    <string name="mcp_tools_silent_confirm">Todas as ferramentas sem configuração própria, incluindo comandos, compilações e acesso à web, serão executadas assim que um cliente conectado pedir, sem mostrar o pedido. Ative apenas se confiar em todos os clientes que têm o token.</string>
+    <string name="mcp_tools_silent_enable">Permitir</string>
+    <string name="mcp_tools_batch_open">Abrir seleção a clientes externos</string>
+    <string name="mcp_tools_batch_close">Fechar seleção a clientes externos</string>
+    <string name="mcp_tools_batch_blocked">Ainda fechadas até ativar “Permitir alterações de ficheiros”: %1$d</string>
 </resources>

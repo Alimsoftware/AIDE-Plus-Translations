@@ -13,7 +13,7 @@
     <string name="vc_edit">编辑条目</string>
     <string name="vc_alias">别名</string>
     <string name="vc_toml_value">TOML 值</string>
-    <string name="vc_edit_note">原始 TOML 可保留丰富版本约束。直接版本留空可由 BOM 提供版本。更改在保存文件前只保留为草稿。</string>
+    <string name="vc_edit_note">原始 TOML 可保留丰富版本约束。直接版本留空可由 BOM 提供版本。更改在保存文件前只保留为草稿。改别名时 version.ref 与 bundle 会一起改，使用它的 Gradle 脚本在保存时列出并确认同步。</string>
     <string name="vc_module">模块（group:name）</string>
     <string name="vc_version_mode">版本方式</string>
     <string name="vc_raw_mode">使用原始 TOML 值</string>
@@ -29,9 +29,6 @@
     <string name="vc_saving">正在保存…</string>
     <string name="vc_saved">版本目录已保存，项目和文件浏览器已刷新。</string>
     <string name="vc_conflict">文件已被面板外的操作修改。请重新加载后再保存；草稿尚未写入。</string>
-    <string name="vc_conflict_path">外部更改 · %1$s</string>
-    <string name="vc_unsaved_path">未保存草稿 · %1$s</string>
-    <string name="vc_path">文件 · %1$s</string>
     <string name="vc_error">无法读取或保存版本目录：%1$s</string>
     <string name="vc_reload">重新加载</string>
     <string name="vc_reload_confirm">重新加载文件并放弃当前草稿？</string>
@@ -57,4 +54,8 @@
     <string name="vc_file_hint">列出项目 gradle 目录中的本地 TOML 文件，以及 settings 中 from(files(...)) 明确引用的文件；不执行动态脚本或解析远程发布的目录。编辑文件不会自动注册目录，也不会为依赖检查器增加自定义 accessor。长按文件可查看完整路径。</string>
     <plurals name="vc_entry_count"><item quantity="one">%1$d 个条目</item><item quantity="other">%1$d 个条目</item></plurals>
     <plurals name="vc_members"><item quantity="one">%1$d 个库</item><item quantity="other">%1$d 个库</item></plurals>
+    <string name="vc_references">同步引用</string>
+    <string name="vc_references_message">以下文件使用了改名的别名，数字是要修改的引用数。</string>
+    <string name="vc_references_update">保存并同步</string>
+    <string name="vc_references_skip">只保存目录</string>
 </resources>

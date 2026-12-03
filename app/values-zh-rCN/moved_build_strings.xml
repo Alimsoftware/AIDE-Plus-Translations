@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="build_arm_only_title">提示</string>
+    <string name="build_arm_only_message">你的应用只支持 ARM，在采用 Intel 架构的设备上可能运行较慢。</string>
+    <string name="build_apk_exported_title">导出 APK</string>
+    <string name="build_apk_exported_message">APK 文件 %1$s 已导出，可以发布。\n\n这个 APK 用 %2$s 中的密钥签名。请保管好该文件，以后发布更新时还要用它。</string>
+    <string name="packaging_worker_unavailable">打包服务未能启动 D8 打包程序。请重新启动 AIDE+ 后再构建。</string>
+    <string name="packaging_process_gone">打包进程意外退出。请重新构建；如果反复出现，请重启 AIDE+ 并释放一些内存。</string>
+</resources>

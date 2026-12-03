@@ -6,7 +6,6 @@
     <string name="setup_step_tools">Build tools</string>
     <string name="setup_step_preferences">Basic settings</string>
     <string name="setup_step_complete">Finish</string>
-    <string name="setup_step_indicator">%1$d/%2$d · %3$s</string>
     <string name="setup_previous">Previous</string>
     <string name="setup_next">Next</string>
     <string name="setup_start">Start using AIDE+</string>
@@ -35,12 +34,11 @@
     <string name="setup_tool_ndk">NDK / CMake</string>
     <string name="setup_tool_ndk_summary">Manage native build tools</string>
     <string name="setup_tool_terminal">Terminal Linux environment</string>
-    <string name="setup_tool_terminal_summary">Manage terminal environments</string>
     <string name="setup_tool_kotlin">Kotlin compiler</string>
     <string name="setup_checking">Checking local files…</string>
     <string name="setup_status_unknown">Open the manager to check availability</string>
     <string name="setup_tool_installed">Installed · manage compiler versions</string>
-    <string name="setup_tool_bundled">Bundled · installed automatically on first use</string>
+    <string name="setup_tool_kotlin_missing">Not installed · tap to download or install from a file</string>
     <string name="setup_tool_missing">Not found · open the manager for details</string>
     <string name="setup_tool_present">Bundled files present · not a build test</string>
     <string name="setup_tool_android">Android build tools</string>
@@ -62,8 +60,6 @@
     <string name="setup_storage_ready">All-files access is granted.</string>
     <string name="setup_storage_warning">All-files access is still missing. Reading or saving projects and build outputs may fail. You can authorize it now or continue and grant it later.</string>
     <string name="setup_complete_later">Optional permissions, build tools and other settings can be managed later from settings or this wizard.</string>
-    <string name="setup_open_item">Open %1$s</string>
-    <string name="setup_open">Open</string>
     <string name="setup_action_unavailable">No available app or system page can handle this action.</string>
     <string name="setup_linux_installed">Linux environment installed · manage environments</string>
     <string name="setup_linux_missing">No Linux environment installed · optional</string>

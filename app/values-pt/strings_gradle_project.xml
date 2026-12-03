@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gradle_project_tab_plugins">Plugins</string>
-    <string name="gradle_project_tab_project">Projeto</string>
-    <string name="gradle_project_draft_note">As alterações ficam nesta página até Salvar e atualizar. Cancelar não altera arquivos.</string>
     <string name="gradle_project_module_plugins">Plugins do módulo</string>
     <string name="gradle_project_root_plugins">Plugins do projeto raiz</string>
     <string name="gradle_project_root_plugin_note">As versões da raiz e declarações apply false são apresentadas separadamente. Edite cada origem explicitamente; escolha declarações Kotlin partilhadas no cartão Kotlin.</string>
@@ -57,7 +55,6 @@
     <string name="gradle_project_ambiguous">Declarações duplicadas ou plugins Android conflitantes impedem a edição segura. Resolva o conflito no script primeiro.</string>
     <string name="gradle_project_missing">A declaração selecionada mudou ou desapareceu. Revise os plugins e recursos antes de salvar.</string>
     <string name="gradle_project_open_file">Abrir script Gradle</string>
-    <string name="gradle_project_discard_draft">Descartar alterações de plugins, Kotlin e projeto não guardadas?</string>
     <string name="gradle_project_read_failed">Não foi possível carregar as configurações do projeto. Os campos existentes do módulo continuam disponíveis.</string>
     <string name="gradle_project_save_conflict">%1$s foi alterado fora desta página e não será sobrescrito. Reabra a página e reaplique as alterações.</string>
     <string name="gradle_project_save_write_failed">Não foi possível salvar %1$s. Gravações anteriores deste salvamento foram restauradas; os rascunhos continuam disponíveis.</string>
@@ -74,9 +71,8 @@
     <string name="gradle_kotlin_compiler_options">Opções do compilador Kotlin</string>
     <string name="gradle_kotlin_options_note">Edite apenas compilerOptions ou kotlinOptions ao nível do módulo. Todas as declarações reconhecidas do campo escolhido são atualizadas em conjunto; expressões dinâmicas e específicas de tarefas são preservadas. languageVersion e apiVersion configuram o Gradle, não os argumentos do compilador AIDE+.</string>
     <string name="gradle_kotlin_effective_target">Destino JVM do AIDE+: %1$s (declaração Kotlin, senão targetCompatibility ou 1.8)</string>
-    <string name="gradle_kotlin_bundled_compiler">Compilador Kotlin incluído no AIDE+</string>
-    <string name="gradle_kotlin_active_compiler">Compilador Kotlin atualmente instalado no AIDE+</string>
-    <string name="gradle_kotlin_newer_warning">O plugin declarado %1$s é mais recente que o compilador incluído %2$s. O AIDE+ continua a usar a cadeia selecionada; alterar a versão no Gradle não a atualiza.</string>
+    <string name="gradle_kotlin_active_compiler">Compilador Kotlin instalado</string>
+    <string name="gradle_kotlin_newer_warning">O plugin declarado %1$s é mais recente que o compilador instalado %2$s. O AIDE+ continua a compilar com o compilador instalado; alterar a versão no Gradle não o atualiza.</string>
     <string name="gradle_kotlin_edit_versions">Editar declarações de versão selecionadas</string>
     <string name="gradle_kotlin_choose_declarations">Escolher declarações para atualizar</string>
     <string name="gradle_kotlin_select_all">Selecionar tudo</string>

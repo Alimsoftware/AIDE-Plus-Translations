@@ -28,7 +28,6 @@
     <string name="split_apk_merge">合并并签名</string>
     <string name="split_apk_merging">正在合并…</string>
     <string name="split_apk_signing_progress">正在签名…</string>
-    <string name="split_apk_done">合并结果</string>
     <string name="split_apk_done_detail">%1$s · 签名：%2$s</string>
     <string name="split_apk_install">安装</string>
     <string name="split_apk_removed">合并时去掉的内容</string>

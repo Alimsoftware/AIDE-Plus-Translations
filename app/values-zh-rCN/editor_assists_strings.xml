@@ -41,4 +41,16 @@
         <item quantity="one">还有 %d 个重载</item>
         <item quantity="other">还有 %d 个重载</item>
     </plurals>
+    <string name="editor_copy_too_large">选中的内容太大，无法复制到剪贴板，请少选一些再试。</string>
+    <string name="editor_fold_gutter_title">折叠标记放在行号旁</string>
+    <string name="editor_fold_gutter_summary">仿 Android Studio：行号右对齐，可折叠的块在行号与正文之间显示箭头，展开时朝下、折叠时朝右，点一下切换；收尾行只有右括号的块连同收尾行一起折叠，显示成 {…}。关闭时折叠标记画在块首行的行尾。</string>
+    <string name="editor_resource_gutter_title">行号栏显示资源图标</string>
+    <string name="editor_resource_gutter_summary">引用了图片或颜色资源（R.drawable、R.mipmap、R.color、@drawable/…、@color/…）的行，在行号左边显示缩略图或色块，点一下打开对应资源。只显示当前模块 res 目录里的资源。</string>
+    <string name="editor_run_gutter_title">行号栏显示运行按钮</string>
+    <string name="editor_run_gutter_summary">测试类、测试方法（JUnit 4 与 5）和项目各模块里的 main 函数（Java、Kotlin）所在行，在行号左边显示运行按钮，点一下构建并运行这个测试或程序。</string>
+    <string name="editor_lsp_format_unavailable">语言服务器无法格式化这个文件</string>
+    <string name="semantic_highlight_changed_rows_title">高亮只重画变化的行</string>
+    <string name="semantic_highlight_changed_rows_summary">收到新的语义高亮时，只重画颜色变了的行，没有变化就不重画。关闭后与以前相同，每次整篇重画。</string>
+    <string name="textmate_js_html_title">用 TextMate 高亮 JavaScript 与 HTML</string>
+    <string name="textmate_js_html_summary">普通工程的 .js 与 .html 也按 TextMate 语法着色：现代 JavaScript，以及 HTML 里嵌入的脚本与样式。脚本工程照旧。TextMate 关闭、分词失败或超时时，仍由原高亮着色。更改后重新打开文件生效。</string>
 </resources>

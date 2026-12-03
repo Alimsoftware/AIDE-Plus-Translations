@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="website_cast_menu">投射到局域网</string>
+    <string name="website_cast_intro_title">把这个网站投射到局域网？</string>
+    <plurals name="website_cast_intro_message">
+        <item quantity="other">同一 WLAN 或以太网下的设备，以及连着本机热点的设备，可以在浏览器里打开页面底部显示的地址来访问这个网站。这个网络里的任何人都能读取本项目目录中的网页文件；签名库、口令文件（如 local.properties）与隐藏文件（如 .git、.env）不会提供，也不会使用移动数据。\n\n投射期间屏幕保持常亮。离开本页面，或本页面在后台超过 %1$d 分钟时自动停止。</item>
+    </plurals>
+    <string name="website_cast_intro_start">开始投射</string>
+    <string name="website_cast_no_network_title">没有可用的局域网</string>
+    <string name="website_cast_no_network_message">请连接 WLAN 或以太网，或打开本机热点后再试。投射不会使用移动数据。</string>
+    <string name="website_cast_network_settings">网络设置</string>
+    <string name="website_cast_status">正在投射到局域网</string>
+    <string name="website_cast_waiting">正在等待局域网连接…</string>
+    <string name="website_cast_copy">复制地址 %1$s</string>
+    <string name="website_cast_copied">地址已复制</string>
+    <string name="website_cast_share">分享地址</string>
+    <string name="website_cast_stop">停止投射</string>
+    <string name="website_cast_failed">无法开始投射：%1$s</string>
+    <string name="website_cast_project_changed">已打开其它项目，投射已停止。</string>
+</resources>

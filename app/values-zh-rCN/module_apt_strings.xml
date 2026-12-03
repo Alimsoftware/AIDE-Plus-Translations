@@ -7,11 +7,9 @@
     <string name="module_apt_kapt_note">kapt 适用于 Kotlin 源码。AIDE+ ECJ 仅处理 Java 源码；Kotlin 源码请改用 KSP。</string>
     <string name="module_apt_lombok">Lombok 需要编译器代理，ART 上的 ECJ 无法加载；@Data 等注解不会生效。</string>
     <string name="module_apt_butterknife">ButterKnife 依赖 javac 内部 API，无法在 ECJ 下运行；请改用 ViewBinding。</string>
-    <string name="module_apt_unconfigured">未配置 · 添加处理器</string>
     <string name="module_apt_add">添加处理器</string>
     <string name="module_apt_arguments">处理器参数（-A）</string>
     <string name="module_apt_complex">复杂参数 · 查看脚本（只读）</string>
-    <string name="module_apt_arguments_unconfigured">未配置 · 添加参数</string>
     <string name="module_apt_argument_add">添加参数</string>
     <string name="module_apt_key">参数键</string>
     <string name="module_apt_value">参数值</string>

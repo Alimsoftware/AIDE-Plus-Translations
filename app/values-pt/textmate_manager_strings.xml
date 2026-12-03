@@ -23,9 +23,6 @@
     <string name="tm_replace_import">Substituir e importar</string>
     <string name="tm_conflicts">O scope existente ou as associações selecionadas serão substituídos. As restantes definições e os recursos integrados são mantidos.</string>
     <string name="tm_missing">Includes locais em falta: %1$s. Não serão descarregados.</string>
-    <string name="tm_enabled">Ativado</string>
-    <string name="tm_disabled">Desativado</string>
-    <string name="tm_empty">Nenhuma entrada correspondente</string>
     <string name="tm_details">Detalhes</string>
     <string name="tm_remove">Desinstalar gramática externa</string>
     <string name="tm_restore">Restaurar gramática integrada</string>

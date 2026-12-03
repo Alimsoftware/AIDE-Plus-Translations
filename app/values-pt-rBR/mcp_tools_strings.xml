@@ -6,7 +6,6 @@
     <string name="mcp_tools_loading">Carregando ferramentas…</string>
     <string name="mcp_tools_server_off">O servidor MCP local está desligado. Estas configurações valem quando você ligá-lo.</string>
     <string name="mcp_tools_writes_off">As ferramentas de edição ficam fechadas até ativar “Permitir alterações de arquivos”.</string>
-    <string name="mcp_tools_execute_note">Por padrão, o AIDE+ pede sua aprovação sempre que um cliente externo chama uma destas ferramentas (o AIDE+ precisa estar em primeiro plano). Toque numa ferramenta e escolha “Automático” para deixar de perguntar.</string>
     <string name="mcp_tools_group_read">Somente leitura</string>
     <string name="mcp_tools_group_write">Editar arquivos</string>
     <string name="mcp_tools_group_execute">Comandos e serviços externos</string>

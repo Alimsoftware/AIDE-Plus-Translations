@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ph_plugin_failed">Ocorreu um erro no plugin “%1$s”</string>
+    <string name="ph_plugin_crashed">O plugin “%1$s” falhou</string>
+    <string name="ph_reload">Recarregar</string>
+    <string name="ph_view_log">Ver registo</string>
+    <string name="ph_disable">Desativar</string>
+    <string name="ph_disabled_title">Plugin desativado</string>
+    <string name="ph_disabled_message">O AIDE+ parou da última vez enquanto executava %1$s, por isso foi desativado automaticamente. Pode voltar a ativá-lo na página Plugins.</string>
+    <string name="ph_disabled_view">Ver</string>
+    <string name="ph_disabled_ok">Entendi</string>
+    <string name="ph_error_last">Ocorreu um erro: %1$s</string>
+    <string name="ph_error_crashed">O processo que executava este plugin parou, por isso foi desativado automaticamente: %1$s</string>
+    <string name="ph_error_crashed_loading">O processo que carregava este plugin parou, por isso foi desativado automaticamente</string>
+    <string name="ph_error_details">Detalhes do erro</string>
+    <plurals name="ph_error_count">
+        <item quantity="one">%1$d vez</item>
+        <item quantity="many">%1$d vezes</item>
+        <item quantity="other">%1$d vezes</item>
+    </plurals>
+    <string name="ph_error_clear">Limpar registo</string>
+    <string name="ph_error_close">Fechar</string>
+    <string name="ph_error_copied">Copiado</string>
+    <string name="ph_unresponsive">A pré-visualização deixou de responder</string>
+    <string name="ph_process_stopped">O processo dos plugins parou</string>
+    <string name="ph_disabled_now">O processo dos plugins parou por causa de %1$s, por isso foi desativado. Pode voltar a ativá-lo na página Plugins.</string>
+    <string name="ph_isolated">Executar plugins num processo separado</string>
+    <string name="ph_isolated_summary">O AIDE+ continua a funcionar quando um plugin falha</string>
+    <string name="ph_in_app">Executar no processo da aplicação</string>
+    <string name="ph_in_app_summary">Ative se o plugin não funcionar bem no processo separado</string>
+    <string name="ph_in_app_required">Usa funcionalidades que não funcionam no processo separado</string>
+</resources>

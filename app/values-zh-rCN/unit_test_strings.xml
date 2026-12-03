@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="unit_test_menu">运行单元测试</string>
+    <string name="unit_test_console_title">单元测试</string>
+    <string name="unit_test_none">项目里没有单元测试（src/test/java 或 src/test/kotlin）</string>
+    <string name="unit_test_scope_title">运行哪些测试？</string>
+    <string name="unit_test_scope_all">全部测试</string>
+    <string name="unit_test_scope_class">只运行 %1$s</string>
+    <string name="unit_test_engine_unavailable">代码分析服务没有运行，无法编译测试，请稍后再试</string>
+    <string name="unit_test_progress_preparing">准备单元测试…</string>
+    <string name="unit_test_progress_libraries">转换测试依赖为 dex…</string>
+    <string name="unit_test_progress_tests">转换测试类为 dex…</string>
+    <string name="unit_test_none_compiled">没有编译好的测试类，请检查 src/test 里的错误</string>
+    <string name="unit_test_no_program">找不到构建产物：%1$s</string>
+    <string name="unit_test_junit_missing">测试类路径里没有测试框架，请在 build.gradle 里添加 testImplementation \'junit:junit:4.13.2\'（JUnit 4）或 testImplementation \'org.junit.jupiter:junit-jupiter:5.14.4\'（JUnit 5）</string>
+    <string name="unit_test_jupiter_engine_missing">JUnit 5 测试需要 Jupiter 引擎：请改用 testImplementation \'org.junit.jupiter:junit-jupiter:5.14.4\'（不要只写 junit-jupiter-api），或添加 testRuntimeOnly \'org.junit.jupiter:junit-jupiter-engine\'</string>
+    <string name="unit_test_platform_launcher_missing">JUnit 5 测试需要 JUnit Platform 启动器：请添加 testRuntimeOnly \'org.junit.platform:junit-platform-launcher\'，版本与 JUnit 对应（JUnit 5 用 1.x，JUnit 6 用相同版本）</string>
+    <string name="unit_test_prepare_failed">准备单元测试失败：%1$s</string>
+    <string name="unit_test_out_passed">✓ %1$s（%2$d 毫秒）</string>
+    <string name="unit_test_out_failed">✗ %1$s（%2$d 毫秒）</string>
+    <string name="unit_test_out_skipped">○ %1$s（已跳过）</string>
+    <string name="unit_test_out_summary">共运行 %1$d 个测试：通过 %2$d，失败 %3$d，跳过 %4$d，用时 %5$s 秒</string>
+    <string name="unit_test_out_no_tests">没有找到 JUnit 测试</string>
+    <string name="unit_test_out_load_failed">无法加载 %1$s：%2$s</string>
+    <string name="unit_test_out_platform_failed">JUnit Platform 无法运行测试：%1$s</string>
+</resources>

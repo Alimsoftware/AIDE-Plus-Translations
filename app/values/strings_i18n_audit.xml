@@ -58,9 +58,6 @@
     <string name="logcat_shizuku_start_failed">Cannot start Shizuku log service: %1$s</string>
     <string name="logcat_shizuku_read_failed">Cannot read Shizuku logs: %1$s</string>
     <string name="logcat_process_exited">Log process exited (status %1$d)</string>
-    <string name="file_log_overlay_close">Close floating window</string>
-    <string name="file_log_overlay_open">Open floating window</string>
-    <string name="file_log_overlay_path">Change floating log file path</string>
     <string name="git_commit_action">Commit…</string>
     <string name="git_discard_action">Discard…</string>
     <string name="trainer_show_errors">Show errors</string>
@@ -93,8 +90,8 @@
     <string name="api_added">Added in API %1$d</string>
     <string name="api_deprecated">Deprecated in API %1$d</string>
     <string name="api_removed">Removed in API %1$d</string>
+    <string name="completion_view_full">Show full entry</string>
     <string name="completion_view_docs">View documentation</string>
-    <string name="kotlin_no_fix">No Kotlin fix is available on the current line</string>
     <string name="logs_compressing">Compressing logs</string>
     <string name="app_main_activity_missing">The app was installed, but its main Activity cannot be found</string>
     <string name="app_install_failed">Installation failed</string>
@@ -117,10 +114,6 @@
     <string name="crash_share">Share</string>
     <string name="crash_share_image">Share image</string>
     <string name="crash_logs_saved">Crash logs saved in %1$s</string>
-    <string name="log_inject_title">Inject logging tools</string>
-    <string name="log_inject_done">Logging tools injected</string>
-    <string name="log_inject_failed">Injection failed</string>
-    <string name="log_inject_error">Injection failed: %1$s</string>
     <string name="errors_filter_errors">Errors</string>
     <string name="errors_filter_warnings">Warnings</string>
     <string name="errors_filter_all">All</string>
@@ -129,7 +122,6 @@
     <string name="module_kotlin_plugins_note">Write standard Gradle plugin declarations (plugins { id … }) so Gradle and AIDE+ compile consistently; enabling Parcelize or kotlinx.serialization also adds the required runtime dependencies</string>
     <string name="permission_notifications_required">To use the foreground service, grant notification permission to %1$s. Tap OK to open Settings, select %1$s and enable permission.</string>
     <string name="permission_all_files_required">To access files on your device, grant All files access to %1$s. Tap OK to open Settings, select %1$s and enable access.</string>
-    <string name="log_inject_message">Inject logging tools into the current project.\n\nAfter injection, check settings.gradle and the main module build.gradle.\n\nA library module named liblog is extracted into the project root. Ensure no module with that name exists before generating it, or packaging may fail.</string>
     <plurals name="module_dependencies_count">
         <item quantity="one">%1$d dependency · long-press to select multiple</item>
         <item quantity="other">%1$d dependencies · long-press to select multiple</item>
@@ -202,11 +194,8 @@
         <item quantity="other">%1$d compilation errors</item>
     </plurals>
     <string name="build_errors_listed">%1$s (first %2$d listed)</string>
+    <string name="build_aapt1_removal_notice">This build uses aapt1, which will be removed in the next version. Turn on “Enable aapt2” in the build settings.</string>
     <string name="build_aapt2_phase">AAPT2: compile and link resources</string>
-    <string name="file_log_debug">Debug (D)</string>
-    <string name="file_log_warning">Warning (W)</string>
-    <string name="file_log_error">Error (E)</string>
-    <string name="file_log_info">Info (I)</string>
     <string name="project_library_added">Library added</string>
     <string-array name="maven_query_modes">
         <item>Fuzzy search</item>
@@ -243,22 +232,7 @@
     <string name="files_create_class">Create class</string>
     <string name="java_main_method_missing">There is no main method to run in this project!</string>
     <string name="build_error_clip_title">AIDE build error</string>
-    <string name="ndk_project_native_code">This project contains native code.</string>
     <string name="ndk_native_development">Native development (C/C++)</string>
-    <string name="ndk_install_binaries">Install binaries for native code (C/C++)</string>
-    <string name="ndk_binaries_outdated">AIDE NDK Binaries package is outdated</string>
-    <string name="ndk_support_outdated">NDK Support package is outdated</string>
-    <string name="ndk_aide_outdated">AIDE is outdated</string>
-    <string name="ndk_install_support">Install support for native code (C/C++)</string>
-    <string name="ndk_download_support">Download support for native code (C/C++)</string>
-    <string name="ndk_insufficient_space">There does not seem to be enough space on internal storage. At least 200MB are required. Continue anyway?</string>
-    <string name="ndk_install_urls">%1$s\n\nInstall using one of these URLs:\n%2$s\n\n%3$s</string>
-    <string name="ndk_x86_unsupported">%1$s\n\nNative development is not supported on x86 devices running Android 10 or later.</string>
-    <string name="ndk_binaries_download_prompt">%1$s\n\nInstall AIDE NDK Binaries (for Android 10+) and AIDE NDK Support to build apps using C or C++. Download AIDE NDK Binaries (for Android 10+) now?</string>
-    <string name="ndk_binaries_update_prompt">%1$s\n\nAIDE NDK Binaries (for Android 10+) is outdated. Open Play Store to update?</string>
-    <string name="ndk_support_update_prompt">%1$s\n\nAIDE NDK Support is outdated. Open Play Store to update?</string>
-    <string name="ndk_aide_update_prompt">%1$s\n\nYour AIDE version is outdated and does not support the updated AIDE NDK Support package. Open Play Store to update?</string>
-    <string name="ndk_support_incomplete_prompt">%1$s\n\nAIDE NDK Support is not fully installed. Open it to download the expansion file?</string>
-    <string name="ndk_support_download_prompt">%1$s\n\nNative code support lets you build apps using C or C++ and requires about 750MB of internal storage after installation. Download the package now?</string>
+    <string name="ndk_install_prompt">This project contains native code (C/C++). Building it needs the NDK: install one in the toolchain manager.</string>
     <string name="terminal_show">Show terminal</string>
 </resources>

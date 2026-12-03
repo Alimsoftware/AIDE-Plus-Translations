@@ -51,14 +51,7 @@
     <string name="toolchain_requires_api">Requires Android API %1$d or later</string>
     <string name="toolchain_sources">Sources and licenses</string>
     <string name="toolchain_sources_info">Download catalog: collected only from MrIkso/AndroidIDE-NDK and ZeroAicy/AIDE-Ndk-Install, including third-party assets explicitly referenced by their installation scripts. Labels name the actual hosting repository; each entry records its source script or release. Existing installed versions outside the catalog remain usable, including OLLVM; no OLLVM download is currently offered.\n\nhttps://github.com/MrIkso/AndroidIDE-NDK\nhttps://github.com/ZeroAicy/AIDE-Ndk-Install\n\nInstaller adaptations: ZeroAicy/AIDE-Ndk-Install (AGPL-3.0), originally by MrIkso. Original package licenses and upstream notices in assets/toolchains are retained. Downloads use SHA-256 verification and separate version directories without overwriting installed tools.</string>
-    <string name="toolchain_kotlin_title">Kotlin compiler</string>
-    <string name="toolchain_kotlin_import">Import kotlinc toolchain from file…</string>
-    <string name="toolchain_kotlin_missing">Not installed. Build the archive with tools/kotlinc-toolchain and import the .zip here; .kt files cannot be compiled until then.</string>
-    <string name="toolchain_kotlin_installed">Installed: kotlinc %1$s</string>
-    <string name="toolchain_kotlin_importing">Verifying and installing the Kotlin toolchain…</string>
-    <string name="toolchain_kotlin_import_done">Kotlin toolchain %1$s installed. Restart AIDE+ so the code engine loads it.</string>
-    <string name="toolchain_kotlin_import_failed">Kotlin toolchain import failed: %1$s</string>
-    <string name="toolchain_kotlin_uninstall_confirm">Delete the installed %1$s? Re-import the archive to use it again.</string>
+    <string name="toolchain_kotlin_missing">Not installed. Download kotlinc or install it from a file in toolchain management; .kt files cannot be compiled until then.</string>
     <string name="toolchain_status_heading">Status</string>
     <string name="toolchain_search_versions">Search versions</string>
     <string name="toolchain_active_overview">NDK (ndk-build): %1$s\nCMake: selected by each project</string>
@@ -100,7 +93,7 @@
     <string name="toolchain_mirror_custom_title">Custom mirror prefix</string>
     <string name="toolchain_mirror_hint">HTTPS prefix placed in front of the GitHub address, for example https://example.com/https://github.com/… Leave empty for a direct connection.</string>
     <string name="toolchain_mirror_invalid">Enter an HTTPS prefix of a mirror, not a GitHub address</string>
-    <string name="toolchain_mirror_note">Only NDK and CMake downloads use this source. Downloads are still checked against the catalog size and SHA-256, so a mirror cannot deliver a different file. Public mirrors may throttle, change domain or shut down; the installer falls back to a direct connection when one fails.</string>
+    <string name="toolchain_mirror_note">NDK, CMake, language server and AI tool downloads use this source. NDK and CMake are still checked against the size and SHA-256 listed in the app. The version list of the other components is read from GitHub first; when it has to come through this source as well, you are told before installing. Public mirrors may throttle, change domain or shut down; the installer falls back to a direct connection when one fails.</string>
     <string name="toolchain_filter_installed">Installed</string>
     <string name="toolchain_filter_available">Available</string>
     <string name="toolchain_filter_stable">Stable</string>
@@ -108,18 +101,24 @@
     <string name="toolchain_filter_ollvm">OLLVM</string>
     <string name="toolchain_active">Active · ndk-build</string>
     <string name="toolchain_installing">Installing…</string>
+    <string name="toolchain_queued">Queued</string>
+    <string name="toolchain_queue_remove">Remove from queue</string>
+    <string name="toolchain_cancel_this">Cancel this installation</string>
+    <plurals name="toolchain_queue_waiting">
+        <item quantity="one">%d more queued</item>
+        <item quantity="other">%d more queued</item>
+    </plurals>
     <string name="toolchain_update_available">Installed · update available</string>
     <string name="toolchain_info">Package details</string>
     <string name="toolchain_package_summary">%1$s · %2$s</string>
     <string name="toolchain_package_info">Version: %1$s\n\nURL: %2$s\n\nSHA-256: %3$s\n\nArchive root: %4$s\nExpanded size: %5$s\n\nSource: %6$s\n\nInstall directory: %7$s</string>
     <string name="toolchain_local_title">%1$s %2$s</string>
     <string name="toolchain_local_source">Local directory · not in catalog</string>
-    <string name="toolchain_bundled_source">Included in this app · no download needed</string>
     <string name="toolchain_download_storage">Download &amp; storage</string>
     <string name="toolchain_no_matches">No matching versions. Change the search or filters.</string>
     <string name="toolchain_compat_warning">The active ndk-build NDK is missing or incompatible. Install or activate a compatible NDK; CMake builds still use the project’s configured version.</string>
     <string name="toolchain_refresh">Refresh inventory</string>
-    <string name="toolchain_script_failed">Installation script failed (exit %1$d). Open status details for diagnostic output.</string>
+    <string name="toolchain_extract_memory">Unpacking this version needs about %1$d MB of free memory. Close other projects and try again, or choose another version.</string>
     <string name="toolchain_busybox_missing">libbusybox.so is missing from the APK. Check native library extraction.</string>
     <string name="toolchain_busybox_permission">Cannot set BusyBox permissions.</string>
     <string name="toolchain_busybox_list_failed">Cannot read the BusyBox applet list (exit %1$d).</string>
@@ -127,9 +126,5 @@
     <string name="toolchain_busybox_installing">Installing BusyBox…</string>
     <string name="toolchain_command_timeout">Command timed out: %1$s</string>
     <string name="toolchain_check_failed">Tool check failed (exit %1$d): %2$s</string>
-    <string name="toolchain_extract_detail">Extracting %1$s\n%2$s</string>
     <string name="toolchain_unknown_version">Unknown toolchain version.</string>
-    <string name="toolchain_kotlin_source">Local compiler</string>
-    <string name="toolchain_bundled_title">Bundled Kotlin %1$s</string>
-    <string name="toolchain_removing">Uninstalling…</string>
 </resources>

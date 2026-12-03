@@ -36,7 +36,7 @@
     <string name="settings_page_project">项目</string>
     <string name="settings_page_project_summary">新建项目默认值、类头注释与开源许可证</string>
     <string name="settings_page_scm">版本控制与同步</string>
-    <string name="settings_page_scm_summary">Git 身份、凭据与 Dropbox</string>
+    <string name="settings_page_scm_summary">Git 身份与凭据</string>
     <string name="settings_page_ai">AI 助手</string>
     <string name="settings_page_ai_summary">AI 助手与本机 MCP 服务</string>
     <string name="settings_page_translate">翻译</string>
@@ -45,7 +45,6 @@
     <string name="settings_page_lab_summary">隐私、详细日志、引擎通信与实验性功能</string>
     <string name="settings_page_about">关于</string>
     <string name="settings_page_about_summary">版本、更新与交流群</string>
-    <string name="settings_search">搜索设置</string>
     <string name="settings_search_hint">搜索全部设置</string>
     <string name="settings_search_empty">没有与“%1$s”相关的设置</string>
     <plurals name="settings_search_result_count">
@@ -62,6 +61,7 @@
     <string name="settings_section_build">构建</string>
     <string name="settings_section_project">项目</string>
     <string name="settings_section_extension">扩展</string>
+    <string name="settings_section_plugins">插件</string>
     <string name="settings_section_other">其他</string>
     <string name="st_cat_language">语言</string>
     <string name="st_cat_theme">主题</string>

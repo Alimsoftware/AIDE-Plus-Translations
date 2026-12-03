@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ph_plugin_failed">Plugin “%1$s” ran into an error</string>
+    <string name="ph_plugin_crashed">Plugin “%1$s” crashed</string>
+    <string name="ph_reload">Reload</string>
+    <string name="ph_view_log">View log</string>
+    <string name="ph_disable">Disable</string>
+    <string name="ph_disabled_title">Plugin disabled</string>
+    <string name="ph_disabled_message">AIDE+ stopped last time while running %1$s, so it was disabled automatically. You can enable it again on the Plugins page.</string>
+    <string name="ph_disabled_view">View</string>
+    <string name="ph_disabled_ok">Got it</string>
+    <string name="ph_error_last">Ran into an error: %1$s</string>
+    <string name="ph_error_crashed">The process running this plugin stopped, so it was disabled automatically: %1$s</string>
+    <string name="ph_error_crashed_loading">The process loading this plugin stopped, so it was disabled automatically</string>
+    <string name="ph_error_details">Error details</string>
+    <plurals name="ph_error_count">
+        <item quantity="one">%1$d time</item>
+        <item quantity="other">%1$d times</item>
+    </plurals>
+    <string name="ph_error_clear">Clear record</string>
+    <string name="ph_error_close">Close</string>
+    <string name="ph_error_copied">Copied</string>
+    <string name="ph_unresponsive">The preview stopped responding</string>
+    <string name="ph_process_stopped">The plugin process stopped</string>
+    <string name="ph_disabled_now">The process running plugins stopped because of %1$s, so it was disabled. You can enable it again on the Plugins page.</string>
+    <string name="ph_isolated">Run plugins in a separate process</string>
+    <string name="ph_isolated_summary">AIDE+ keeps running when a plugin crashes</string>
+    <string name="ph_in_app">Run in the app process</string>
+    <string name="ph_in_app_summary">Turn this on if the plugin does not work properly in the separate process</string>
+    <string name="ph_in_app_required">Uses features that do not work in the separate process</string>
+</resources>

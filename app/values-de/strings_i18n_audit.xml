@@ -58,9 +58,6 @@
     <string name="logcat_shizuku_start_failed">Shizuku-Protokolldienst kann nicht gestartet werden: %1$s</string>
     <string name="logcat_shizuku_read_failed">Shizuku-Protokolle können nicht gelesen werden: %1$s</string>
     <string name="logcat_process_exited">Protokollprozess beendet (Status %1$d)</string>
-    <string name="file_log_overlay_close">Schwebendes Fenster schließen</string>
-    <string name="file_log_overlay_open">Schwebendes Fenster öffnen</string>
-    <string name="file_log_overlay_path">Pfad der schwebenden Protokolldatei ändern</string>
     <string name="git_commit_action">Committen…</string>
     <string name="git_discard_action">Verwerfen…</string>
     <string name="trainer_show_errors">Fehler anzeigen</string>
@@ -93,8 +90,8 @@
     <string name="api_added">In API %1$d hinzugefügt</string>
     <string name="api_deprecated">In API %1$d veraltet</string>
     <string name="api_removed">In API %1$d entfernt</string>
+    <string name="completion_view_full">Vollständigen Eintrag anzeigen</string>
     <string name="completion_view_docs">Dokumentation anzeigen</string>
-    <string name="kotlin_no_fix">Für die aktuelle Zeile ist keine Kotlin-Korrektur verfügbar</string>
     <string name="logs_compressing">Protokolle werden komprimiert</string>
     <string name="app_main_activity_missing">Die App wurde installiert, aber ihre Haupt-Activity wurde nicht gefunden</string>
     <string name="app_install_failed">Installation fehlgeschlagen</string>
@@ -117,10 +114,6 @@
     <string name="crash_share">Teilen</string>
     <string name="crash_share_image">Bild teilen</string>
     <string name="crash_logs_saved">Absturzprotokolle in %1$s gespeichert</string>
-    <string name="log_inject_title">Protokollwerkzeuge einfügen</string>
-    <string name="log_inject_done">Protokollwerkzeuge eingefügt</string>
-    <string name="log_inject_failed">Einfügen fehlgeschlagen</string>
-    <string name="log_inject_error">Einfügen fehlgeschlagen: %1$s</string>
     <string name="errors_filter_errors">Fehler</string>
     <string name="errors_filter_warnings">Warnungen</string>
     <string name="errors_filter_all">Alle</string>
@@ -129,7 +122,6 @@
     <string name="module_kotlin_plugins_note">Standard-Gradle-Plugin-Deklarationen schreiben (plugins { id … }), damit Gradle und AIDE+ gleich kompilieren; beim Aktivieren von Parcelize oder kotlinx.serialization werden auch benötigte Laufzeitabhängigkeiten ergänzt</string>
     <string name="permission_notifications_required">Für den Vordergrunddienst benötigt %1$s die Benachrichtigungsberechtigung. Mit OK die Einstellungen öffnen, %1$s auswählen und die Berechtigung aktivieren.</string>
     <string name="permission_all_files_required">Für den Zugriff auf Gerätedateien benötigt %1$s Zugriff auf alle Dateien. Mit OK die Einstellungen öffnen, %1$s auswählen und den Zugriff aktivieren.</string>
-    <string name="log_inject_message">Protokollwerkzeuge in das aktuelle Projekt einfügen.\n\nDanach settings.gradle und build.gradle des Hauptmoduls prüfen.\n\nEin Bibliotheksmodul namens liblog wird ins Projektverzeichnis entpackt. Vorher sicherstellen, dass kein gleichnamiges Modul existiert, da sonst das Paketieren fehlschlagen kann.</string>
     <plurals name="module_dependencies_count">
         <item quantity="one">%1$d Abhängigkeit · für Mehrfachauswahl gedrückt halten</item>
         <item quantity="other">%1$d Abhängigkeiten · für Mehrfachauswahl gedrückt halten</item>
@@ -202,11 +194,8 @@
         <item quantity="other">%1$d Kompilierungsfehler</item>
     </plurals>
     <string name="build_errors_listed">%1$s (erste %2$d aufgelistet)</string>
+    <string name="build_aapt1_removal_notice">Dieser Build verwendet aapt1, das in der nächsten Version entfernt wird. Bitte in den Build-Einstellungen „aapt2 aktivieren“ einschalten.</string>
     <string name="build_aapt2_phase">AAPT2: Ressourcen kompilieren und verknüpfen</string>
-    <string name="file_log_debug">Debug (D)</string>
-    <string name="file_log_warning">Warnung (W)</string>
-    <string name="file_log_error">Fehler (E)</string>
-    <string name="file_log_info">Info (I)</string>
     <string name="project_library_added">Bibliothek hinzugefügt</string>
     <string-array name="maven_query_modes">
         <item>Unscharfe Suche</item>
@@ -243,22 +232,7 @@
     <string name="files_create_class">Klasse erstellen</string>
     <string name="java_main_method_missing">Dieses Projekt enthält keine ausführbare main-Methode!</string>
     <string name="build_error_clip_title">AIDE-Build-Fehler</string>
-    <string name="ndk_project_native_code">Dieses Projekt enthält nativen Code.</string>
     <string name="ndk_native_development">Native Entwicklung (C/C++)</string>
-    <string name="ndk_install_binaries">Binärpaket für nativen Code installieren (C/C++)</string>
-    <string name="ndk_binaries_outdated">AIDE NDK Binaries ist veraltet</string>
-    <string name="ndk_support_outdated">NDK-Support-Paket ist veraltet</string>
-    <string name="ndk_aide_outdated">AIDE ist veraltet</string>
-    <string name="ndk_install_support">Unterstützung für nativen Code installieren (C/C++)</string>
-    <string name="ndk_download_support">Unterstützung für nativen Code herunterladen (C/C++)</string>
-    <string name="ndk_insufficient_space">Der interne Speicherplatz scheint nicht auszureichen. Mindestens 200 MB erforderlich. Trotzdem fortfahren?</string>
-    <string name="ndk_install_urls">%1$s\n\nÜber eine dieser URLs installieren:\n%2$s\n\n%3$s</string>
-    <string name="ndk_x86_unsupported">%1$s\n\nNative Entwicklung wird auf x86-Geräten ab Android 10 nicht unterstützt.</string>
-    <string name="ndk_binaries_download_prompt">%1$s\n\nAIDE NDK Binaries (für Android 10+) und AIDE NDK Support installieren, um Apps mit C oder C++ zu erstellen. AIDE NDK Binaries (für Android 10+) jetzt herunterladen?</string>
-    <string name="ndk_binaries_update_prompt">%1$s\n\nAIDE NDK Binaries (für Android 10+) ist veraltet. Zum Aktualisieren den Play Store öffnen?</string>
-    <string name="ndk_support_update_prompt">%1$s\n\nAIDE NDK Support ist veraltet. Zum Aktualisieren den Play Store öffnen?</string>
-    <string name="ndk_aide_update_prompt">%1$s\n\nIhre AIDE-Version ist veraltet und unterstützt das aktualisierte AIDE NDK Support nicht. Zum Aktualisieren den Play Store öffnen?</string>
-    <string name="ndk_support_incomplete_prompt">%1$s\n\nAIDE NDK Support ist nicht vollständig installiert. Zum Herunterladen der Erweiterungsdatei öffnen?</string>
-    <string name="ndk_support_download_prompt">%1$s\n\nUnterstützung für nativen Code ermöglicht Apps mit C oder C++ und belegt nach der Installation etwa 750 MB internen Speicher. Paket jetzt herunterladen?</string>
+    <string name="ndk_install_prompt">Dieses Projekt enthält nativen Code (C/C++). Zum Erstellen wird das NDK benötigt: Installieren Sie es in der Werkzeugkettenverwaltung.</string>
     <string name="terminal_show">Terminal anzeigen</string>
 </resources>

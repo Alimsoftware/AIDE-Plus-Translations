@@ -16,6 +16,25 @@
     <string name="command_files_goto_java">跳转Java文件夹</string>
     <string name="command_files_icon_manager">资源管理</string>
     <string name="preference_title_keystore_password">设置自定义密钥密码</string>
+    <string name="preference_title_cpp_language_server">C/C++ 语言服务器</string>
+    <string name="preference_summary_cpp_language_server">选择 C/C++ 代码的语言服务器：clangd（默认，使用已安装的 NDK）或 clice（需安装，后台索引 + clang-tidy）；没安装 clice 时使用 clangd</string>
+    <string name="course_android_app_basics_7_designer_task">点选画布上的%1$s，用右边缘的“属性”打开属性面板，把 !_android:text_! 改成 %2$s。</string>
+    <string name="course_android_app_basics_8_designer_task">点选%1$s，打开右边缘的“属性”，把 !_android:textSize_! 设为 %2$s。</string>
+    <string name="course_android_app_basics_9_designer_task">点选%1$s，打开右边缘的“属性”，把 !_android:textSize_! 设为 %2$s。</string>
+    <string name="course_android_buttons_2_designer_task">选中文字所在的布局（左边缘“布局”里的布局结构），再在控件仓库里点 Button。</string>
+    <string name="course_android_event_listeners_2_designer_task">点选 TextView，打开右边缘的“属性”，把 !_android:id_! 设为 @+id/%1$s。</string>
+    <string name="course_android_event_listeners_3_designer_task">点选按钮，打开右边缘的“属性”，把 !_android:id_! 设为 @+id/%1$s1。</string>
+    <string name="course_android_hello_world_2_designer_task">点选画布上的%1$s，用右边缘的“属性”打开属性面板，把 !_android:text_! 改成 %2$s。</string>
+    <string name="course_android_images_2_designer_task">在布局结构（左边缘的“布局”）里选中背景布局，打开右边缘的“属性”，把 !_android:background_! 设为 %1$s。</string>
+    <string name="course_android_images_3_designer_task">点选文字，打开右边缘的“属性”，把 !_android:textColor_! 设为白色 %1$s。</string>
+    <string name="course_android_images_4_designer_task">选中文字所在的布局（左边缘“布局”里的布局结构），再在控件仓库里点 ImageView。</string>
+    <string name="course_android_images_5_designer_task">点选图片，打开右边缘的“属性”，把 !_android:src_! 设为 %1$s。</string>
+    <string name="course_android_images_6_designer_task">布局设计器暂时不能从图库导入图片：可以用文件浏览器把一张图片复制到这个项目的 !_res/drawable_! 目录，再把它设为背景布局的 !_android:background_!。也可以跳过这一步直接继续。</string>
+    <string name="course_android_margins_and_paddings_2_designer_task">点选文字，打开右边缘的“属性”，把 !_android:layout__margin_! 设为 %1$s。</string>
+    <string name="course_android_view_ids_3_designer_task">点选新的 TextView，打开右边缘的“属性”，把 !_android:id_! 设为 @+id/%1$s。</string>
+    <string name="course_android_widgets_2_designer_task">选中%1$s所在的布局（可以点左边缘的“布局”，在布局结构里选），再在控件仓库里点 Button：按钮会加到这个布局的末尾。</string>
+    <string name="course_android_widgets_5_designer_task">选中%1$s按钮所在的布局（左边缘“布局”里的布局结构），再在控件仓库里点 Button。</string>
+    <string name="course_android_widgets_6_designer_task">点选新按钮，打开右边缘的“属性”，把 !_android:text_! 设为 %1$s。</string>
     <string name="qqgroup">QQ群%s</string>
     <string name="create_project_loading">创建项目...</string>
     <string name="start_server">启动 socat</string>
@@ -32,4 +51,7 @@
     <string name="terminal_environment_title">终端环境</string>
     <string name="terminal_environment_summary">管理 Termux 软件包、Linux 发行版和系统 Shell</string>
     <string name="command_find_implementations">查找实现</string>
+    <string name="cpp_server_rename_not_ready">C/C++ 语言服务器还没就绪，请稍后再试</string>
+    <string name="cpp_server_rename_select_symbol">请把光标放在要重命名的符号上</string>
+    <string name="cpp_server_rename_failed">无法重命名这个符号</string>
 </resources>

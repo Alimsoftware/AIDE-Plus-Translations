@@ -10,9 +10,7 @@
     <string name="ol_empty">此文件中没有声明</string>
     <string name="ol_no_match">没有匹配的声明</string>
     <string name="ol_failed">无法读取结构：%1$s</string>
-    <string name="ol_unsupported">文件结构支持 .java、.kt 与 .class 文件</string>
     <string name="ol_flowchart">流程图</string>
-    <string name="ol_flowchart_of">%1$s 的流程图</string>
     <string name="ol_flowchart_failed">无法生成流程图：%1$s</string>
     <string name="ol_flowchart_none">此方法没有方法体</string>
     <string name="ol_copy_mermaid">复制 Mermaid 源码</string>

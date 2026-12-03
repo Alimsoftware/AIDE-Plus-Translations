@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="run_target_not_in_project">这个文件不在当前项目参与编译的源码里，不能运行</string>
+    <string name="run_target_not_ready">项目还在载入，请稍后再运行</string>
+    <string name="run_target_downloading">正在下载依赖，下载完成后再运行一次</string>
+    <string name="run_target_switch_title">切换模块？</string>
+    <string name="run_target_switch_message">这个文件属于模块“%1$s”，当前打开的模块“%2$s”没有依赖它，构建时不会编译到它。要打开“%1$s”并在那里运行吗？</string>
+    <string name="run_target_switch_run">切换并运行</string>
+    <string name="run_java_dex_missing">没有可以运行的产物：找不到 %1$s，请重新构建项目。</string>
+    <string name="run_java_copy_failed">无法准备程序：%1$s</string>
+    <string name="run_java_class_missing">构建产物里没有类 %1$s。请确认它所在的文件在当前项目的源码目录里，然后重新构建。</string>
+    <string name="run_java_main_missing">类 %1$s 没有可以运行的 main 方法。</string>
+    <string name="run_java_constructor_missing">类 %1$s 的 main 是实例方法，但没有非 private 的无参构造方法。</string>
+    <string name="run_java_abstract_class">类 %1$s 是抽象类，无法运行它的实例 main 方法。</string>
+    <string name="run_java_arguments">程序参数</string>
+    <string name="run_java_arguments_hint">用空格分隔，引号里的空格保留</string>
+    <string name="run_java_arguments_save">保存</string>
+    <string name="run_java_again">再次运行</string>
+</resources>

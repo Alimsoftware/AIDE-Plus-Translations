@@ -36,7 +36,7 @@
     <string name="settings_page_project">Projects</string>
     <string name="settings_page_project_summary">New project defaults, class headers and license</string>
     <string name="settings_page_scm">Version control and sync</string>
-    <string name="settings_page_scm_summary">Git identity, credentials and Dropbox</string>
+    <string name="settings_page_scm_summary">Git identity and credentials</string>
     <string name="settings_page_ai">AI assistant</string>
     <string name="settings_page_ai_summary">AI assistant and the local MCP service</string>
     <string name="settings_page_translate">Translation</string>
@@ -45,7 +45,6 @@
     <string name="settings_page_lab_summary">Privacy, detailed logs, engine communication and experimental features</string>
     <string name="settings_page_about">About</string>
     <string name="settings_page_about_summary">Version, updates and community</string>
-    <string name="settings_search">Search settings</string>
     <string name="settings_search_hint">Search all settings</string>
     <string name="settings_search_empty">No settings match “%1$s”</string>
     <plurals name="settings_search_result_count">
@@ -63,6 +62,7 @@
     <string name="settings_section_build">Build</string>
     <string name="settings_section_project">Projects</string>
     <string name="settings_section_extension">Extensions</string>
+    <string name="settings_section_plugins">Plugins</string>
     <string name="settings_section_other">Other</string>
     <string name="st_cat_language">Language</string>
     <string name="st_cat_theme">Theme</string>

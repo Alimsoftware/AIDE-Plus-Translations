@@ -6,7 +6,7 @@
     <string name="mcp_tools_loading">Loading tools…</string>
     <string name="mcp_tools_server_off">The local MCP server is off. These settings take effect once you turn it on.</string>
     <string name="mcp_tools_writes_off">Editing tools stay closed until “Allow file changes” is on.</string>
-    <string name="mcp_tools_execute_note">By default, AIDE+ asks you each time an external client calls one of these tools (AIDE+ must be in the foreground). Tap a tool and set it to “Automatic” to stop asking.</string>
+    <string name="mcp_tools_execute_note">By default, AIDE+ asks you each time an external client calls one of these tools (AIDE+ must be in the foreground). Choose “Always allow” in the request, set a tool to “Automatic”, or turn on “Allow without asking” to stop asking.</string>
     <string name="mcp_tools_group_read">Read only</string>
     <string name="mcp_tools_group_write">Edit files</string>
     <string name="mcp_tools_group_execute">Commands and external services</string>
@@ -17,4 +17,11 @@
     <string name="mcp_tools_empty">No tools found</string>
     <string name="mcp_tools_reload">Reload</string>
     <string name="mcp_tools_writes_needed">Turn on “Allow file changes” in the MCP server settings first</string>
+    <string name="mcp_tools_silent">Allow without asking</string>
+    <string name="mcp_tools_silent_summary">Calls from external clients run right away, even while AIDE+ is in the background. Tools you set to “Ask every time” or closed keep that setting.</string>
+    <string name="mcp_tools_silent_confirm">Every tool without its own setting, including commands, builds and web access, will run as soon as a connected client asks, without showing you the request. Only turn this on if you trust every client that has the token.</string>
+    <string name="mcp_tools_silent_enable">Allow</string>
+    <string name="mcp_tools_batch_open">Open selected to external clients</string>
+    <string name="mcp_tools_batch_close">Close selected to external clients</string>
+    <string name="mcp_tools_batch_blocked">Still closed until “Allow file changes” is on: %1$d</string>
 </resources>

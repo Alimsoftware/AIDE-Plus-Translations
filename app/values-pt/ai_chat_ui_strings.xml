@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="ai_process_steps">
+        <item quantity="one">%1$d passo</item>
+        <item quantity="other">%1$d passos</item>
+    </plurals>
+    <string name="ai_process_count_read">%1$d lidos</string>
+    <string name="ai_process_count_search">%1$d pesquisas</string>
+    <string name="ai_process_count_edit">%1$d editados</string>
+    <string name="ai_process_count_delete">%1$d apagados</string>
+    <string name="ai_process_count_run">%1$d executados</string>
+    <string name="ai_process_count_build">%1$d compilações</string>
+    <string name="ai_process_count_git">%1$d operações do Git</string>
+    <string name="ai_process_count_check">%1$d verificações</string>
+    <string name="ai_process_count_agent">%1$d subagente</string>
+    <string name="ai_process_count_other">%1$d outros</string>
+    <string name="ai_process_failed">%1$d com falha</string>
+    <string name="ai_process_expand">Mostrar passos: %1$s</string>
+    <string name="ai_process_collapse">Ocultar passos: %1$s</string>
+    <plurals name="ai_process_earlier">
+        <item quantity="one">%1$d passo anterior · toque para mostrar</item>
+        <item quantity="other">%1$d passos anteriores · toque para mostrar</item>
+    </plurals>
+    <string name="ai_prompt_waiting_choice">Aguardando a sua resposta (acima da caixa de texto)</string>
+    <string name="ai_prompt_waiting_plan">O plano aguarda a sua aprovação (acima da caixa de texto)</string>
+    <string name="ai_calls_show_all">Mostrar as %1$d chamadas</string>
+    <string name="ai_call_description">%1$s, %2$s</string>
+    <string name="ai_call_waiting">Aguardando a sua aprovação (acima da caixa de texto)</string>
+    <string name="ai_call_allowed">Permitido</string>
+    <string name="ai_call_denied">Recusado</string>
+    <string name="ai_call_dismissed">Interrompida antes da sua resposta — não executada</string>
+    <string name="ai_calls_queued">Na fila</string>
+    <plurals name="ai_subagent_calls">
+        <item quantity="one">%1$d chamada interna</item>
+        <item quantity="other">%1$d chamadas internas</item>
+    </plurals>
+    <string name="ai_subagent_expand">Mostrar chamadas internas: %1$s</string>
+    <string name="ai_subagent_collapse">Ocultar chamadas internas: %1$s</string>
+    <string name="ai_status_tool_many">Passo %1$d/%2$d · executando %3$s (%4$d de %5$d)</string>
+    <string name="ai_status_approval">Passo %1$d/%2$d · aguardando a sua aprovação para %3$s</string>
+    <string name="ai_status_choice">Passo %1$d/%2$d · aguardando a sua resposta</string>
+    <string name="ai_status_plan">Passo %1$d/%2$d · aguardando a aprovação do plano</string>
+    <string name="ai_status_retry">O pedido falhou (%1$s), nova tentativa em breve (%2$d de %3$d)</string>
+    <string name="ai_stop_cancelled">Interrompido</string>
+    <string name="ai_stop_cancelled_step">Interrompido no passo %1$d</string>
+    <string name="ai_stop_paused">Pausado</string>
+    <string name="ai_stop_max_steps">Pausado após %1$d passos</string>
+    <string name="ai_stop_max_steps_detail">Cada execução pode dar até %1$d passos. Continue para mais %1$d, ou aumente o limite e continue.</string>
+    <string name="ai_stop_truncated">A resposta foi cortada</string>
+    <string name="ai_stop_empty">O modelo devolveu uma resposta vazia</string>
+    <string name="ai_stop_filtered">O fornecedor bloqueou esta resposta</string>
+    <string name="ai_stop_context">A conversa já não cabe na janela de contexto</string>
+    <string name="ai_stop_context_detail">Compacte a conversa e continue, ou mude para um modelo com mais contexto.</string>
+    <string name="ai_stop_scope">O projeto ou a conversa mudou, por isso esta rodada parou</string>
+    <string name="ai_stop_interrupted">O app foi fechado durante esta rodada</string>
+    <string name="ai_stop_error_network">Não foi possível contactar o fornecedor</string>
+    <string name="ai_stop_error_timeout">O pedido expirou</string>
+    <string name="ai_stop_error_stream">A resposta foi interrompida a meio</string>
+    <string name="ai_stop_error_rate_limit">Pedidos a mais (limitado)</string>
+    <string name="ai_stop_error_overloaded">O fornecedor está ocupado</string>
+    <string name="ai_stop_error_server">Erro no servidor do fornecedor</string>
+    <string name="ai_stop_error_auth">A chave de API é inválida ou não tem acesso</string>
+    <string name="ai_stop_error_quota">Sem cota ou créditos</string>
+    <string name="ai_stop_error_bad_request">O fornecedor recusou o pedido</string>
+    <string name="ai_stop_error_other">O pedido falhou</string>
+    <string name="ai_stop_error_detail_http">HTTP %1$d: %2$s</string>
+    <string name="ai_stop_interrupted_calls">Chamadas interrompidas: %1$s</string>
+    <plurals name="ai_stop_not_started">
+        <item quantity="one">Mais %1$d chamada deste passo não começou.</item>
+        <item quantity="other">Mais %1$d chamadas deste passo não começaram.</item>
+    </plurals>
+    <string name="ai_stop_action_raise">Mais passos</string>
+    <string name="ai_stop_action_settings">Definições</string>
+    <string name="ai_stop_action_model">Modelo</string>
+    <string name="ai_stop_action_compact">Compactar</string>
+    <string name="ai_steps_title">Limite de passos (agora %1$d)</string>
+    <plurals name="ai_steps_value">
+        <item quantity="one">%1$d passo</item>
+        <item quantity="other">%1$d passos</item>
+    </plurals>
+    <string name="ai_steps_custom">Personalizado…</string>
+    <string name="ai_steps_range">Introduza um número inteiro de %1$d a %2$d.</string>
+    <plurals name="ai_steps_saved">
+        <item quantity="one">Limite de passos definido para %1$d.</item>
+        <item quantity="other">Limite de passos definido para %1$d.</item>
+    </plurals>
+    <string name="ai_approve_scope_always">“Permitir sempre” vale só para %1$s e deixa de perguntar daqui em diante. Pode reverter em Gerir › Extensões e segurança › Segurança.</string>
+    <string name="ai_approve_scope_session">“Permitir nesta conversa” deixa de perguntar sobre %1$s só nesta conversa. Uma conversa nova volta a perguntar.</string>
+    <string name="ai_menu_context_usage">Contexto e uso</string>
+    <string name="ai_menu_more">Mais opções</string>
+    <string name="ai_attach_panel_title">Adicionar</string>
+    <string name="ai_model_chip_thinking">%1$s · %2$s</string>
+    <string name="ai_model_chip_description">Modelo: %1$s, esforço de raciocínio: %2$s</string>
+    <string name="ai_header_subtitle">%1$s · %2$s</string>
+    <string name="ai_changes_checkpoint_hint">Fazer commit das alterações atuais no repositório Git do projeto (acrescenta um commit, nunca reverte).</string>
+</resources>

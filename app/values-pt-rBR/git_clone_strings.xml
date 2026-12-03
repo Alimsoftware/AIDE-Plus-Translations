@@ -17,7 +17,6 @@
     <string name="git_clone_progress_count">%1$s — concluído: %2$d</string>
     <string name="git_clone_default_branch_error">Não é possível determinar o branch padrão remoto para um clone superficial.</string>
     <string name="git_clone_auth_title">Autenticação</string>
-    <string name="git_clone_auth_default">Sem credenciais salvas (pode inserir nesta clonagem)</string>
     <string name="git_clone_auth_anonymous">Tentar sem credenciais</string>
     <string name="git_clone_auth_saved">Usar credenciais salvas para %1$s</string>
     <string name="git_clone_auth_ssh">Usar a chave SSH configurada</string>

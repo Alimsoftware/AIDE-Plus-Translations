@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="whats_new_translate">翻译更新内容</string>
+    <string name="whats_new_history">历史版本</string>
+    <string name="whats_new_expand_details">展开详情</string>
+    <string name="whats_new_collapse_details">收起详情</string>
+    <plurals name="whats_new_item_count">
+        <item quantity="one">%1$d 项</item>
+        <item quantity="other">%1$d 项</item>
+    </plurals>
 </resources>

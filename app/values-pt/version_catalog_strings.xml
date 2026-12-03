@@ -13,7 +13,7 @@
     <string name="vc_edit">Editar entrada</string>
     <string name="vc_alias">Nome alternativo</string>
     <string name="vc_toml_value">Valor TOML</string>
-    <string name="vc_edit_note">O valor TOML original preserva as restrições de versão avançadas. Uma versão direta vazia permite usar a versão de uma BOM. As alterações ficam num rascunho até guardar o ficheiro.</string>
+    <string name="vc_edit_note">O valor TOML original preserva as restrições de versão avançadas. Uma versão direta vazia permite usar a versão de uma BOM. As alterações ficam num rascunho até guardar o ficheiro. Renomear um nome alternativo também atualiza version.ref e bundles; os scripts Gradle que o usam são listados para confirmação ao salvar.</string>
     <string name="vc_module">Módulo (group:name)</string>
     <string name="vc_version_mode">Modo de versão</string>
     <string name="vc_raw_mode">Usar o valor TOML original</string>
@@ -29,9 +29,6 @@
     <string name="vc_saving">A guardar…</string>
     <string name="vc_saved">Catálogo guardado; projeto e explorador de ficheiros atualizados.</string>
     <string name="vc_conflict">O ficheiro foi alterado fora deste painel. Recarregue-o antes de guardar; o rascunho não foi escrito.</string>
-    <string name="vc_conflict_path">Alteração externa · %1$s</string>
-    <string name="vc_unsaved_path">Rascunho por guardar · %1$s</string>
-    <string name="vc_path">Ficheiro · %1$s</string>
     <string name="vc_error">Não foi possível ler ou guardar o catálogo: %1$s</string>
     <string name="vc_reload">Recarregar</string>
     <string name="vc_reload_confirm">Recarregar o ficheiro e descartar o rascunho atual?</string>
@@ -57,4 +54,8 @@
     <string name="vc_file_hint">Lista arquivos TOML locais da pasta gradle e importações literais from(files(...)) em settings. Catálogos dinâmicos ou publicados não são avaliados. Editar um arquivo não registra um catálogo nem adiciona acessores personalizados ao inspetor de dependências. Mantenha o arquivo pressionado para ver o caminho completo.</string>
     <plurals name="vc_entry_count"><item quantity="one">%1$d entrada</item><item quantity="other">%1$d entradas</item></plurals>
     <plurals name="vc_members"><item quantity="one">%1$d biblioteca</item><item quantity="other">%1$d bibliotecas</item></plurals>
+    <string name="vc_references">Atualizar referências</string>
+    <string name="vc_references_message">Estes arquivos usam os nomes alternativos renomeados. O número indica quantas referências serão alteradas.</string>
+    <string name="vc_references_update">Salvar e atualizar</string>
+    <string name="vc_references_skip">Salvar só o catálogo</string>
 </resources>

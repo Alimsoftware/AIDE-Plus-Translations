@@ -11,6 +11,7 @@ app/values/          英文原文（由 AIDE+ 主仓库自动生成，请不要�
 app/values-zh-rCN/   简体中文 / Simplified Chinese
 app/values-de/       Deutsch
 app/values-pt/       Português
+app/values-pt-rBR/   Português do Brasil / Brazilian Portuguese
 app/values-xx/       新语言 / new languages
 tools/validate.py    与 CI 相同的检查 / the same checks CI runs
 ```

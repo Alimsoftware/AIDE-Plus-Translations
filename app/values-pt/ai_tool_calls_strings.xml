@@ -15,6 +15,5 @@
     <string name="ai_calls_previous">Página anterior</string>
     <string name="ai_calls_next">Próxima página</string>
     <string name="ai_calls_copy_section">Copiar secção completa</string>
-    <string name="ai_calls_item_summary">%1$s · %2$s</string>
     <string name="ai_calls_copy_failed">Não foi possível copiar o conteúdo. Pode continuar a ler todas as páginas.</string>
 </resources>

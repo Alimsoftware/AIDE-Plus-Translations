@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="unit_test_menu">Unit-Tests ausführen</string>
+    <string name="unit_test_console_title">Unit-Tests</string>
+    <string name="unit_test_none">Dieses Projekt hat keine Unit-Tests (src/test/java oder src/test/kotlin)</string>
+    <string name="unit_test_scope_title">Welche Tests ausführen?</string>
+    <string name="unit_test_scope_all">Alle Tests</string>
+    <string name="unit_test_scope_class">Nur %1$s</string>
+    <string name="unit_test_engine_unavailable">Der Codeanalyse-Dienst läuft nicht, daher können die Tests nicht kompiliert werden. Bitte gleich noch einmal versuchen.</string>
+    <string name="unit_test_progress_preparing">Unit-Tests werden vorbereitet…</string>
+    <string name="unit_test_progress_libraries">Testbibliotheken werden in dex umgewandelt…</string>
+    <string name="unit_test_progress_tests">Testklassen werden in dex umgewandelt…</string>
+    <string name="unit_test_none_compiled">Keine kompilierten Testklassen. Bitte src/test auf Fehler prüfen.</string>
+    <string name="unit_test_no_program">Build-Ausgabe nicht gefunden: %1$s</string>
+    <string name="unit_test_junit_missing">Kein Test-Framework im Test-Klassenpfad. Füge testImplementation \'junit:junit:4.13.2\' (JUnit 4) oder testImplementation \'org.junit.jupiter:junit-jupiter:5.14.4\' (JUnit 5) zu build.gradle hinzu.</string>
+    <string name="unit_test_jupiter_engine_missing">JUnit-5-Tests benötigen die Jupiter-Engine. Verwende testImplementation \'org.junit.jupiter:junit-jupiter:5.14.4\' statt nur junit-jupiter-api oder füge testRuntimeOnly \'org.junit.jupiter:junit-jupiter-engine\' hinzu.</string>
+    <string name="unit_test_platform_launcher_missing">JUnit-5-Tests benötigen den JUnit-Platform-Launcher. Füge testRuntimeOnly \'org.junit.platform:junit-platform-launcher\' in der zu JUnit passenden Version hinzu (1.x für JUnit 5, dieselbe Version für JUnit 6).</string>
+    <string name="unit_test_prepare_failed">Die Unit-Tests konnten nicht vorbereitet werden: %1$s</string>
+    <string name="unit_test_out_passed">✓ %1$s (%2$d ms)</string>
+    <string name="unit_test_out_failed">✗ %1$s (%2$d ms)</string>
+    <string name="unit_test_out_skipped">○ %1$s (übersprungen)</string>
+    <string name="unit_test_out_summary">Tests: %1$d, bestanden: %2$d, fehlgeschlagen: %3$d, übersprungen: %4$d, Zeit: %5$s s</string>
+    <string name="unit_test_out_no_tests">Keine JUnit-Tests gefunden.</string>
+    <string name="unit_test_out_load_failed">%1$s kann nicht geladen werden: %2$s</string>
+    <string name="unit_test_out_platform_failed">JUnit Platform konnte die Tests nicht ausführen: %1$s</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="color_picker_title">Choose color</string>
+    <string name="color_picker_open">Open color picker</string>
+    <string name="color_picker_tab_custom">Custom</string>
+    <string name="color_picker_tab_resources">Resources</string>
+    <string name="color_picker_tab_theme">Theme</string>
+    <string name="color_picker_panel">Saturation %1$d%%, brightness %2$d%%</string>
+    <string name="color_picker_more_saturated">Increase saturation</string>
+    <string name="color_picker_less_saturated">Decrease saturation</string>
+    <string name="color_picker_brighter">Increase brightness</string>
+    <string name="color_picker_darker">Decrease brightness</string>
+    <string name="color_picker_hue">Hue %1$d°</string>
+    <string name="color_picker_opacity">Opacity %1$d%%</string>
+    <string name="color_picker_recent">Recently used</string>
+    <string name="color_picker_recent_color">Recently used color %1$s</string>
+    <string name="color_picker_restore">Restore %1$s</string>
+    <string name="color_picker_selected">Selected color %1$s</string>
+    <string name="color_picker_invalid_rgb">Enter #RGB or #RRGGBB</string>
+    <string name="color_picker_invalid_argb">Enter #RRGGBB or #AARRGGBB</string>
+    <string name="color_picker_invalid_reference">Enter #RRGGBB, #AARRGGBB, @color/name or ?attr/name</string>
+    <string name="color_picker_search">Search name or value</string>
+    <string name="color_picker_loading">Loading colors</string>
+    <string name="color_picker_load_failed">Could not read the colors: %1$s</string>
+    <string name="color_picker_theme_note">Color attributes set in the application theme %1$s</string>
+    <string name="color_picker_theme_unknown">The application theme could not be determined. Only Android attributes are listed.</string>
+    <string name="color_picker_more">Not shown: %1$d. Search to narrow the list.</string>
+    <string name="color_picker_empty">No matching colors</string>
+    <string name="color_picker_runtime">Value known at run time</string>
+    <string name="color_picker_current">Current choice</string>
+    <string name="color_picker_group_project">This project</string>
+    <string name="color_picker_group_libraries">Libraries</string>
+    <string name="color_picker_group_system">Android</string>
+    <string name="color_picker_group_theme">Application theme</string>
+    <string name="color_picker_group_system_theme">Android theme</string>
+</resources>

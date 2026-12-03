@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="website_run_no_home">No home page to open: %1$s was not found.</string>
+    <string name="website_run_console">Console</string>
+    <string name="website_run_console_count">Console (%1$d)</string>
+    <string name="website_run_console_empty">No console output yet. Messages from console.log, console.warn and console.error and script errors appear here.</string>
+    <plurals name="website_run_console_dropped">
+        <item quantity="one">%1$d earlier message was dropped.</item>
+        <item quantity="other">%1$d earlier messages were dropped.</item>
+    </plurals>
+    <string name="website_run_console_clear">Clear</string>
+    <string name="website_run_console_copied">Console output copied</string>
+    <string name="website_run_link_failed">No app is available to open this link.</string>
+</resources>

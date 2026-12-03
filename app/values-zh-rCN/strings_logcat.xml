@@ -29,6 +29,7 @@
     <string name="logcat_ui_source_su">su（root）</string>
     <string name="logcat_ui_source_shizuku">Shizuku</string>
     <string name="logcat_ui_source_adrt">ADRT（从 AIDE+ 运行的应用）</string>
+    <string name="logcat_ui_source_file">日志文件…</string>
     <string name="logcat_ui_source_status">来源状态</string>
     <string name="logcat_ui_mode_automatic">自动</string>
     <string name="logcat_ui_mode_manual">手动</string>
@@ -60,4 +61,16 @@
     <plurals name="logcat_ui_copied">
         <item quantity="other">已复制 %1$d 行</item>
     </plurals>
+    <!-- 工具菜单“注入日志”：改由 ADRT 送回日志，旧版加进工程的 liblog 可以移除 -->
+    <string name="project_logging_message">从 AIDE+ 调试运行的应用会通过 ADRT 把日志送到 LogCat，不往工程里加任何东西，release 构建不受影响。开启后重新构建运行即可。</string>
+    <string name="project_logging_old">这个工程里还有旧版“注入日志”加入的 liblog 模块。它仍能照常使用，也可以移除。</string>
+    <string name="project_logging_enable">开启并打开 LogCat</string>
+    <string name="project_logging_open">打开 LogCat</string>
+    <string name="project_logging_remove">移除 liblog</string>
+    <string name="project_logging_remove_message">将还原或删除：\n%1$s\n\n你改过或自己添加的文件会保留。</string>
+    <string name="project_logging_usages">这些文件还在使用 liblog 里的类，移除后会编译不过：\n%1$s</string>
+    <string name="project_logging_blocked">没有移除 liblog：这些脚本里还有别的引用，请先去掉：\n%1$s</string>
+    <string name="project_logging_removed">已从工程中移除 liblog。</string>
+    <string name="project_logging_kept">已从工程中移除 liblog。下列内容是你改过或添加的，予以保留：\n%1$s</string>
+    <string name="project_logging_failed">移除 liblog 失败：%1$s</string>
 </resources>

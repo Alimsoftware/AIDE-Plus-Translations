@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="terminal_session_starting">正在启动终端…</string>
+    <string name="terminal_restart_failed_reason">无法重新启动终端：%1$s</string>
+    <string name="terminal_environment_fallback">环境 %1$s 不存在，已改用系统 Shell</string>
+    <string name="terminal_link_confirm_title">打开这个链接？</string>
+    <string name="terminal_link_confirm_message">链接显示的文字与实际地址不同。\n\n显示为：%1$s\n实际打开：%2$s</string>
+    <string name="terminal_link_confirm_message_no_text">这个链接将打开：\n%1$s</string>
+    <string name="terminal_link_copy_address">复制地址</string>
+    <plurals name="terminal_paste_confirm_title">
+        <item quantity="other">粘贴 %d 行内容？</item>
+    </plurals>
+    <string name="terminal_paste_confirm_message">每个换行都相当于按一次回车，Shell 可能会把这些行当作命令执行：\n\n%1$s</string>
+    <string name="terminal_paste_confirm_paste">粘贴</string>
+    <string name="terminal_confirm_links">打开终端链接前确认</string>
+    <string name="terminal_confirm_multiline_paste">多行粘贴前确认</string>
+    <string name="terminal_error_replacing">该环境正在重置或替换，请等它完成后再试。</string>
+    <string name="terminal_error_busy">该环境正在使用中，请先关闭它的终端会话，并等待其他操作完成。</string>
+    <string name="terminal_error_system_shell">系统 Shell 不可用。</string>
+    <string name="terminal_error_proot">安装包中缺少 PRoot 运行库（CPU 架构不受支持或安装不完整）。</string>
+    <string name="terminal_error_rootfs_missing">环境文件已丢失，请重置或重新安装该环境。</string>
+    <string name="terminal_error_no_space">存储空间不足。</string>
+    <string name="terminal_error_no_space_detail">存储空间不足：大约需要 %1$s，当前可用 %2$s。</string>
+    <string name="terminal_error_network_unavailable">无法连接服务器，请检查网络连接。</string>
+    <string name="terminal_error_network">连接中断，重试即可继续下载。</string>
+    <string name="terminal_error_timeout">服务器响应超时，请稍后再试。</string>
+    <string name="terminal_error_http">服务器返回错误（HTTP %1$s）。</string>
+    <string name="terminal_error_checksum">下载的文件已损坏（校验和不符），已丢弃，请重新下载。</string>
+    <string name="terminal_error_offline_archive">没有可用于离线安装的完整安装包。</string>
+    <string name="terminal_environment_disk_calculating">占用空间：正在计算…</string>
+    <string name="terminal_environment_disk_used">占用空间：%1$s</string>
+    <string name="terminal_environment_disk_apt_cache">apt 缓存：%1$s</string>
+    <string name="terminal_environment_clean_apt_cache">清理 apt 缓存</string>
+    <string name="terminal_environment_clean_apt_cache_message">删除 %1$s 中 apt 下载的软件包（var/cache/apt/archives/*.deb）和未完成的软件包列表下载？已安装的软件不受影响。</string>
+    <string name="terminal_environment_clean_apt_cache_action">清理</string>
+    <string name="terminal_environment_clean_apt_cache_done">已释放 %1$s</string>
+</resources>

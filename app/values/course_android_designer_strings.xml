@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="course_android_hello_world_2_designer_task">Tap %1$s on the canvas, open the attributes with the tab on the right edge and set !_android:text_! to %2$s.</string>
+    <string name="course_android_app_basics_7_designer_task">Tap %1$s on the canvas, open the attributes with the tab on the right edge and set !_android:text_! to %2$s.</string>
+    <string name="course_android_app_basics_8_designer_task">Tap %1$s, open the attributes with the tab on the right edge and set !_android:textSize_! to %2$s.</string>
+    <string name="course_android_app_basics_9_designer_task">Tap %1$s, open the attributes with the tab on the right edge and set !_android:textSize_! to %2$s.</string>
+    <string name="course_android_widgets_2_designer_task">Select the layout around %1$s (for example in the layout hierarchy, opened with the tab on the left edge), then tap Button in the component library: it is added at the end of that layout.</string>
+    <string name="course_android_widgets_5_designer_task">Select the layout that contains the %1$s button (layout hierarchy, tab on the left edge), then tap Button in the component library.</string>
+    <string name="course_android_widgets_6_designer_task">Tap the new button, open the attributes with the tab on the right edge and set !_android:text_! to %1$s.</string>
+    <string name="course_android_margins_and_paddings_2_designer_task">Tap the text, open the attributes with the tab on the right edge and set !_android:layout__margin_! to %1$s.</string>
+    <string name="course_android_images_2_designer_task">Select the background layout in the layout hierarchy (tab on the left edge), open the attributes on the right edge and set !_android:background_! to %1$s.</string>
+    <string name="course_android_images_3_designer_task">Tap the text, open the attributes with the tab on the right edge and set !_android:textColor_! to white, %1$s.</string>
+    <string name="course_android_images_4_designer_task">Select the layout that contains the text (layout hierarchy, tab on the left edge), then tap ImageView in the component library.</string>
+    <string name="course_android_images_5_designer_task">Tap the image, open the attributes with the tab on the right edge and set !_android:src_! to %1$s.</string>
+    <string name="course_android_images_6_designer_task">The layout designer cannot import pictures from the gallery yet: copy an image into the !_res/drawable_! folder of this project with the file browser, then set it as !_android:background_! of the background layout. You can also skip this and just continue.</string>
+    <string name="course_android_buttons_2_designer_task">Select the layout that contains the text (layout hierarchy, tab on the left edge), then tap Button in the component library.</string>
+    <string name="course_android_view_ids_3_designer_task">Tap the new text view, open the attributes with the tab on the right edge and set !_android:id_! to @+id/%1$s.</string>
+    <string name="course_android_event_listeners_2_designer_task">Tap the text view, open the attributes with the tab on the right edge and set !_android:id_! to @+id/%1$s.</string>
+    <string name="course_android_event_listeners_3_designer_task">Tap the button, open the attributes with the tab on the right edge and set !_android:id_! to @+id/%1$s1.</string>
+</resources>

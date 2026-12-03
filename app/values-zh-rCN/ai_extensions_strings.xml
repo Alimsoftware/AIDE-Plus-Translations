@@ -16,7 +16,6 @@
     <string name="ai_ext_description">描述</string>
     <string name="ai_ext_body">技能正文（Markdown）</string>
     <string name="ai_ext_required">此项不能为空。</string>
-    <string name="ai_ext_loading">正在加载…</string>
     <string name="ai_ext_saved">设置已保存</string>
     <string name="ai_ext_failed">操作失败</string>
     <string name="ai_ext_error">无法完成操作：%1$s</string>
@@ -28,11 +27,9 @@
     <string name="ai_ext_install_link">从链接安装</string>
     <string name="ai_ext_install_local">从本地安装</string>
     <string name="ai_ext_new_skill">新建技能</string>
-    <string name="ai_ext_skills_empty">未找到技能。项目技能放在 .aide/skills/&lt;名称&gt;/SKILL.md，也可在此安装全局技能。点击描述查看内容，长按全局技能卸载。</string>
     <string name="ai_ext_uninstall">卸载技能</string>
     <string name="ai_ext_remove_named">删除 %1$s？</string>
     <string name="ai_ext_replace_named">覆盖已有配置 %1$s？</string>
-    <string name="ai_ext_delete_failed">无法删除该条目。</string>
     <string name="ai_ext_file_large">文件过大，无法预览。</string>
     <string name="ai_ext_installed">已安装技能：%1$s</string>
     <string name="ai_ext_install_warning">只安装可信技能。同名的已安装技能将被覆盖。</string>
@@ -53,7 +50,6 @@
     <string name="ai_ext_fetch_tools">获取工具</string>
     <string name="ai_ext_tools">工具</string>
     <string name="ai_ext_tools_empty">暂无缓存工具，请先从服务获取工具。</string>
-    <string name="ai_ext_read_only_tool">只读</string>
     <string name="ai_ext_mutating_tool">会修改</string>
     <string name="ai_ext_item_changed">该条目已删除或更改，请刷新后重试。</string>
     <string name="ai_ext_add_agent">添加代理</string>
@@ -72,8 +68,6 @@
     <string name="ai_ext_read_only">只读模式（禁止所有修改操作）</string>
     <string name="ai_ext_auto">修改操作不再询问</string>
     <string name="ai_ext_security_hint">只读模式优先于工具单独设置。自动允许修改仅影响默认项，明确指定的确认仍然有效。更改在下一条消息生效。</string>
-    <string name="ai_ext_default_mutating">默认：确认（启用自动允许修改时为自动）</string>
-    <string name="ai_ext_default_read">默认：自动（只读工具）</string>
     <string name="ai_ext_default">默认</string>
     <string name="ai_ext_mode_auto">自动</string>
     <string name="ai_ext_mode_confirm">每次确认</string>
@@ -89,8 +83,6 @@
     <string name="ai_ext_code_block">代码块 %1$d</string>
     <string name="ai_ext_todos">任务清单</string>
     <string name="ai_ext_todo_progress">任务 %1$d/%2$d</string>
-    <string name="ai_ext_todo_current">任务 %1$d/%2$d · 正在：%3$s</string>
-    <string name="ai_ext_installed_view">已安装</string>
     <string name="ai_ext_discover">发现</string>
     <string name="ai_ext_backups">从备份恢复</string>
     <string name="ai_ext_check_updates">检查更新</string>
@@ -99,7 +91,6 @@
     <string name="ai_ext_updates">可更新</string>
     <string name="ai_ext_all_sources">全部来源</string>
     <string name="ai_ext_local">本地</string>
-    <string name="ai_ext_select_named">选择 %1$s</string>
     <string name="ai_ext_batch">批量操作</string>
     <string name="ai_ext_details">详情</string>
     <string name="ai_ext_update">更新</string>
@@ -171,9 +162,6 @@
     <string name="ai_ext_skill_count">技能数：%1$d</string>
     <string name="ai_ext_original_text">原文</string>
     <string name="ai_ext_translation_named">译文：%1$s</string>
-    <string name="ai_ext_toggle_named">启用或停用 %1$s</string>
-    <string name="ai_ext_selection">选择</string>
-    <string name="ai_ext_selection_named">%1$s：%2$s</string>
     <string name="ai_ext_filter">状态</string>
     <string name="ai_ext_restore_target">恢复到</string>
     <string name="ai_ext_transport">传输方式</string>
@@ -198,4 +186,13 @@
     <string name="ai_ext_effective_policy">实际生效策略：%1$s</string>
     <string name="ai_ext_policy_pending">请在安全页点击保存，将这些选择应用到下一条消息。只读模式优先于单独设置。</string>
     <string name="ai_ext_policy_applied">此处策略更改会立即保存，并应用到下一条消息。只读模式优先于单独设置。</string>
+    <string name="ai_ext_batch_mode">设置所选的权限</string>
+    <string name="ai_ext_batch_enable">启用所选</string>
+    <string name="ai_ext_batch_disable">停用所选</string>
+    <string name="ai_ext_batch_delete">删除所选</string>
+    <string name="ai_ext_select_shown">选择当前显示的全部</string>
+    <string name="ai_ext_select_group">选择本组：%1$s</string>
+    <string name="ai_ext_batch_done">已修改 %1$d 项</string>
+    <string name="ai_ext_batch_auto_confirm">所选工具中有 %1$d 个平时会先询问（修改文件、执行命令或访问外部服务），改成“自动”后不再询问。</string>
+    <string name="ai_ext_batch_delete_servers">删除所选的 %1$d 个服务？</string>
 </resources>

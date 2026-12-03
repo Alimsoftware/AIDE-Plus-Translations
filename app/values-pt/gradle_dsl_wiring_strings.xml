@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_category_gradle_dsl">Modelo de scripts de build (experimental)</string>
+    <string name="gradle_dsl_dual_run_title">Comparar leitor antigo e novo</string>
+    <string name="gradle_dsl_dual_run_summary">Lê também os scripts de build com o novo modelo em segundo plano e registra as diferenças. O app continua usando o resultado do leitor antigo. Ativado por padrão nas builds de depuração.</string>
+    <string name="gradle_dsl_new_model_title">Usar o novo modelo de scripts de build</string>
+    <string name="gradle_dsl_new_model_summary">Experimental. O carregamento e a build de projetos no processo principal usam o resultado do novo modelo. compileSdk, namespace, applicationId, minSdk, targetSdk, configurações de assinatura e coordenadas de dependências voltam ao leitor antigo quando o novo modelo não tem certeza. As leituras na thread de interface e no serviço de empacotamento continuam com o leitor antigo.</string>
+    <string name="gradle_dsl_report_title">Relatório da comparação</string>
+    <string name="gradle_dsl_report_summary_empty">Ainda não há comparações. Abra ou faça a build de um projeto com a comparação ativada.</string>
+    <string name="gradle_dsl_report_summary">Comparados: %1$d · Itens iguais: %2$d · Diferenças: %3$d</string>
+    <string name="gradle_dsl_report_stats">Scripts comparados: %1$d (repetições: %2$d)\nIguais: %3$d · Leituras erradas do leitor antigo: %4$d · Diferenças: %5$d · A mais no novo modelo: %6$d\nLeitor antigo: média de %7$s ms · Novo modelo: média de %8$s ms\nResultados do novo modelo: %9$d · Valores revertidos: %10$d · Leituras na thread de interface: %11$d · Erros: %12$d</string>
+    <string name="gradle_dsl_report_note">Valores de chaves de senha ficam ocultos. O relatório copiado lista nomes e tamanhos dos scripts, mas não o conteúdo.</string>
+    <string name="gradle_dsl_report_recent">Diferenças recentes</string>
+    <string name="gradle_dsl_report_no_differences">Nenhuma diferença registrada.</string>
+    <string name="gradle_dsl_report_copy">Copiar relatório</string>
+    <string name="gradle_dsl_report_clear">Limpar</string>
+    <string name="gradle_dsl_report_close">Fechar</string>
+    <string name="gradle_dsl_report_copied">Relatório copiado</string>
+    <string name="gradle_dsl_report_row_title">%1$s · %2$s</string>
+    <string name="gradle_dsl_report_row_values">%1$s: antigo %2$s → novo %3$s</string>
+    <string name="gradle_dsl_report_kind_value_differs">Valor diferente</string>
+    <string name="gradle_dsl_report_kind_missing">Ausente no novo modelo</string>
+    <string name="gradle_dsl_report_kind_unresolved">O novo modelo não consegue resolver</string>
+    <string name="gradle_dsl_report_detail_title">Diferença</string>
+    <string name="gradle_dsl_report_detail_copy">Copiar</string>
+</resources>

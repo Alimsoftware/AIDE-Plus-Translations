@@ -9,4 +9,19 @@
     <string name="signing_settings_failed">无法创建或选用密钥库，请检查路径、存储权限和证书信息。</string>
     <string name="signing_settings_backup">请安全备份密钥库及其密码。丢失后可能无法继续更新应用。</string>
     <string name="signing_settings_saved">密钥库已创建，文件与密码已选用于自定义签名。</string>
+    <string name="signing_settings_suffix">新建的密钥库为 JKS 格式，请使用 .jks 或 .keystore 后缀；.bks、.p12、.pk8 等后缀会让 Gradle 或其他工具按错误的格式读取。</string>
+    <string name="preference_title_check_keystore">检查密钥库能否用于 Gradle</string>
+    <string name="preference_summary_check_keystore">检查电脑上的 Gradle、keytool 能否读取上面设置的密钥库；旧版生成的不兼容密钥库可另存为标准格式。</string>
+    <string name="signing_check_running">正在检查…</string>
+    <string name="signing_check_missing">请先在上面设置密钥库文件及其密码。</string>
+    <string name="signing_check_ok">%1$s 可以直接用于 Gradle、keytool 和 Android Studio。\n格式：%2$s；别名：%3$s</string>
+    <string name="signing_check_ok_bks">文件后缀是 .bks，但内容是 JKS：signingConfigs 中不要写 storeType \"BKS\"。</string>
+    <string name="signing_check_alias">别名 %1$s 含大写字母（旧版 AIDE 生成）：电脑上的 Gradle 和 keytool 找不到其中的密钥（“No key with alias”）。可以另存为标准格式的新文件，原文件和签名证书都不变。</string>
+    <string name="signing_check_password">密钥库密码与文件不符：Gradle 会报“Keystore was tampered with, or password was incorrect”。AIDE+ 签名时只校验别名密码，所以在这里可能仍能签名。请填写创建密钥库时的密码后再检查。</string>
+    <string name="signing_check_bks">这是 BKS 格式的密钥库，只能在 Android 上读取，电脑上的 Gradle 和 keytool 不支持。</string>
+    <string name="signing_check_key_file">这是 .pk8 / .x509.pem 签名文件，不是密钥库；Gradle 的 signingConfigs 需要 JKS 或 PKCS12 密钥库。</string>
+    <string name="signing_check_unsupported">无法识别的密钥库格式（不是 JKS、PKCS12 或 BKS）。</string>
+    <string name="signing_check_failed">无法检查这个密钥库：%1$s</string>
+    <string name="signing_check_convert">另存为标准格式</string>
+    <string name="signing_check_converted">已另存为 %1$s，签名证书与原文件相同。请在 signingConfigs 的 storeFile 中改用这个文件。</string>
 </resources>

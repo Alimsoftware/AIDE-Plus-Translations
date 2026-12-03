@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="et_hier_call_title">Hierarquia de chamadas</string>
+    <string name="et_hier_type_title">Hierarquia de tipos</string>
+    <string name="et_hier_callers">Chamadores</string>
+    <string name="et_hier_callees">Chamados</string>
+    <string name="et_hier_supertypes">Supertipos</string>
+    <string name="et_hier_subtypes">Subtipos</string>
+    <string name="et_hier_refresh">Atualizar</string>
+    <string name="et_hier_expand">Expandir</string>
+    <string name="et_hier_collapse">Recolher</string>
+    <string name="et_hier_loading">Analisando…</string>
+    <string name="et_hier_not_connected">A análise de código ainda não está pronta. Tente novamente em instantes.</string>
+    <string name="et_hier_failed">A análise de código falhou. Tente novamente.</string>
+    <string name="et_hier_no_symbol_call">Coloque o cursor em um método, construtor ou campo.</string>
+    <string name="et_hier_no_symbol_type">Coloque o cursor em uma classe, interface ou um de seus membros.</string>
+    <string name="et_hier_empty_callers">Nenhum chamador encontrado neste projeto.</string>
+    <string name="et_hier_empty_callees">Este método não chama outros métodos.</string>
+    <string name="et_hier_empty_supertypes">Sem supertipos.</string>
+    <string name="et_hier_empty_subtypes">Nenhum subtipo neste projeto.</string>
+    <string name="et_hier_library">Biblioteca</string>
+    <string name="et_hier_recursive">Recursivo</string>
+    <string name="et_hier_truncated">Lista parcial</string>
+    <string name="et_hier_no_source">%1$s está declarado em uma biblioteca sem código-fonte.</string>
+    <string name="et_bm_title">Marcadores</string>
+    <string name="et_bm_toggle">Alternar marcador</string>
+    <string name="et_bm_added">Marcador adicionado</string>
+    <string name="et_bm_removed">Marcador removido</string>
+    <string name="et_bm_jump">Ir para o marcador %1$d</string>
+    <string name="et_bm_edit_title">Editar marcador</string>
+    <string name="et_bm_description">Descrição</string>
+    <string name="et_bm_mnemonic">Número (Alt+número salta para cá)</string>
+    <string name="et_bm_mnemonic_none">Nenhum</string>
+    <string name="et_bm_mnemonic_taken">O número %1$d está em %2$s e será movido para cá.</string>
+    <string name="et_bm_delete">Excluir</string>
+    <string name="et_bm_delete_confirm">Excluir este marcador?</string>
+    <string name="et_bm_location">%1$s, linha %2$d</string>
+    <string name="et_bm_empty">Ainda não há marcadores. Pressione F11 ou use o menu do editor para marcar a linha atual.</string>
+    <string name="et_bm_no_match">Nenhum marcador corresponde.</string>
+    <string name="et_bm_search_hint">Pesquisar marcadores</string>
+    <string name="et_bm_filter_all">Todos</string>
+    <string name="et_bm_filter_current">Arquivo atual</string>
+    <string name="et_bm_filter_numbered">Numerados</string>
+    <string name="et_bm_missing">Arquivo não encontrado</string>
+    <string name="et_bm_blank_line">(linha em branco)</string>
+    <string name="et_lh_title">Histórico local</string>
+    <string name="et_lh_setting_summary">Manter versões anteriores quando arquivos são salvos, alterados externamente, excluídos ou reescritos pelo assistente de IA (por 14 dias)</string>
+    <string name="et_lh_all_files">Todos os arquivos</string>
+    <string name="et_lh_loading">Carregando…</string>
+    <string name="et_lh_reason_save">Salvo</string>
+    <string name="et_lh_reason_external">Antes da alteração</string>
+    <string name="et_lh_reason_reload">Alterado externamente</string>
+    <string name="et_lh_reason_delete">Antes da exclusão</string>
+    <string name="et_lh_reason_restore">Restaurado</string>
+    <string name="et_lh_reason_agent">Assistente de IA</string>
+    <string name="et_lh_today">Hoje</string>
+    <string name="et_lh_yesterday">Ontem</string>
+    <string name="et_lh_empty_title">Nenhuma versão ainda</string>
+    <string name="et_lh_empty_message">As versões anteriores aparecem aqui depois que você salva os arquivos.</string>
+    <string name="et_lh_disabled_note">O histórico local está desativado nas Configurações; novas versões não são registradas.</string>
+    <string name="et_lh_deleted">Excluído</string>
+    <string name="et_lh_clear">Limpar histórico</string>
+    <string name="et_lh_clear_file_confirm">Limpar todas as versões salvas de “%1$s”? Isso não pode ser desfeito.</string>
+    <string name="et_lh_clear_dir_confirm">Limpar o histórico de todos os arquivos listados em “%1$s”? Isso não pode ser desfeito.</string>
+    <string name="et_lh_restore">Restaurar esta versão</string>
+    <string name="et_lh_restore_confirm">Substituir o arquivo atual pela versão de %1$s? O conteúdo atual é guardado antes no histórico local.</string>
+    <string name="et_lh_restored">Versão restaurada</string>
+    <string name="et_lh_restore_failed">Não foi possível restaurar: %1$s</string>
+    <string name="et_lh_read_failed">Esta versão está danificada ou foi removida.</string>
+    <string name="et_lh_identical">Igual ao arquivo atual</string>
+    <string name="et_lh_diff_header">Versão de %1$s → arquivo atual</string>
+    <string name="et_lh_diff_header_deleted">Versão de %1$s (o arquivo foi excluído)</string>
+    <string name="et_lh_copy">Copiar conteúdo</string>
+    <string name="et_lh_copied">Copiado</string>
+    <plurals name="et_hier_usages">
+        <item quantity="one">%1$d uso</item>
+        <item quantity="other">%1$d usos</item>
+    </plurals>
+    <plurals name="et_bm_count">
+        <item quantity="one">%1$d marcador</item>
+        <item quantity="other">%1$d marcadores</item>
+    </plurals>
+    <plurals name="et_lh_versions">
+        <item quantity="one">%1$d versão</item>
+        <item quantity="other">%1$d versões</item>
+    </plurals>
+    <plurals name="et_lh_files">
+        <item quantity="one">%1$d arquivo com histórico</item>
+        <item quantity="other">%1$d arquivos com histórico</item>
+    </plurals>
+    <plurals name="et_lh_lines">
+        <item quantity="one">%1$d linha</item>
+        <item quantity="other">%1$d linhas</item>
+    </plurals>
+</resources>

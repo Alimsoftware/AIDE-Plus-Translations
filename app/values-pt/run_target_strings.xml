@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="run_target_not_in_project">Este ficheiro não faz parte do código-fonte do projeto aberto, por isso não pode ser executado</string>
+    <string name="run_target_not_ready">O projeto ainda está a carregar. Tente novamente daqui a pouco</string>
+    <string name="run_target_downloading">As dependências estão a ser transferidas. Execute novamente quando a transferência terminar</string>
+    <string name="run_target_switch_title">Mudar de módulo?</string>
+    <string name="run_target_switch_message">Este ficheiro pertence ao módulo “%1$s”, do qual o módulo aberto “%2$s” não depende, por isso não é compilado com ele. Abrir “%1$s” e executar aí?</string>
+    <string name="run_target_switch_run">Mudar e executar</string>
+    <string name="run_java_dex_missing">Nada para executar: %1$s não foi encontrado. Compile novamente o projeto.</string>
+    <string name="run_java_copy_failed">Não foi possível preparar o programa: %1$s</string>
+    <string name="run_java_class_missing">A classe %1$s não está no resultado da compilação. Verifique se o ficheiro está numa pasta de código-fonte do projeto aberto e compile novamente.</string>
+    <string name="run_java_main_missing">A classe %1$s não tem um método main que possa ser executado.</string>
+    <string name="run_java_constructor_missing">O método main da classe %1$s é de instância, mas não existe um construtor não privado sem parâmetros.</string>
+    <string name="run_java_abstract_class">A classe %1$s é abstrata, por isso o seu método main de instância não pode ser executado.</string>
+    <string name="run_java_arguments">Argumentos do programa</string>
+    <string name="run_java_arguments_hint">Separados por espaços, as aspas mantêm os espaços</string>
+    <string name="run_java_arguments_save">Guardar</string>
+    <string name="run_java_again">Executar novamente</string>
+</resources>

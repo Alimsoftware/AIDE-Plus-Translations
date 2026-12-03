@@ -27,5 +27,4 @@
     <string name="tx_too_large">文本或响应超出翻译限制，请缩小范围。</string>
     <string name="tx_cancelled">已取消翻译。</string>
     <string name="tx_open_settings">配置翻译引擎</string>
-    <string name="tx_profile_selected">配置：%1$s</string>
 </resources>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="ai_mcp_category">IA e MCP</string>
     <string name="ai_mcp_enable_title">Servidor MCP local</string>
     <string name="ai_mcp_enable_summary">Disponibilizar MCP em 127.0.0.1 para que clientes de IA, como Claude Code ou Codex no Termux, inspecionem o projeto aberto, leiam ficheiros e obtenham os erros de código do AIDE+</string>
     <string name="ai_mcp_writes_title">Permitir alterações de ficheiros</string>
@@ -27,5 +26,6 @@
     <string name="ai_mcp_approval_summary">Ferramenta: %1$s · Projeto: %2$s</string>
     <string name="ai_mcp_approval_warning">Rede e subagentes podem enviar conteúdos do projeto, competências e memória para fora do dispositivo e gerar custos no modelo/API configurado. Alterações de tarefas e memória, incluindo memória global partilhada com a IA, também exigem confirmação. MCP tem tarefas próprias e não usa o histórico de conversas da IA. Verifique o caminho completo do projeto e os argumentos. Autorize apenas este pedido. Não existe isolamento do sistema de ficheiros: a shell pode usar acesso da aplicação/Shizuku e as compilações IDE podem instalar ou iniciar aplicações. Sair do ecrã, mudar de projeto ou esperar 45 segundos cancela a aprovação pendente. Tarefas aceites não são revertidas.</string>
     <string name="ai_mcp_approval_once">Autorizar este pedido</string>
+    <string name="ai_mcp_approval_always">Permitir sempre</string>
     <string name="ai_mcp_approval_deny">Recusar</string>
 </resources>

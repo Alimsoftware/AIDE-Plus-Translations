@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="ai_process_steps">
+        <item quantity="other">%1$d 步</item>
+    </plurals>
+    <string name="ai_process_count_read">读 %1$d</string>
+    <string name="ai_process_count_search">搜 %1$d</string>
+    <string name="ai_process_count_edit">改 %1$d</string>
+    <string name="ai_process_count_delete">删 %1$d</string>
+    <string name="ai_process_count_run">运行 %1$d</string>
+    <string name="ai_process_count_build">构建 %1$d</string>
+    <string name="ai_process_count_git">Git %1$d</string>
+    <string name="ai_process_count_check">检查 %1$d</string>
+    <string name="ai_process_count_agent">子代理 %1$d</string>
+    <string name="ai_process_count_other">其他 %1$d</string>
+    <string name="ai_process_failed">%1$d 失败</string>
+    <string name="ai_process_expand">展开过程：%1$s</string>
+    <string name="ai_process_collapse">收起过程：%1$s</string>
+    <plurals name="ai_process_earlier">
+        <item quantity="other">前 %1$d 步 · 点按展开</item>
+    </plurals>
+    <string name="ai_prompt_waiting_choice">等你回答（在输入框上方）</string>
+    <string name="ai_prompt_waiting_plan">计划等你批准（在输入框上方）</string>
+    <string name="ai_calls_show_all">查看全部 %1$d 个调用</string>
+    <string name="ai_call_description">%1$s，%2$s</string>
+    <string name="ai_call_waiting">等你确认（在输入框上方）</string>
+    <string name="ai_call_allowed">已允许</string>
+    <string name="ai_call_denied">已拒绝</string>
+    <string name="ai_call_dismissed">停止时还没作答，被中断、未执行</string>
+    <string name="ai_calls_queued">排队中</string>
+    <plurals name="ai_subagent_calls">
+        <item quantity="other">内部 %1$d 次调用</item>
+    </plurals>
+    <string name="ai_subagent_expand">展开内部调用：%1$s</string>
+    <string name="ai_subagent_collapse">收起内部调用：%1$s</string>
+    <string name="ai_status_tool_many">第 %1$d/%2$d 步 · 运行 %3$s（第 %4$d/%5$d 个）</string>
+    <string name="ai_status_approval">第 %1$d/%2$d 步 · 等你确认 %3$s</string>
+    <string name="ai_status_choice">第 %1$d/%2$d 步 · 等你回答</string>
+    <string name="ai_status_plan">第 %1$d/%2$d 步 · 等你批准计划</string>
+    <string name="ai_status_retry">请求失败（%1$s），即将重试（第 %2$d/%3$d 次）</string>
+    <string name="ai_stop_cancelled">已停止</string>
+    <string name="ai_stop_cancelled_step">已停止 · 第 %1$d 步</string>
+    <string name="ai_stop_paused">已暂停</string>
+    <string name="ai_stop_max_steps">已暂停：本轮用了 %1$d 步</string>
+    <string name="ai_stop_max_steps_detail">每次运行最多 %1$d 步。继续会再给 %1$d 步，也可以提高上限后继续。</string>
+    <string name="ai_stop_truncated">回复被截断</string>
+    <string name="ai_stop_empty">模型返回了空回复</string>
+    <string name="ai_stop_filtered">回复被服务商拦截</string>
+    <string name="ai_stop_context">对话超出了上下文上限</string>
+    <string name="ai_stop_context_detail">压缩对话后再继续，或换一个上下文更大的模型。</string>
+    <string name="ai_stop_scope">工程或对话已切换，本轮已停止</string>
+    <string name="ai_stop_interrupted">本轮进行中应用被关闭</string>
+    <string name="ai_stop_error_network">连不上服务商</string>
+    <string name="ai_stop_error_timeout">请求超时</string>
+    <string name="ai_stop_error_stream">回复中途断开</string>
+    <string name="ai_stop_error_rate_limit">请求过多（被限流）</string>
+    <string name="ai_stop_error_overloaded">服务商繁忙</string>
+    <string name="ai_stop_error_server">服务端出错</string>
+    <string name="ai_stop_error_auth">API Key 无效或没有权限</string>
+    <string name="ai_stop_error_quota">额度或余额不足</string>
+    <string name="ai_stop_error_bad_request">服务商拒绝了这次请求</string>
+    <string name="ai_stop_error_other">请求失败</string>
+    <string name="ai_stop_error_detail_http">HTTP %1$d：%2$s</string>
+    <string name="ai_stop_interrupted_calls">被中断的调用：%1$s</string>
+    <plurals name="ai_stop_not_started">
+        <item quantity="other">这一步还有 %1$d 个调用没开始。</item>
+    </plurals>
+    <string name="ai_stop_action_raise">提高上限</string>
+    <string name="ai_stop_action_settings">模型设置</string>
+    <string name="ai_stop_action_model">换模型</string>
+    <string name="ai_stop_action_compact">压缩</string>
+    <string name="ai_steps_title">步数上限（现在 %1$d）</string>
+    <plurals name="ai_steps_value">
+        <item quantity="other">%1$d 步</item>
+    </plurals>
+    <string name="ai_steps_custom">自定义…</string>
+    <string name="ai_steps_range">填 %1$d～%2$d 之间的整数。</string>
+    <plurals name="ai_steps_saved">
+        <item quantity="other">步数上限已改为 %1$d。</item>
+    </plurals>
+    <string name="ai_approve_scope_always">“总是允许”只对 %1$s 生效，以后不再询问；可在 管理 › 扩展与安全 › 安全 里改回。</string>
+    <string name="ai_approve_scope_session">“本次对话允许”只在这次对话里不再询问 %1$s，新对话会重新询问。</string>
+    <string name="ai_menu_context_usage">上下文与用量</string>
+    <string name="ai_menu_more">更多选项</string>
+    <string name="ai_attach_panel_title">添加</string>
+    <string name="ai_model_chip_thinking">%1$s · %2$s</string>
+    <string name="ai_model_chip_description">模型：%1$s，思考程度：%2$s</string>
+    <string name="ai_header_subtitle">%1$s · %2$s</string>
+    <string name="ai_changes_checkpoint_hint">把当前改动提交到项目的 Git 仓库（只追加提交，不回退）。</string>
+</resources>

@@ -6,7 +6,6 @@
     <string name="setup_step_tools">Build-Werkzeuge</string>
     <string name="setup_step_preferences">Grundeinstellungen</string>
     <string name="setup_step_complete">Abschluss</string>
-    <string name="setup_step_indicator">%1$d/%2$d · %3$s</string>
     <string name="setup_previous">Zurück</string>
     <string name="setup_next">Weiter</string>
     <string name="setup_start">AIDE+ starten</string>
@@ -35,12 +34,11 @@
     <string name="setup_tool_ndk">NDK / CMake</string>
     <string name="setup_tool_ndk_summary">Native Build-Werkzeuge verwalten</string>
     <string name="setup_tool_terminal">Linux-Umgebung des Terminals</string>
-    <string name="setup_tool_terminal_summary">Terminal-Umgebungen verwalten</string>
     <string name="setup_tool_kotlin">Kotlin-Compiler</string>
     <string name="setup_checking">Lokale Dateien werden geprüft…</string>
     <string name="setup_status_unknown">Verfügbarkeit in der Verwaltung prüfen</string>
     <string name="setup_tool_installed">Installiert · Compiler-Versionen verwalten</string>
-    <string name="setup_tool_bundled">Enthalten · Installation bei erster Verwendung</string>
+    <string name="setup_tool_kotlin_missing">Nicht installiert · tippen zum Herunterladen oder Installieren aus Datei</string>
     <string name="setup_tool_missing">Nicht gefunden · Details in der Verwaltung</string>
     <string name="setup_tool_present">Enthaltene Dateien vorhanden · kein Build-Test</string>
     <string name="setup_tool_android">Android-Build-Werkzeuge</string>
@@ -62,8 +60,6 @@
     <string name="setup_storage_ready">Der Zugriff auf alle Dateien ist erteilt.</string>
     <string name="setup_storage_warning">Der erforderliche Zugriff auf alle Dateien fehlt noch. Projekte und Build-Ausgaben können möglicherweise nicht gelesen oder gespeichert werden. Jetzt erteilen oder später nachholen.</string>
     <string name="setup_complete_later">Optionale Berechtigungen, Werkzeuge und weitere Einstellungen lassen sich später in den Einstellungen oder hier verwalten.</string>
-    <string name="setup_open_item">%1$s öffnen</string>
-    <string name="setup_open">Öffnen</string>
     <string name="setup_action_unavailable">Keine verfügbare App oder Systemseite kann diese Aktion ausführen.</string>
     <string name="setup_linux_installed">Linux-Umgebung installiert · Umgebungen verwalten</string>
     <string name="setup_linux_missing">Keine Linux-Umgebung installiert · optional</string>

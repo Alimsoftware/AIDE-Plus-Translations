@@ -26,8 +26,9 @@
     <string name="st_cat_terminal">Terminal</string>
     <string name="st_cat_git_identity">Git-Identität</string>
     <string name="st_cat_git_credentials">Anmeldedaten und SSH</string>
-    <string name="st_cat_ai_assistant">Zugriff auf KI-Assistent</string>
-    <string name="st_cat_mcp_server">MCP-Server</string>
+    <string name="st_cat_ai_assistant">KI-Assistent</string>
+    <string name="st_cat_mcp_server">MCP-Server für andere Apps</string>
+    <string name="st_cat_mcp_permissions">Was andere Apps dürfen</string>
     <string name="st_cat_translation_engine">Übersetzungs-Engines</string>
     <string name="st_cat_translation_cache">Übersetzungs-Cache</string>
     <string name="st_cat_logging">Protokollierung</string>

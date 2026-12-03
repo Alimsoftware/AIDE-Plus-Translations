@@ -69,7 +69,6 @@
     <string name="qk_cursor_right">Cursormarke nach rechts</string>
     <string name="qk_choose_action">Aktion wählen</string>
     <string name="qk_search_actions">Aktionen suchen</string>
-    <string name="qk_tap_summary">Tippen: %1$s</string>
     <string name="qk_hold_summary">Lange drücken: %1$s</string>
     <string name="qk_repeat_summary">Halten zum Wiederholen</string>
     <string name="qk_insert_summary">%1$s einfügen</string>
@@ -87,6 +86,5 @@
     <string name="qk_minify_unsupported">Komprimieren funktioniert nur für JSON-, XML- und SVG-Dateien.</string>
     <string name="qk_minify_failed">Komprimieren fehlgeschlagen: %1$s</string>
     <string name="qk_no_brackets">Hier gibt es keine passende Klammer oder kein Anführungszeichen</string>
-    <string name="qk_page_key_description">Tastenseite %1$d von %2$d. Tippen für die nächste Seite.</string>
     <string name="qk_action_expand_selection">Code auswählen / Auswahl erweitern</string>
 </resources>

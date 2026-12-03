@@ -13,7 +13,7 @@
     <string name="vc_edit">Edit entry</string>
     <string name="vc_alias">Alias</string>
     <string name="vc_toml_value">TOML value</string>
-    <string name="vc_edit_note">Raw TOML preserves rich-version constraints. An empty direct version allows a BOM to supply the version. Changes remain a draft until you save the file.</string>
+    <string name="vc_edit_note">Raw TOML preserves rich-version constraints. An empty direct version allows a BOM to supply the version. Changes remain a draft until you save the file. Renaming an alias also updates version.ref and bundles; Gradle scripts that use it are listed for confirmation when you save.</string>
     <string name="vc_module">Module (group:name)</string>
     <string name="vc_version_mode">Version mode</string>
     <string name="vc_raw_mode">Use raw TOML value</string>
@@ -29,9 +29,6 @@
     <string name="vc_saving">Saving…</string>
     <string name="vc_saved">Catalog saved; project and file browser refreshed.</string>
     <string name="vc_conflict">The file changed outside this panel. Reload it before saving; your draft has not been written.</string>
-    <string name="vc_conflict_path">External change · %1$s</string>
-    <string name="vc_unsaved_path">Unsaved draft · %1$s</string>
-    <string name="vc_path">File · %1$s</string>
     <string name="vc_error">Unable to read or save the catalog: %1$s</string>
     <string name="vc_reload">Reload</string>
     <string name="vc_reload_confirm">Reload the file and discard the current draft?</string>
@@ -57,4 +54,8 @@
     <string name="vc_file_hint">Lists local TOML files in the project gradle folder and literal from(files(...)) imports in settings. Dynamic or published catalogs are not evaluated. Editing a file does not register a catalog or add custom accessors to the dependency inspector. Long-press a file to see its complete path.</string>
     <plurals name="vc_entry_count"><item quantity="one">%1$d entry</item><item quantity="other">%1$d entries</item></plurals>
     <plurals name="vc_members"><item quantity="one">%1$d library</item><item quantity="other">%1$d libraries</item></plurals>
+    <string name="vc_references">Update references</string>
+    <string name="vc_references_message">These files use the renamed aliases. The number is how many references will change.</string>
+    <string name="vc_references_update">Save and update</string>
+    <string name="vc_references_skip">Save catalog only</string>
 </resources>

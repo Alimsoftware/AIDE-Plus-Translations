@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="terminal_session_starting">Iniciando o terminal…</string>
+    <string name="terminal_restart_failed_reason">Não foi possível reiniciar o terminal: %1$s</string>
+    <string name="terminal_environment_fallback">O ambiente %1$s não existe mais; foi usado o shell do sistema</string>
+    <string name="terminal_link_confirm_title">Abrir este link?</string>
+    <string name="terminal_link_confirm_message">O texto do link é diferente do destino.\n\nExibido como: %1$s\nAbre: %2$s</string>
+    <string name="terminal_link_confirm_message_no_text">Este link abre:\n%1$s</string>
+    <string name="terminal_link_copy_address">Copiar endereço</string>
+    <plurals name="terminal_paste_confirm_title">
+        <item quantity="one">Colar %d linha?</item>
+        <item quantity="other">Colar %d linhas?</item>
+    </plurals>
+    <string name="terminal_paste_confirm_message">Cada quebra de linha equivale a pressionar Enter, então o shell pode executar estas linhas como comandos:\n\n%1$s</string>
+    <string name="terminal_paste_confirm_paste">Colar</string>
+    <string name="terminal_confirm_links">Confirmar antes de abrir links do terminal</string>
+    <string name="terminal_confirm_multiline_paste">Confirmar antes de colar várias linhas</string>
+    <string name="terminal_error_replacing">Este ambiente está sendo redefinido ou substituído. Tente novamente quando terminar.</string>
+    <string name="terminal_error_busy">Este ambiente está em uso. Feche as sessões de terminal dele e aguarde o término de outras operações.</string>
+    <string name="terminal_error_system_shell">O shell do sistema não está disponível.</string>
+    <string name="terminal_error_proot">O runtime do PRoot está ausente nesta instalação (arquitetura de CPU não suportada ou instalação incompleta).</string>
+    <string name="terminal_error_rootfs_missing">Os arquivos do ambiente estão ausentes. Redefina ou reinstale o ambiente.</string>
+    <string name="terminal_error_no_space">Armazenamento livre insuficiente.</string>
+    <string name="terminal_error_no_space_detail">Armazenamento livre insuficiente: são necessários cerca de %1$s, há %2$s disponíveis.</string>
+    <string name="terminal_error_network_unavailable">Não foi possível acessar o servidor. Verifique a conexão de rede.</string>
+    <string name="terminal_error_network">A conexão foi interrompida. Tente novamente para retomar o download.</string>
+    <string name="terminal_error_timeout">O servidor não respondeu a tempo. Tente novamente mais tarde.</string>
+    <string name="terminal_error_http">O servidor retornou um erro (HTTP %1$s).</string>
+    <string name="terminal_error_checksum">O arquivo baixado está corrompido (soma de verificação não confere) e foi descartado. Baixe-o novamente.</string>
+    <string name="terminal_error_offline_archive">Não há um pacote baixado completo para a instalação offline.</string>
+    <string name="terminal_environment_disk_calculating">Armazenamento usado: calculando…</string>
+    <string name="terminal_environment_disk_used">Armazenamento usado: %1$s</string>
+    <string name="terminal_environment_disk_apt_cache">Cache do apt: %1$s</string>
+    <string name="terminal_environment_clean_apt_cache">Limpar cache do apt</string>
+    <string name="terminal_environment_clean_apt_cache_message">Excluir os pacotes baixados pelo apt em %1$s (var/cache/apt/archives/*.deb) e os downloads incompletos de listas de pacotes? O software instalado não é afetado.</string>
+    <string name="terminal_environment_clean_apt_cache_action">Limpar</string>
+    <string name="terminal_environment_clean_apt_cache_done">%1$s liberados</string>
+</resources>

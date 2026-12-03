@@ -5,4 +5,5 @@
     <string name="markdown_alert_important">Important</string>
     <string name="markdown_alert_warning">Warning</string>
     <string name="markdown_alert_caution">Caution</string>
+    <string name="markdown_mermaid_needs_plugin">Mind maps and architecture diagrams need the “Mermaid (full)” plugin. The source is shown below.</string>
 </resources>

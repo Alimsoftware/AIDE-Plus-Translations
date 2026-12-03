@@ -128,6 +128,8 @@
     <string name="module_properties_profile_save_failed">Unable to save signing profile: %1$s</string>
     <string name="module_properties_saved_refresh">Saved and refreshed project.</string>
     <string name="module_properties_save_failed">Save failed: %1$s</string>
+    <string name="module_properties_script_unsafe">Cannot recognize the structure of the build script near line %1$d (an unclosed string, comment or bracket, or a form this page does not support). The file was not changed; open the script and edit it by hand.</string>
+    <string name="module_properties_script_unsafe_unknown">Cannot recognize the structure of the build script (an unclosed string, comment or bracket, or a form this page does not support). The file was not changed; open the script and edit it by hand.</string>
     <string name="module_properties_depth_positive">Obfuscation depth must be a positive integer.</string>
     <string name="module_properties_stringfog_impl_required">Enter a StringFog implementation class or choose official XOR.</string>
     <string name="module_properties_rules_path_required">Enter a module-relative rules path; leave empty for the default ** rule.</string>
@@ -201,7 +203,6 @@
     <string name="module_common_undeclared">Not declared</string>
     <string name="module_common_enabled">Enabled</string>
     <string name="module_common_disabled">Disabled</string>
-    <string name="module_common_desugar_help">Core library desugaring requires the %1$s dependency in the coreLibraryDesugaring configuration. Add it explicitly below; saving applies the draft.</string>
     <string name="module_common_desugar_add">Add desugaring dependency</string>
     <string name="module_common_desugar_added">Desugaring dependency added to the draft. Save to apply.</string>
     <string name="module_common_desugar_present">A desugaring dependency is already declared. Its version is unchanged.</string>

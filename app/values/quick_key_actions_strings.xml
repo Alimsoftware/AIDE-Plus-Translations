@@ -69,7 +69,6 @@
     <string name="qk_cursor_right">Move cursor mark right</string>
     <string name="qk_choose_action">Choose action</string>
     <string name="qk_search_actions">Search actions</string>
-    <string name="qk_tap_summary">Tap: %1$s</string>
     <string name="qk_hold_summary">Long press: %1$s</string>
     <string name="qk_repeat_summary">Hold to repeat</string>
     <string name="qk_insert_summary">Insert %1$s</string>
@@ -87,6 +86,5 @@
     <string name="qk_minify_unsupported">Minify only works for JSON, XML and SVG files.</string>
     <string name="qk_minify_failed">Could not minify: %1$s</string>
     <string name="qk_no_brackets">No bracket or quote to match here</string>
-    <string name="qk_page_key_description">Key page %1$d of %2$d. Tap for the next page.</string>
     <string name="qk_action_expand_selection">Select code / expand selection</string>
 </resources>

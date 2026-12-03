@@ -16,7 +16,6 @@
     <string name="ai_ext_description">Descrição</string>
     <string name="ai_ext_body">Instruções da competência (Markdown)</string>
     <string name="ai_ext_required">Este campo é obrigatório.</string>
-    <string name="ai_ext_loading">A carregar…</string>
     <string name="ai_ext_saved">Definições guardadas</string>
     <string name="ai_ext_failed">A operação falhou</string>
     <string name="ai_ext_error">Não foi possível concluir a operação: %1$s</string>
@@ -28,11 +27,9 @@
     <string name="ai_ext_install_link">Instalar a partir de uma ligação</string>
     <string name="ai_ext_install_local">Instalar a partir de um caminho local</string>
     <string name="ai_ext_new_skill">Criar competência</string>
-    <string name="ai_ext_skills_empty">Não foram encontradas competências. Coloque as do projeto em .aide/skills/&lt;nome&gt;/SKILL.md ou instale aqui uma competência global. Toque na descrição para ler; prima demoradamente uma competência global para desinstalar.</string>
     <string name="ai_ext_uninstall">Desinstalar competência</string>
     <string name="ai_ext_remove_named">Eliminar %1$s?</string>
     <string name="ai_ext_replace_named">Substituir o perfil existente %1$s?</string>
-    <string name="ai_ext_delete_failed">Não foi possível eliminar a entrada.</string>
     <string name="ai_ext_file_large">O ficheiro é demasiado grande para pré-visualizar.</string>
     <string name="ai_ext_installed">Competência instalada: %1$s</string>
     <string name="ai_ext_install_warning">Instale apenas competências de confiança. Uma competência já instalada com o mesmo nome será substituída.</string>
@@ -53,7 +50,6 @@
     <string name="ai_ext_fetch_tools">Obter ferramentas</string>
     <string name="ai_ext_tools">Ferramentas</string>
     <string name="ai_ext_tools_empty">Não existem ferramentas em cache. Obtenha primeiro as ferramentas do serviço.</string>
-    <string name="ai_ext_read_only_tool">Só de leitura</string>
     <string name="ai_ext_mutating_tool">Pode efetuar alterações</string>
     <string name="ai_ext_item_changed">Esta entrada foi eliminada ou alterada. Atualize e tente novamente.</string>
     <string name="ai_ext_add_agent">Adicionar agente</string>
@@ -72,8 +68,6 @@
     <string name="ai_ext_read_only">Modo só de leitura (bloquear todas as ferramentas que alteram dados)</string>
     <string name="ai_ext_auto">Não perguntar antes de efetuar alterações</string>
     <string name="ai_ext_security_hint">O modo só de leitura tem prioridade sobre as regras de ferramentas. As alterações automáticas afetam apenas as predefinições; a confirmação explícita mantém-se. As alterações aplicam-se à próxima mensagem.</string>
-    <string name="ai_ext_default_mutating">Predefinição: confirmar (ou automático se as alterações automáticas estiverem ativadas)</string>
-    <string name="ai_ext_default_read">Predefinição: automático (ferramenta só de leitura)</string>
     <string name="ai_ext_default">Predefinição</string>
     <string name="ai_ext_mode_auto">Automático</string>
     <string name="ai_ext_mode_confirm">Confirmar sempre</string>
@@ -89,8 +83,6 @@
     <string name="ai_ext_code_block">Bloco de código %1$d</string>
     <string name="ai_ext_todos">Lista de tarefas</string>
     <string name="ai_ext_todo_progress">Tarefas %1$d/%2$d</string>
-    <string name="ai_ext_todo_current">Tarefas %1$d/%2$d · Em curso: %3$s</string>
-    <string name="ai_ext_installed_view">Instaladas</string>
     <string name="ai_ext_discover">Descobrir</string>
     <string name="ai_ext_backups">Restaurar a partir de cópia de segurança</string>
     <string name="ai_ext_check_updates">Procurar atualizações</string>
@@ -99,7 +91,6 @@
     <string name="ai_ext_updates">Atualizações disponíveis</string>
     <string name="ai_ext_all_sources">Todas as origens</string>
     <string name="ai_ext_local">Local</string>
-    <string name="ai_ext_select_named">Selecionar %1$s</string>
     <string name="ai_ext_batch">Ações em lote</string>
     <string name="ai_ext_details">Detalhes</string>
     <string name="ai_ext_update">Atualizar</string>
@@ -171,9 +162,6 @@
     <string name="ai_ext_skill_count">Competências: %1$d</string>
     <string name="ai_ext_original_text">Texto original</string>
     <string name="ai_ext_translation_named">Tradução: %1$s</string>
-    <string name="ai_ext_toggle_named">Ativar ou desativar %1$s</string>
-    <string name="ai_ext_selection">Seleção</string>
-    <string name="ai_ext_selection_named">%1$s: %2$s</string>
     <string name="ai_ext_filter">Estado</string>
     <string name="ai_ext_restore_target">Restaurar para</string>
     <string name="ai_ext_transport">Transporte</string>
@@ -198,4 +186,13 @@
     <string name="ai_ext_effective_policy">Política efetiva: %1$s</string>
     <string name="ai_ext_policy_pending">Guarde na página Segurança para aplicar estas escolhas à próxima mensagem. O modo só de leitura tem prioridade sobre definições individuais.</string>
     <string name="ai_ext_policy_applied">As alterações da política são guardadas imediatamente e aplicadas à próxima mensagem. O modo só de leitura tem prioridade sobre definições individuais.</string>
+    <string name="ai_ext_batch_mode">Definir permissão da seleção</string>
+    <string name="ai_ext_batch_enable">Ativar seleção</string>
+    <string name="ai_ext_batch_disable">Desativar seleção</string>
+    <string name="ai_ext_batch_delete">Eliminar seleção</string>
+    <string name="ai_ext_select_shown">Selecionar tudo o que é apresentado</string>
+    <string name="ai_ext_select_group">Selecionar este grupo: %1$s</string>
+    <string name="ai_ext_batch_done">Alterados: %1$d</string>
+    <string name="ai_ext_batch_auto_confirm">Ferramentas selecionadas que normalmente perguntam primeiro: %1$d. Podem alterar ficheiros, executar comandos ou aceder a serviços externos e passam a ser executadas sem perguntar.</string>
+    <string name="ai_ext_batch_delete_servers">Eliminar os servidores selecionados (%1$d)?</string>
 </resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="java_fix_import">Import \'%1$s\'</string>
+    <string name="java_fix_change_import">Change import to \'%1$s\'</string>
+    <string name="java_fix_remove_import">Remove import</string>
+    <string name="java_fix_add_throws">Add \'throws %1$s\' to the method</string>
+    <string name="java_fix_surround_try">Surround with try/catch (%1$s)</string>
+    <string name="java_fix_implement_method">Implement \'%1$s\'</string>
+    <string name="java_fix_implement_all">Implement all %1$s abstract methods</string>
+    <string name="java_fix_make_abstract">Make \'%1$s\' abstract</string>
+    <string name="java_fix_add_return">Add \'return %1$s;\'</string>
+    <string name="java_fix_change_return_type">Change the return type to \'%1$s\'</string>
+    <string name="java_fix_add_cast">Cast to \'%1$s\'</string>
+    <string name="java_fix_change_type">Change the type of \'%1$s\' to \'%2$s\'</string>
+    <string name="java_fix_create_method">Create method \'%1$s\'</string>
+    <string name="java_fix_create_local">Create local variable \'%1$s\'</string>
+    <string name="java_fix_create_field">Create field \'%1$s\'</string>
+    <string name="java_fix_rename">Change to \'%1$s\'</string>
+    <string name="java_fix_initialize">Initialize \'%1$s\'</string>
+    <string name="java_fix_insert">Insert \'%1$s\'</string>
+    <string name="java_fix_delete_token">Delete \'%1$s\'</string>
+    <string name="java_fix_replace_token">Replace with \'%1$s\'</string>
+    <string name="java_fix_add_override">Add @Override</string>
+    <string name="java_fix_remove_override">Remove @Override</string>
+    <string name="java_fix_remove_final">Remove \'final\' from \'%1$s\'</string>
+    <string name="java_fix_make_static">Make \'%1$s\' static</string>
+    <string name="java_fix_remove_private">Remove \'private\' from \'%1$s\'</string>
+    <string name="java_fix_remove_cast">Remove the unnecessary cast</string>
+    <string name="java_fix_add_cases">Add the missing cases</string>
+    <string name="java_fix_add_default">Add a \'default\' branch</string>
+    <string name="java_fix_change_package">Change the package to \'%1$s\'</string>
+    <string name="java_fix_rename_type">Rename the type to \'%1$s\'</string>
+    <string name="java_fix_add_void">Add the return type \'void\'</string>
+    <string name="java_fix_add_body">Add a method body</string>
+    <string name="java_fix_remove_value">Remove the returned value</string>
+    <string name="java_fix_remove_declaration">Remove \'%1$s\'</string>
+    <string name="java_fix_remove_unreachable">Remove the unreachable code</string>
+    <string name="java_fix_add_serial_version">Add \'serialVersionUID\'</string>
+</resources>

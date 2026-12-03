@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="website_cast_menu">Im lokalen Netzwerk teilen</string>
+    <string name="website_cast_intro_title">Diese Website im lokalen Netzwerk teilen?</string>
+    <plurals name="website_cast_intro_message">
+        <item quantity="one">Andere Geräte im selben WLAN- oder Ethernet-Netzwerk oder im Hotspot dieses Telefons können diese Website im Browser unter der unten auf der Seite angezeigten Adresse öffnen. Jede Person in diesem Netzwerk kann die Webdateien in diesem Projektordner lesen. Signatur-Keystores, Passwortdateien (wie local.properties) und versteckte Dateien (wie .git und .env) werden nie bereitgestellt, und mobile Daten werden nicht verwendet.\n\nDer Bildschirm bleibt während des Teilens eingeschaltet. Das Teilen endet, wenn Sie diese Seite verlassen oder sie %1$d Minute im Hintergrund war.</item>
+        <item quantity="other">Andere Geräte im selben WLAN- oder Ethernet-Netzwerk oder im Hotspot dieses Telefons können diese Website im Browser unter der unten auf der Seite angezeigten Adresse öffnen. Jede Person in diesem Netzwerk kann die Webdateien in diesem Projektordner lesen. Signatur-Keystores, Passwortdateien (wie local.properties) und versteckte Dateien (wie .git und .env) werden nie bereitgestellt, und mobile Daten werden nicht verwendet.\n\nDer Bildschirm bleibt während des Teilens eingeschaltet. Das Teilen endet, wenn Sie diese Seite verlassen oder sie %1$d Minuten im Hintergrund war.</item>
+    </plurals>
+    <string name="website_cast_intro_start">Teilen starten</string>
+    <string name="website_cast_no_network_title">Kein lokales Netzwerk</string>
+    <string name="website_cast_no_network_message">Verbinden Sie sich mit einem WLAN oder Ethernet oder schalten Sie den Hotspot dieses Telefons ein und versuchen Sie es erneut. Beim Teilen werden nie mobile Daten verwendet.</string>
+    <string name="website_cast_network_settings">Netzwerkeinstellungen</string>
+    <string name="website_cast_status">Wird im lokalen Netzwerk geteilt</string>
+    <string name="website_cast_waiting">Warte auf ein lokales Netzwerk …</string>
+    <string name="website_cast_copy">Adresse %1$s kopieren</string>
+    <string name="website_cast_copied">Adresse kopiert</string>
+    <string name="website_cast_share">Adresse teilen</string>
+    <string name="website_cast_stop">Teilen beenden</string>
+    <string name="website_cast_failed">Teilen konnte nicht gestartet werden: %1$s</string>
+    <string name="website_cast_project_changed">Das Teilen wurde beendet, weil ein anderes Projekt geöffnet wurde.</string>
+</resources>

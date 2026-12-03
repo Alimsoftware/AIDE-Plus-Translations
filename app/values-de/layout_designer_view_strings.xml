@@ -4,4 +4,6 @@
     <string name="designer_view_failed">Konnte nicht erstellt werden: %1$s</string>
     <string name="designer_view_timeout">Das Erstellen dauerte länger als %1$d s (evtl. Endlosschleife); übersprungen</string>
     <string name="designer_view_callback_fault">%1$s hat in einem Callback einen Fehler ausgelöst; die Vorschau wurde angehalten: %2$s</string>
+    <string name="designer_side_layout">Layout</string>
+    <string name="designer_side_attributes">Attribute</string>
 </resources>

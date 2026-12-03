@@ -69,7 +69,6 @@
     <string name="qk_cursor_right">光标标记右移</string>
     <string name="qk_choose_action">选择动作</string>
     <string name="qk_search_actions">搜索动作</string>
-    <string name="qk_tap_summary">短按：%1$s</string>
     <string name="qk_hold_summary">长按：%1$s</string>
     <string name="qk_repeat_summary">按住连发</string>
     <string name="qk_insert_summary">插入 %1$s</string>
@@ -87,6 +86,5 @@
     <string name="qk_minify_unsupported">压缩只支持 JSON、XML、SVG 文件。</string>
     <string name="qk_minify_failed">无法压缩：%1$s</string>
     <string name="qk_no_brackets">光标旁没有可配对的括号或引号</string>
-    <string name="qk_page_key_description">按键第 %1$d 页，共 %2$d 页，点按切换到下一页。</string>
     <string name="qk_action_expand_selection">选择代码 / 扩展选区</string>
 </resources>

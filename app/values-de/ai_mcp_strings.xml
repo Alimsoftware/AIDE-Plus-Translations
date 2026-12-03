@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="ai_mcp_category">KI und MCP</string>
     <string name="ai_mcp_enable_title">Lokaler MCP-Server</string>
     <string name="ai_mcp_enable_summary">MCP auf 127.0.0.1 bereitstellen, damit KI-Clients wie Claude Code oder Codex in Termux das geöffnete Projekt untersuchen, Dateien lesen und AIDE+-Codefehler abrufen können</string>
     <string name="ai_mcp_writes_title">Dateiänderungen erlauben</string>
@@ -27,5 +26,6 @@
     <string name="ai_mcp_approval_summary">Werkzeug: %1$s · Projekt: %2$s</string>
     <string name="ai_mcp_approval_warning">Netzwerk und Unteragenten können Projekt-, Fähigkeiten- und Speicherinhalte übertragen und Kosten beim konfigurierten Modell/API verursachen. Aufgaben-/Speicheränderungen einschließlich des mit KI geteilten globalen Speichers erfordern ebenfalls Bestätigung. MCP hat eigene Aufgaben und keinen KI-Chatverlauf. Vollständigen Projektpfad und Argumente prüfen. Nur diese Anfrage erlauben. Keine Dateisystem-Sandbox: Shell kann App-/Shizuku-Zugriff nutzen, IDE-Builds können Apps installieren oder starten. Verlassen des Bildschirms, Projektwechsel oder 45 Sekunden Wartezeit brechen die ausstehende Bestätigung ab. Angenommene Aufträge werden nicht zurückgerollt.</string>
     <string name="ai_mcp_approval_once">Diese Anfrage erlauben</string>
+    <string name="ai_mcp_approval_always">Immer erlauben</string>
     <string name="ai_mcp_approval_deny">Ablehnen</string>
 </resources>

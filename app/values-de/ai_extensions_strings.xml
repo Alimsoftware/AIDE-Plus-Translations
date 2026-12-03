@@ -16,7 +16,6 @@
     <string name="ai_ext_description">Beschreibung</string>
     <string name="ai_ext_body">Skill-Anweisungen (Markdown)</string>
     <string name="ai_ext_required">Dieses Feld darf nicht leer sein.</string>
-    <string name="ai_ext_loading">Wird geladen…</string>
     <string name="ai_ext_saved">Einstellungen gespeichert</string>
     <string name="ai_ext_failed">Vorgang fehlgeschlagen</string>
     <string name="ai_ext_error">Vorgang konnte nicht abgeschlossen werden: %1$s</string>
@@ -28,11 +27,9 @@
     <string name="ai_ext_install_link">Über einen Link installieren</string>
     <string name="ai_ext_install_local">Von lokalem Pfad installieren</string>
     <string name="ai_ext_new_skill">Skill erstellen</string>
-    <string name="ai_ext_skills_empty">Keine Skills gefunden. Projekt-Skills gehören nach .aide/skills/&lt;Name&gt;/SKILL.md. Globale Skills können hier installiert werden. Beschreibung zum Lesen antippen; globalen Skill zum Deinstallieren gedrückt halten.</string>
     <string name="ai_ext_uninstall">Skill deinstallieren</string>
     <string name="ai_ext_remove_named">%1$s löschen?</string>
     <string name="ai_ext_replace_named">Vorhandenes Profil %1$s ersetzen?</string>
-    <string name="ai_ext_delete_failed">Der Eintrag konnte nicht gelöscht werden.</string>
     <string name="ai_ext_file_large">Die Datei ist zu groß für die Vorschau.</string>
     <string name="ai_ext_installed">Skill installiert: %1$s</string>
     <string name="ai_ext_install_warning">Nur vertrauenswürdige Skills installieren. Ein bereits installierter Skill mit gleichem Namen wird ersetzt.</string>
@@ -53,7 +50,6 @@
     <string name="ai_ext_fetch_tools">Werkzeuge abrufen</string>
     <string name="ai_ext_tools">Werkzeuge</string>
     <string name="ai_ext_tools_empty">Keine gespeicherten Werkzeuge. Zuerst Werkzeuge vom Dienst abrufen.</string>
-    <string name="ai_ext_read_only_tool">Nur lesend</string>
     <string name="ai_ext_mutating_tool">Kann Änderungen vornehmen</string>
     <string name="ai_ext_item_changed">Dieser Eintrag wurde entfernt oder geändert. Aktualisieren und erneut versuchen.</string>
     <string name="ai_ext_add_agent">Agent hinzufügen</string>
@@ -72,8 +68,6 @@
     <string name="ai_ext_read_only">Nur-Lese-Modus (alle ändernden Werkzeuge sperren)</string>
     <string name="ai_ext_auto">Änderungen ohne Rückfrage zulassen</string>
     <string name="ai_ext_security_hint">Der Nur-Lese-Modus hat Vorrang vor Werkzeugregeln. Automatische Änderungen betreffen nur Standardwerte; explizite Bestätigung bleibt wirksam. Änderungen gelten ab der nächsten Nachricht.</string>
-    <string name="ai_ext_default_mutating">Standard: bestätigen (bei automatischen Änderungen automatisch)</string>
-    <string name="ai_ext_default_read">Standard: automatisch (nur lesendes Werkzeug)</string>
     <string name="ai_ext_default">Standard</string>
     <string name="ai_ext_mode_auto">Automatisch</string>
     <string name="ai_ext_mode_confirm">Jedes Mal bestätigen</string>
@@ -89,8 +83,6 @@
     <string name="ai_ext_code_block">Codeblock %1$d</string>
     <string name="ai_ext_todos">Aufgabenliste</string>
     <string name="ai_ext_todo_progress">Aufgaben %1$d/%2$d</string>
-    <string name="ai_ext_todo_current">Aufgaben %1$d/%2$d · In Arbeit: %3$s</string>
-    <string name="ai_ext_installed_view">Installiert</string>
     <string name="ai_ext_discover">Entdecken</string>
     <string name="ai_ext_backups">Aus Sicherung wiederherstellen</string>
     <string name="ai_ext_check_updates">Nach Updates suchen</string>
@@ -99,7 +91,6 @@
     <string name="ai_ext_updates">Updates verfügbar</string>
     <string name="ai_ext_all_sources">Alle Quellen</string>
     <string name="ai_ext_local">Lokal</string>
-    <string name="ai_ext_select_named">%1$s auswählen</string>
     <string name="ai_ext_batch">Stapelaktionen</string>
     <string name="ai_ext_details">Details</string>
     <string name="ai_ext_update">Aktualisieren</string>
@@ -171,9 +162,6 @@
     <string name="ai_ext_skill_count">Skills: %1$d Einträge</string>
     <string name="ai_ext_original_text">Originaltext</string>
     <string name="ai_ext_translation_named">Übersetzung: %1$s</string>
-    <string name="ai_ext_toggle_named">%1$s aktivieren oder deaktivieren</string>
-    <string name="ai_ext_selection">Auswahl</string>
-    <string name="ai_ext_selection_named">%1$s: %2$s</string>
     <string name="ai_ext_filter">Status</string>
     <string name="ai_ext_restore_target">Wiederherstellen in</string>
     <string name="ai_ext_transport">Übertragung</string>
@@ -198,4 +186,13 @@
     <string name="ai_ext_effective_policy">Wirksame Richtlinie: %1$s</string>
     <string name="ai_ext_policy_pending">Speichern Sie auf der Sicherheitsseite, um die Auswahl auf die nächste Nachricht anzuwenden. Der Nur-Lese-Modus hat Vorrang vor Einzelregeln.</string>
     <string name="ai_ext_policy_applied">Richtlinienänderungen werden hier sofort gespeichert und gelten für die nächste Nachricht. Der Nur-Lese-Modus hat Vorrang vor Einzelregeln.</string>
+    <string name="ai_ext_batch_mode">Berechtigung der Auswahl festlegen</string>
+    <string name="ai_ext_batch_enable">Auswahl aktivieren</string>
+    <string name="ai_ext_batch_disable">Auswahl deaktivieren</string>
+    <string name="ai_ext_batch_delete">Auswahl löschen</string>
+    <string name="ai_ext_select_shown">Alles Angezeigte auswählen</string>
+    <string name="ai_ext_select_group">Gruppe auswählen: %1$s</string>
+    <string name="ai_ext_batch_done">Geändert: %1$d</string>
+    <string name="ai_ext_batch_auto_confirm">Ausgewählte Werkzeuge, die sonst nachfragen: %1$d. Sie können Dateien ändern, Befehle ausführen oder externe Dienste nutzen und laufen dann ohne Nachfrage.</string>
+    <string name="ai_ext_batch_delete_servers">Ausgewählte Server löschen (%1$d)?</string>
 </resources>

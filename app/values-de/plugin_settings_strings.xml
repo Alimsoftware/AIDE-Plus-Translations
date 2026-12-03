@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ps_section_settings">Einstellungen</string>
+    <string name="ps_page_actions">Aktionen</string>
+    <string name="ps_page_empty">Für dieses Plugin gibt es noch nichts einzustellen.</string>
+    <string name="ps_page_unavailable">Das Plugin ist deaktiviert, nicht mehr installiert oder hat keine Einstellungsseite.</string>
+    <string name="ps_page_plugin">Plugin</string>
+    <string name="ps_page_details">Plugin-Details</string>
+    <string name="ps_page_details_summary">Version, Komponenten, Fehler und Deinstallation</string>
+    <string name="ps_page_run">%1$s ausführen</string>
+    <string name="ps_page_running">Wird ausgeführt…</string>
+    <string name="ps_page_done">%1$s abgeschlossen</string>
+    <string name="ps_page_failed">%1$s fehlgeschlagen: %2$s</string>
+    <string name="ps_page_open">Einstellungsseite öffnen</string>
+    <string name="ps_page_open_summary">Einstellungen und Aktionen dieses Plugins in den App-Einstellungen</string>
+    <string name="ps_edit_setting">%1$s bearbeiten</string>
+    <string name="ps_more_options">Weitere Optionen</string>
+    <string name="ps_reset_default">Standard wiederherstellen</string>
+    <string name="ps_value_empty">Nicht festgelegt</string>
+    <string name="ps_invalid_value">Dieser Wert ist nicht zulässig</string>
+    <string name="ps_invalid_number">Bitte eine Zahl eingeben</string>
+    <string name="ps_number_range">Zwischen %1$s und %2$s</string>
+    <string name="ps_number_at_least">Mindestens %1$s</string>
+    <string name="ps_number_at_most">Höchstens %1$s</string>
+    <string name="ps_lsp_advanced">Erweiterte Einstellungen des Sprachservers</string>
+    <string name="ps_lsp_advanced_summary">Befehl, Argumente und Umgebung</string>
+    <string name="ps_lsp_advanced_custom">Angepasst</string>
+    <string name="ps_lsp_advanced_title">%1$s · erweiterte Einstellungen</string>
+    <string name="ps_lsp_restart_note">Beim Speichern oder Wiederherstellen der Standardwerte wird dieser Sprachserver neu gestartet.</string>
+    <string name="ps_lsp_command">Programm</string>
+    <string name="ps_lsp_command_default">Leer verwendet das deklarierte: %1$s</string>
+    <string name="ps_lsp_args">Zusätzliche Argumente</string>
+    <string name="ps_lsp_args_help">Werden nach den deklarierten Argumenten (%1$s) angehängt; Argumente mit Leerzeichen in Anführungszeichen setzen</string>
+    <string name="ps_lsp_env">Umgebungsvariablen</string>
+    <string name="ps_lsp_env_help">Eine Zeile NAME=Wert pro Variable; Zeilen mit # am Anfang werden ignoriert</string>
+    <string name="ps_lsp_environment">Terminalumgebung</string>
+    <string name="ps_lsp_environment_declared">Wie deklariert (%1$s)</string>
+    <string name="ps_lsp_environment_build">Build-Umgebung</string>
+    <string name="ps_lsp_invalid">Nicht gespeichert: %1$s</string>
+    <string name="ps_invalid_unclosed_quote">Ein Anführungszeichen in den Argumenten ist nicht geschlossen</string>
+    <string name="ps_invalid_too_many_arguments">Zu viele Argumente (höchstens %1$d)</string>
+    <string name="ps_invalid_argument_too_long">Ein Argument ist länger als %1$d Zeichen oder enthält ein Nullzeichen</string>
+    <string name="ps_invalid_env_line">Zeile %1$d: NAME=Wert schreiben (Buchstaben, Ziffern und _, nicht mit einer Ziffer beginnend)</string>
+    <string name="ps_invalid_too_many_env">Zu viele Umgebungsvariablen (höchstens %1$d)</string>
+    <string name="ps_invalid_text_too_long">Der Text ist länger als %1$d Zeichen oder enthält ein Nullzeichen</string>
+    <string name="ps_invalid_environment">Unbekannte Terminalumgebung: %1$s</string>
+    <string name="ps_invalid_command_lines">Das Programm muss in einer Zeile stehen</string>
+    <string name="ps_lsp_reset_confirm">Hier festgelegtes Programm, zusätzliche Argumente, Umgebungsvariablen und Terminalumgebung löschen und %1$s neu starten?</string>
+    <string name="editorconfig_follow_title">.editorconfig beachten</string>
+    <string name="editorconfig_follow_summary">Einrückungsart, Tabulatorbreite und Formatierungsoptionen aus .editorconfig-Dateien oberhalb der Datei haben Vorrang vor diesen Einstellungen</string>
+</resources>

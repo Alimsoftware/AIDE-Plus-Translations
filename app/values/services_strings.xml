@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="svc_channel_engine_name">Code Analysis Notifications</string>
+    <string name="svc_channel_engine_description">Notifications showing error checking progress and statistics.</string>
+    <string name="svc_channel_other_name">Other Notifications</string>
+    <string name="svc_channel_other_description">All other notifications.</string>
+    <string name="svc_update_ticker">New %1$s lessons!</string>
+    <string name="svc_update_text">Check out the new lessons</string>
+    <string name="svc_search_not_identified">The selected code can not be identified</string>
+    <string name="svc_refactor_modify_files">Modify Files</string>
+    <string name="svc_refactor_code_style_updated">Code Style settings have been updated</string>
+    <string name="svc_refactor_title">Refactor</string>
+    <string name="svc_refactor_which_import">Which \'%1$s\' to import ?</string>
+    <string name="svc_new_class_failed">Add class</string>
+    <string name="svc_download_docs_title">Download Docs</string>
+    <string name="svc_download_docs_space">There does not seem to be enough space on that filesystem. At least %1$dMB are temporarily required. Continue anyway?</string>
+    <string name="svc_download_installing_docs">Installing Docs</string>
+    <string name="svc_download_downloading">Downloading %1$s</string>
+    <string name="svc_download_extracting">Extracting %1$s</string>
+    <string name="svc_download_removing_old">Removing old libraries</string>
+    <string name="svc_download_no_network">There seems to be no active network connection. Continue anyway?</string>
+    <string name="svc_download_mobile_data">Do you really want to continue your download over mobile internet?</string>
+    <string name="svc_download_error_title">Download error</string>
+    <string name="svc_download_host_not_found">Host not found: %1$s</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ai_agent_allow_session">In diesem Chat erlauben</string>
+    <string name="ai_agent_continue">Weiter</string>
+    <string name="ai_agent_retry">Wiederholen</string>
+    <string name="ai_agent_continue_failed">Diese Runde kann nicht fortgesetzt werden.</string>
+    <string name="ai_agent_status_requesting">Schritt %1$d/%2$d · warte auf das Modell…</string>
+    <string name="ai_agent_status_streaming">Schritt %1$d/%2$d · Antwort wird empfangen…</string>
+    <string name="ai_agent_status_thinking">Schritt %1$d/%2$d · denkt nach…</string>
+    <string name="ai_agent_status_tool">Schritt %1$d/%2$d · führe %3$s aus</string>
+    <string name="ai_agent_status_continuing">Antwort abgeschnitten oder leer, das Modell soll fortfahren…</string>
+    <string name="ai_agent_status_compacting">Unterhaltung wird komprimiert…</string>
+    <string name="ai_agent_stop_truncated">Die Antwort wurde auch nach dem Fortsetzen am Ausgabelimit abgeschnitten. Tippe auf „Fortsetzen“ oder erhöhe das Ausgabelimit in den Modelleinstellungen.</string>
+    <string name="ai_agent_stop_empty">Das Modell hat leere Antworten geliefert. Tippe auf „Fortsetzen“, um erneut zu fragen, oder versuche ein anderes Modell.</string>
+    <string name="ai_agent_stop_filtered">Der Anbieter hat diese Antwort gestoppt (Inhaltsfilter oder Sicherheit).</string>
+    <string name="ai_agent_stop_interrupted">Diese Runde wurde unterbrochen, weil die App geschlossen wurde.</string>
+</resources>

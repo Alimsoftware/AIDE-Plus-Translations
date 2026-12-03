@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="course_plugin_name">交互式课程</string>
+    <string name="course_plugin_description">Java、JavaScript、网页与 Android 的分步编程课程：检查代码、给出提示、保存进度。</string>
+    <string name="course_plugin_unavailable">课程不可用：请在“插件”页启用“交互式课程”插件。</string>
+    <string name="course_list_title">教程</string>
+    <string name="course_loading">正在载入课程…</string>
+    <string name="course_continue_title">继续学习</string>
+    <string name="course_continue_summary">%1$s · 第 %2$d / %3$d 步</string>
+    <string name="course_empty">没有课程</string>
+    <string name="course_load_error">有课程文件读取失败：%1$s</string>
+    <string name="course_samples_only">示例：%1$d 个</string>
+    <string name="course_lessons_done">已完成课时：%1$d/%2$d</string>
+    <string name="course_menu_sound">音效</string>
+    <string name="course_menu_voice">朗读</string>
+    <string name="course_section_lessons">课时</string>
+    <string name="course_section_samples">示例项目</string>
+    <string name="course_section_code">自己写代码</string>
+    <string name="course_new_project">新建项目</string>
+    <string name="course_new_project_summary">从模板开始一个自己的项目。</string>
+    <string name="course_lesson_title">%1$d. %2$s</string>
+    <string name="course_lesson_step">%1$d/%2$d</string>
+    <string name="course_lesson_minutes">%1$d 分钟</string>
+    <string name="course_lesson_new">新</string>
+    <string name="course_lesson_details">练习：%1$d 个 · 约 %2$d 分钟</string>
+    <string name="course_lesson_start">开始</string>
+    <string name="course_lesson_error">无法打开这一课：%1$s</string>
+    <string name="course_sample_opening">正在打开示例…</string>
+    <string name="course_samples_download_message">示例项目不随应用打包。下载一次示例包（%1$s），之后所有示例都能离线打开；课程内容与判题不需要它。</string>
+    <string name="course_samples_download">下载</string>
+    <string name="course_samples_choose_file">从文件选择</string>
+    <string name="course_samples_downloading">正在下载示例包</string>
+    <string name="course_samples_importing">正在检查文件</string>
+    <string name="course_samples_progress">%1$s / %2$s</string>
+    <string name="course_samples_failed">没有取到示例包</string>
+    <string name="course_samples_mismatch">这个文件不是示例包，或者已损坏，请重新下载。</string>
+    <string name="course_skip_title">这一课卡住了？</string>
+    <string name="course_skip_message">可以先跳到“%1$s”，以后再回来。</string>
+    <string name="course_skip_keep">继续练习</string>
+    <string name="course_source_builtin">内置课程</string>
+    <string name="course_source_plugin_note">来自插件“%1$s” · 版本 %2$s</string>
+    <string name="course_pack_removed">提供“%1$s”的插件已停用或卸载。课时项目作为普通项目留在编辑器里，进度会保留。</string>
+    <string name="course_exit">退出课程</string>
+    <string name="course_exited">已退出课程，学习进度已保留。</string>
+</resources>

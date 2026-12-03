@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gradle_project_tab_plugins">插件</string>
-    <string name="gradle_project_tab_project">工程</string>
-    <string name="gradle_project_draft_note">更改暂存于本页，点击“保存并刷新”才写入；取消不修改文件。</string>
     <string name="gradle_project_module_plugins">模块插件</string>
     <string name="gradle_project_root_plugins">根工程插件</string>
     <string name="gradle_project_root_plugin_note">根工程版本与 apply false 声明单独显示。请明确编辑各来源；共享 Kotlin 版本声明可在 Kotlin 卡片中选择。</string>
@@ -57,7 +55,6 @@
     <string name="gradle_project_ambiguous">存在重复声明或冲突的 Android 插件，无法安全编辑；请先在脚本中处理冲突。</string>
     <string name="gradle_project_missing">所选声明已改变或不存在；保存前请核对插件与扩展功能选项。</string>
     <string name="gradle_project_open_file">打开 Gradle 脚本</string>
-    <string name="gradle_project_discard_draft">放弃未保存的插件、Kotlin 和工程修改？</string>
     <string name="gradle_project_read_failed">无法加载工程设置；原有模块字段仍可使用。</string>
     <string name="gradle_project_save_conflict">%1$s 已在本页外更改，不会覆盖该文件；请重新打开页面并重新应用更改。</string>
     <string name="gradle_project_save_write_failed">无法保存 %1$s；本次此前的写入已恢复，草稿仍保留。</string>
@@ -74,9 +71,8 @@
     <string name="gradle_kotlin_compiler_options">Kotlin 编译选项</string>
     <string name="gradle_kotlin_options_note">仅编辑模块级 compilerOptions 或 kotlinOptions。所选字段的全部可识别声明一起更新，任务级与动态表达式保持原样。languageVersion 和 apiVersion 配置 Gradle，本页面不会改变 AIDE+ 编译器参数。</string>
     <string name="gradle_kotlin_effective_target">AIDE+ JVM 目标：%1$s（Kotlin 声明优先，否则使用 targetCompatibility 或 1.8）</string>
-    <string name="gradle_kotlin_bundled_compiler">AIDE+ 内置 Kotlin 编译器</string>
-    <string name="gradle_kotlin_active_compiler">AIDE+ 当前安装的 Kotlin 编译器</string>
-    <string name="gradle_kotlin_newer_warning">声明的插件 %1$s 高于内置编译器 %2$s。AIDE+ 仍使用选定的工具链，修改 Gradle 版本不会升级内置编译器。</string>
+    <string name="gradle_kotlin_active_compiler">已安装的 Kotlin 编译器</string>
+    <string name="gradle_kotlin_newer_warning">声明的插件 %1$s 高于已安装的编译器 %2$s。AIDE+ 仍用已安装的编译器编译，修改 Gradle 版本不会升级它。</string>
     <string name="gradle_kotlin_edit_versions">修改所选版本声明</string>
     <string name="gradle_kotlin_choose_declarations">选择要更新的声明位置</string>
     <string name="gradle_kotlin_select_all">全部选择</string>

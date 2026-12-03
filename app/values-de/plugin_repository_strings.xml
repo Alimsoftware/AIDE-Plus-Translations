@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pr_local">Lokal</string>
+    <string name="pr_repository">Repository</string>
+    <string name="pr_filter_all">Alle</string>
+    <string name="pr_filter_enabled">Aktiviert %1$d</string>
+    <string name="pr_filter_disabled">Deaktiviert %1$d</string>
+    <string name="pr_filter_updates">Updates %1$d</string>
+    <string name="pr_filter_errors">Fehler %1$d</string>
+    <string name="pr_official">Offiziell</string>
+    <string name="pr_community">Community</string>
+    <string name="pr_community_plugins">Community-Plugins</string>
+    <string name="pr_category_languages">Sprachen</string>
+    <string name="pr_category_templates">Vorlagen</string>
+    <string name="pr_category_courses">Kurse</string>
+    <string name="pr_category_tools">Werkzeuge</string>
+    <string name="pr_not_installed">Nicht installiert</string>
+    <string name="pr_installed">Installiert</string>
+    <string name="pr_try_other_filter">Wähle einen anderen Filter oder ändere die Suche.</string>
+    <string name="pr_catalog_loading">Plugin-Listen werden geladen…</string>
+    <string name="pr_catalog_checked">Listen geprüft: %1$s · Zum erneuten Prüfen nach unten ziehen</string>
+    <string name="pr_check_updates">Nach Plugin-Updates suchen</string>
+    <string name="pr_check_again">Erneut prüfen</string>
+    <string name="pr_failed_community">Community-Plugins konnten nicht geladen werden</string>
+    <string name="pr_failed_cached">Die letzte Liste wird angezeigt. Zum Wiederholen tippen · %1$s</string>
+    <string name="pr_community_unpublished">Das Community-Repository ist noch nicht geöffnet</string>
+    <string name="pr_community_unpublished_message">Sobald es geöffnet ist, stehen hier fertig gepackte Plugins von Community-Autoren.</string>
+    <string name="pr_community_empty">Noch keine Community-Plugins</string>
+    <string name="pr_submit">Eigenes Plugin einreichen</string>
+    <string name="pr_submit_summary">Das Repository nimmt nur gepackte .aplug-Dateien an, keinen Quellcode</string>
+    <string name="pr_submit_message">Öffne AIDE-Plus-Plugins auf GitHub und folge der README: Füge dein .aplug-Paket und eine kurze Beschreibung in einem Pull Request hinzu. Nach den automatischen Prüfungen und der Übernahme durch einen Maintainer erscheint es hier.</string>
+    <string name="pr_source_community">Community-Repository AIDE-Plus-Plugins (SHA-256 geprüft, nicht offiziell)</string>
+    <string name="pr_community_warning">Dies ist ein Community-Plugin. Es wurde vom Autor eingereicht und nicht von AIDE+ veröffentlicht. Das Repository prüft nur das Paketformat, nicht den Code.</string>
+    <string name="pr_update_summary_community">Aus dem Community-Repository, nicht offiziell. Zum Herunterladen tippen; vor der Installation wird nachgefragt.</string>
+    <string name="pr_cancel_download">Download abbrechen</string>
+    <string name="pr_cancel_download_of">Download von %1$s abbrechen: %2$d%%</string>
+    <string name="pr_manage">Verwalten</string>
+    <string name="pr_detail_submitter">Eingereicht von</string>
+    <string name="pr_detail_license">Lizenz</string>
+    <string name="pr_detail_published">Veröffentlicht</string>
+    <string name="pr_detail_notes">Neuerungen</string>
+    <string name="pr_detail_category">Kategorie</string>
+    <string name="pr_detail_host_api">Benötigte Plugin-API</string>
+    <string name="pr_detail_host_api_value">%1$d (dieses AIDE+ bietet %2$d)</string>
+    <string name="pr_update_to">Auf %1$s aktualisieren</string>
+    <string name="pr_downloading">Wird heruntergeladen…</string>
+</resources>

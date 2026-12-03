@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="command_choose_color_title">选择颜色</string>
+    <string name="dialog_learn_code_style_message">AIDE 将从这个文件学习代码风格，并按其中代码的格式更新设置。继续吗？</string>
+    <string name="dialog_create_file_error_title">新建文件</string>
+</resources>

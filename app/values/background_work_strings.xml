@@ -9,6 +9,8 @@
     <string name="background_build_title">Building %1$s</string>
     <string name="background_build_succeeded">Build finished: %1$s</string>
     <string name="background_build_failed">Build failed: %1$s</string>
+    <string name="background_build_result_title">Notify when a build finishes</string>
+    <string name="background_build_result_summary">Posts a notification after every build, even while AIDE+ is on screen. When off, you are only notified while AIDE+ is in the background.</string>
     <string name="background_open_hint">Tap to return to AIDE+</string>
     <string name="background_agent_title">AI assistant is working</string>
     <string name="background_agent_working">Generating a reply</string>
@@ -17,4 +19,5 @@
     <string name="background_agent_waiting_tool">Waiting for you to approve %1$s</string>
     <string name="background_agent_waiting_title">AI assistant needs you</string>
     <string name="background_agent_done_title">AI assistant finished</string>
+    <string name="background_agent_failed_title">AI assistant stopped with an error</string>
 </resources>

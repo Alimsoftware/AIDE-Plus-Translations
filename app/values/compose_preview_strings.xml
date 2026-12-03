@@ -25,7 +25,7 @@
     <string name="compose_preview_compile_failed">Compilation failed; the last working preview is kept. Tap an error to go to its line.</string>
     <string name="compose_preview_needs_full_build">%1$s changed after the last build. Resources, the manifest or dependencies in the preview may be out of date; build the project to update them.</string>
     <string name="compose_preview_incremental_unavailable">Cannot compile the preview (%1$s); showing the last build.</string>
-    <string name="compose_preview_need_compiler">turn on ECJ and Kotlin compilation in settings</string>
+    <string name="compose_preview_need_compiler">turn on Kotlin compilation in settings</string>
     <string name="compose_preview_not_in_module">the file is not in a module source folder</string>
     <string name="compose_preview_engine_unavailable">the code analysis service is not connected</string>
 </resources>

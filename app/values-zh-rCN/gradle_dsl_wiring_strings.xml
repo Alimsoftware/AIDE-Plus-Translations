@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_category_gradle_dsl">构建脚本模型（实验性）</string>
+    <string name="gradle_dsl_dual_run_title">新旧读法双跑</string>
+    <string name="gradle_dsl_dual_run_summary">读构建脚本时另在后台用新模型读一遍、比较并记下差异；应用仍用旧读法的结果。debug 构建默认开启。</string>
+    <string name="gradle_dsl_new_model_title">使用新的构建脚本模型</string>
+    <string name="gradle_dsl_new_model_summary">实验性。主进程里的工程加载与构建改用新模型的结果；compileSdk、namespace、applicationId、minSdk、targetSdk、签名配置与依赖坐标在新模型不确定时退回旧读法的值。界面线程上的读取与打包服务仍用旧读法。</string>
+    <string name="gradle_dsl_report_title">双跑报告</string>
+    <string name="gradle_dsl_report_summary_empty">还没有比较记录。开启双跑后打开或构建工程即可看到。</string>
+    <string name="gradle_dsl_report_summary">已比较：%1$d · 一致：%2$d 项 · 差异：%3$d 项</string>
+    <string name="gradle_dsl_report_stats">比较过的脚本：%1$d 份（重复 %2$d 次）\n一致：%3$d 项 · 旧误读：%4$d 项 · 差异：%5$d 项 · 新模型多读出：%6$d 项\n旧读法平均 %7$s 毫秒 · 新模型平均 %8$s 毫秒\n交出新结果：%9$d 份 · 退回旧值：%10$d 项 · 界面线程上的读取：%11$d 次 · 出错：%12$d 次</string>
+    <string name="gradle_dsl_report_note">口令类的值已打码。复制的报告列出构建脚本的文件名与大小，不含脚本内容。</string>
+    <string name="gradle_dsl_report_recent">最近的差异</string>
+    <string name="gradle_dsl_report_no_differences">没有记下差异。</string>
+    <string name="gradle_dsl_report_copy">复制报告</string>
+    <string name="gradle_dsl_report_clear">清空</string>
+    <string name="gradle_dsl_report_close">关闭</string>
+    <string name="gradle_dsl_report_copied">报告已复制</string>
+    <string name="gradle_dsl_report_row_title">%1$s · %2$s</string>
+    <string name="gradle_dsl_report_row_values">%1$s：旧 %2$s → 新 %3$s</string>
+    <string name="gradle_dsl_report_kind_value_differs">值不同</string>
+    <string name="gradle_dsl_report_kind_missing">新模型没有</string>
+    <string name="gradle_dsl_report_kind_unresolved">新模型解析不了</string>
+    <string name="gradle_dsl_report_detail_title">差异</string>
+    <string name="gradle_dsl_report_detail_copy">复制</string>
+</resources>

@@ -3,7 +3,6 @@
     <string name="module_flavors_title">Product flavors</string>
     <string name="module_flavors_keep_script">Complex flavor declarations: keep the script. Open the build file to edit.</string>
     <string name="module_flavors_gradle_note">Gradle applies flavors to build variants; AIDE native builds do not support every flavor option.</string>
-    <string name="module_flavors_empty">No product flavors declared.</string>
     <string name="module_flavor_add_dimension">Add dimension</string>
     <string name="module_flavor_edit_dimension">Edit dimension</string>
     <string name="module_dimension_in_use">This dimension is used by a flavor. Change the flavor first.</string>
@@ -15,7 +14,6 @@
     <string name="module_flavor_delete_confirm">Delete this flavor and its configuration?</string>
     <string name="module_integer_required">%1$s must be a non-negative integer. Existing script expressions can be kept.</string>
     <string name="module_boolean_required">Select true, false or Not declared.</string>
-    <string name="module_installed_select">Select installed %1$s</string>
     <string name="module_installed_title">Installed versions</string>
     <string name="module_installed_empty">No complete installations found. Install a version in NDK / CMake manager, or keep entering the version manually.</string>
     <string name="module_toolchain_manage">NDK / CMake manager</string>

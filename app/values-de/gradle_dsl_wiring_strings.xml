@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_category_gradle_dsl">Build-Skript-Modell (experimentell)</string>
+    <string name="gradle_dsl_dual_run_title">Alten und neuen Leser vergleichen</string>
+    <string name="gradle_dsl_dual_run_summary">Liest Build-Skripte zusätzlich im Hintergrund mit dem neuen Modell und protokolliert Abweichungen. Die App verwendet weiterhin das Ergebnis des alten Lesers. In Debug-Builds standardmäßig an.</string>
+    <string name="gradle_dsl_new_model_title">Neues Build-Skript-Modell verwenden</string>
+    <string name="gradle_dsl_new_model_summary">Experimentell. Laden und Bauen von Projekten im Hauptprozess verwenden das Ergebnis des neuen Modells. compileSdk, namespace, applicationId, minSdk, targetSdk, Signaturkonfigurationen und Abhängigkeitskoordinaten fallen auf den alten Leser zurück, wenn das neue Modell unsicher ist. Lesevorgänge im UI-Thread und im Paketierungsdienst bleiben beim alten Leser.</string>
+    <string name="gradle_dsl_report_title">Vergleichsbericht</string>
+    <string name="gradle_dsl_report_summary_empty">Noch keine Vergleiche. Öffne oder baue ein Projekt bei eingeschaltetem Vergleich.</string>
+    <string name="gradle_dsl_report_summary">Verglichen: %1$d · Übereinstimmende Einträge: %2$d · Abweichungen: %3$d</string>
+    <string name="gradle_dsl_report_stats">Verglichene Skripte: %1$d (Wiederholungen: %2$d)\nÜbereinstimmend: %3$d · Fehllesungen des alten Lesers: %4$d · Abweichungen: %5$d · Zusätzlich im neuen Modell: %6$d\nAlter Leser: im Mittel %7$s ms · Neues Modell: im Mittel %8$s ms\nErgebnisse des neuen Modells: %9$d · Zurückgefallene Werte: %10$d · Lesevorgänge im UI-Thread: %11$d · Fehler: %12$d</string>
+    <string name="gradle_dsl_report_note">Werte von Passwortschlüsseln sind maskiert. Der kopierte Bericht enthält Dateinamen und Größen der Skripte, aber keinen Skriptinhalt.</string>
+    <string name="gradle_dsl_report_recent">Letzte Abweichungen</string>
+    <string name="gradle_dsl_report_no_differences">Keine Abweichungen erfasst.</string>
+    <string name="gradle_dsl_report_copy">Bericht kopieren</string>
+    <string name="gradle_dsl_report_clear">Leeren</string>
+    <string name="gradle_dsl_report_close">Schließen</string>
+    <string name="gradle_dsl_report_copied">Bericht kopiert</string>
+    <string name="gradle_dsl_report_row_title">%1$s · %2$s</string>
+    <string name="gradle_dsl_report_row_values">%1$s: alt %2$s → neu %3$s</string>
+    <string name="gradle_dsl_report_kind_value_differs">Anderer Wert</string>
+    <string name="gradle_dsl_report_kind_missing">Fehlt im neuen Modell</string>
+    <string name="gradle_dsl_report_kind_unresolved">Neues Modell kann es nicht auflösen</string>
+    <string name="gradle_dsl_report_detail_title">Abweichung</string>
+    <string name="gradle_dsl_report_detail_copy">Kopieren</string>
+</resources>

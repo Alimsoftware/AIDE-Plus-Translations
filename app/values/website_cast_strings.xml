@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="website_cast_menu">Share on local network</string>
+    <string name="website_cast_intro_title">Share this website on the local network?</string>
+    <plurals name="website_cast_intro_message">
+        <item quantity="one">Other devices on the same Wi-Fi or Ethernet network, or connected to this phone\'s hotspot, can open this website in a browser at the address shown at the bottom of the page. Anyone on that network can read the web files in this project folder. Signing keystores, password files (such as local.properties) and hidden files (such as .git and .env) are never served, and mobile data is not used.\n\nThe screen stays on while sharing. Sharing stops when you leave this page, or after %1$d minute in the background.</item>
+        <item quantity="other">Other devices on the same Wi-Fi or Ethernet network, or connected to this phone\'s hotspot, can open this website in a browser at the address shown at the bottom of the page. Anyone on that network can read the web files in this project folder. Signing keystores, password files (such as local.properties) and hidden files (such as .git and .env) are never served, and mobile data is not used.\n\nThe screen stays on while sharing. Sharing stops when you leave this page, or after %1$d minutes in the background.</item>
+    </plurals>
+    <string name="website_cast_intro_start">Start sharing</string>
+    <string name="website_cast_no_network_title">No local network</string>
+    <string name="website_cast_no_network_message">Connect to Wi-Fi or Ethernet, or turn on this phone\'s hotspot, then try again. Sharing never uses mobile data.</string>
+    <string name="website_cast_network_settings">Network settings</string>
+    <string name="website_cast_status">Sharing on the local network</string>
+    <string name="website_cast_waiting">Waiting for a local network…</string>
+    <string name="website_cast_copy">Copy address %1$s</string>
+    <string name="website_cast_copied">Address copied</string>
+    <string name="website_cast_share">Share address</string>
+    <string name="website_cast_stop">Stop sharing</string>
+    <string name="website_cast_failed">Could not start sharing: %1$s</string>
+    <string name="website_cast_project_changed">Sharing stopped because another project was opened.</string>
+</resources>

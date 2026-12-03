@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ph_plugin_failed">Im Plugin „%1$s“ ist ein Fehler aufgetreten</string>
+    <string name="ph_plugin_crashed">Das Plugin „%1$s“ ist abgestürzt</string>
+    <string name="ph_reload">Neu laden</string>
+    <string name="ph_view_log">Protokoll ansehen</string>
+    <string name="ph_disable">Deaktivieren</string>
+    <string name="ph_disabled_title">Plugin deaktiviert</string>
+    <string name="ph_disabled_message">AIDE+ wurde beim letzten Mal beendet, während %1$s lief; es wurde deshalb automatisch deaktiviert. Auf der Seite „Plugins“ lässt es sich wieder aktivieren.</string>
+    <string name="ph_disabled_view">Ansehen</string>
+    <string name="ph_disabled_ok">Verstanden</string>
+    <string name="ph_error_last">Fehler aufgetreten: %1$s</string>
+    <string name="ph_error_crashed">Der Prozess, in dem dieses Plugin lief, wurde beendet; es wurde deshalb automatisch deaktiviert: %1$s</string>
+    <string name="ph_error_crashed_loading">Der Prozess wurde beim Laden dieses Plugins beendet; es wurde deshalb automatisch deaktiviert</string>
+    <string name="ph_error_details">Fehlerdetails</string>
+    <plurals name="ph_error_count">
+        <item quantity="one">%1$d-mal</item>
+        <item quantity="other">%1$d-mal</item>
+    </plurals>
+    <string name="ph_error_clear">Eintrag löschen</string>
+    <string name="ph_error_close">Schließen</string>
+    <string name="ph_error_copied">Kopiert</string>
+    <string name="ph_unresponsive">Die Vorschau reagiert nicht mehr</string>
+    <string name="ph_process_stopped">Der Plugin-Prozess wurde beendet</string>
+    <string name="ph_disabled_now">Der Plugin-Prozess wurde wegen %1$s beendet; es wurde deshalb deaktiviert. Auf der Seite „Plugins“ lässt es sich wieder aktivieren.</string>
+    <string name="ph_isolated">Plugins in eigenem Prozess ausführen</string>
+    <string name="ph_isolated_summary">AIDE+ läuft weiter, wenn ein Plugin abstürzt</string>
+    <string name="ph_in_app">Im App-Prozess ausführen</string>
+    <string name="ph_in_app_summary">Einschalten, wenn das Plugin im eigenen Prozess nicht richtig funktioniert</string>
+    <string name="ph_in_app_required">Verwendet Funktionen, die im eigenen Prozess nicht verfügbar sind</string>
+</resources>

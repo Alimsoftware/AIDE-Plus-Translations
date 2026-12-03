@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="values_resource_check_title">Verificar recursos values</string>
+    <string name="values_resource_check_summary">Ao editar arquivos XML em res/values, marcar erros que o aapt2 rejeita no empacotamento, como nomes duplicados, valores inválidos e apóstrofos sem escape</string>
+    <string name="rc_root_not_resources">O elemento raiz de um arquivo values deve ser &lt;resources>.</string>
+    <string name="rc_unbound_prefix">O prefixo de namespace “%1$s” não foi declarado.</string>
+    <string name="rc_text_not_allowed">Não é permitido texto diretamente dentro de &lt;resources>.</string>
+    <string name="rc_unknown_type">Tipo de recurso desconhecido “%1$s”.</string>
+    <string name="rc_missing_attribute">Falta o atributo obrigatório %2$s em &lt;%1$s>.</string>
+    <string name="rc_unknown_child">&lt;%1$s> não é permitido dentro de &lt;%2$s>.</string>
+    <string name="rc_invalid_name">Nome de recurso inválido “%1$s”: deve começar com letra ou sublinhado e depois conter apenas letras, dígitos, sublinhados, pontos e hífens.</string>
+    <string name="rc_duplicate">Recurso %1$s/%2$s duplicado; já foi definido na linha %3$d.</string>
+    <string name="rc_invalid_value">Valor de %2$s inválido: “%1$s”.</string>
+    <string name="rc_invalid_reference">Referência de recurso inválida “%1$s”.</string>
+    <string name="rc_expected_reference">Um recurso %1$s deve referenciar outro recurso (por exemplo @%1$s/name).</string>
+    <string name="rc_invalid_id_value">Um recurso id só pode estar vazio ou referenciar outro id (@id/name).</string>
+    <string name="rc_unescaped_apostrophe">Apóstrofo sem escape: coloque uma barra invertida antes dele ou ponha o texto entre aspas duplas.</string>
+    <string name="rc_invalid_unicode_escape">Escape Unicode inválido: deve ser seguido de quatro dígitos hexadecimais.</string>
+    <string name="rc_nested_xliff">&lt;xliff:g> não pode ficar dentro de outro &lt;xliff:g>.</string>
+    <string name="rc_multiple_substitutions">Vários marcadores sem posição: use marcadores posicionais como %%1$s e %%2$s ou defina formatted=\"false\".</string>
+    <string name="rc_invalid_bool_attribute">O atributo %1$s deve ser true ou false, não “%2$s”.</string>
+    <string name="rc_invalid_format">Formato inválido “%1$s”.</string>
+    <string name="rc_invalid_quantity">Quantidade inválida “%1$s”: use zero, one, two, few, many ou other.</string>
+    <string name="rc_duplicate_quantity">Quantidade “%1$s” duplicada.</string>
+    <string name="rc_invalid_array_item">O item “%1$s” não corresponde ao formato do array.</string>
+    <string name="rc_invalid_style_parent_type">O parent de um estilo deve ser um estilo, não um recurso %1$s.</string>
+    <string name="rc_invalid_style_parent">Parent de estilo inválido “%1$s”.</string>
+    <string name="rc_invalid_min_max">Valor “%2$s” inválido para %1$s: deve ser um número inteiro.</string>
+    <string name="rc_min_max_requires_integer">Para usar min ou max, o format do atributo deve incluir integer.</string>
+    <string name="rc_enum_flag_mixed">&lt;%1$s> e &lt;%2$s> não podem ser misturados no mesmo atributo.</string>
+    <string name="rc_invalid_enum_value">Valor “%1$s” inválido para &lt;%2$s>: deve ser um número inteiro.</string>
+    <string name="rc_duplicate_symbol">Símbolo “%1$s” duplicado.</string>
+    <string name="rc_invalid_public_id">ID de recurso inválido “%1$s”: deve ter a forma 0x7f010000.</string>
+    <string name="rc_ignored_in_public_group">O atributo %1$s não é permitido em &lt;public> dentro de &lt;public-group>.</string>
+    <string name="rc_invalid_resource_type">Tipo de recurso inválido “%1$s” em &lt;%2$s>.</string>
+</resources>

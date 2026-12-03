@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="website_cast_menu">Partilhar na rede local</string>
+    <string name="website_cast_intro_title">Partilhar este site na rede local?</string>
+    <plurals name="website_cast_intro_message">
+        <item quantity="one">Outros dispositivos na mesma rede Wi-Fi ou Ethernet, ou ligados à zona Wi-Fi deste telemóvel, podem abrir este site num navegador através do endereço apresentado na parte inferior da página. Qualquer pessoa nessa rede pode ler os ficheiros web desta pasta do projeto. Keystores de assinatura, ficheiros de palavras-passe (como local.properties) e ficheiros ocultos (como .git e .env) nunca são disponibilizados, e os dados móveis não são utilizados.\n\nO ecrã mantém-se ligado durante a partilha. A partilha para quando sair desta página ou após %1$d minuto em segundo plano.</item>
+        <item quantity="other">Outros dispositivos na mesma rede Wi-Fi ou Ethernet, ou ligados à zona Wi-Fi deste telemóvel, podem abrir este site num navegador através do endereço apresentado na parte inferior da página. Qualquer pessoa nessa rede pode ler os ficheiros web desta pasta do projeto. Keystores de assinatura, ficheiros de palavras-passe (como local.properties) e ficheiros ocultos (como .git e .env) nunca são disponibilizados, e os dados móveis não são utilizados.\n\nO ecrã mantém-se ligado durante a partilha. A partilha para quando sair desta página ou após %1$d minutos em segundo plano.</item>
+    </plurals>
+    <string name="website_cast_intro_start">Começar a partilhar</string>
+    <string name="website_cast_no_network_title">Sem rede local</string>
+    <string name="website_cast_no_network_message">Ligue-se a uma rede Wi-Fi ou Ethernet, ou ative a zona Wi-Fi deste telemóvel, e tente novamente. A partilha nunca utiliza dados móveis.</string>
+    <string name="website_cast_network_settings">Definições de rede</string>
+    <string name="website_cast_status">A partilhar na rede local</string>
+    <string name="website_cast_waiting">À espera de uma rede local…</string>
+    <string name="website_cast_copy">Copiar o endereço %1$s</string>
+    <string name="website_cast_copied">Endereço copiado</string>
+    <string name="website_cast_share">Partilhar endereço</string>
+    <string name="website_cast_stop">Parar de partilhar</string>
+    <string name="website_cast_failed">Não foi possível começar a partilhar: %1$s</string>
+    <string name="website_cast_project_changed">A partilha parou porque foi aberto outro projeto.</string>
+</resources>

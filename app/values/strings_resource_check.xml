@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="values_resource_check_title">Check values resources</string>
+    <string name="values_resource_check_summary">While editing XML files in res/values, mark errors that aapt2 rejects when packaging, such as duplicate names, malformed values and unescaped apostrophes</string>
+    <string name="rc_root_not_resources">The root element of a values file must be &lt;resources>.</string>
+    <string name="rc_unbound_prefix">Namespace prefix \"%1$s\" is not declared.</string>
+    <string name="rc_text_not_allowed">Text is not allowed directly inside &lt;resources>.</string>
+    <string name="rc_unknown_type">Unknown resource type \"%1$s\".</string>
+    <string name="rc_missing_attribute">&lt;%1$s> is missing the required %2$s attribute.</string>
+    <string name="rc_unknown_child">&lt;%1$s> is not allowed inside &lt;%2$s>.</string>
+    <string name="rc_invalid_name">Invalid resource name \"%1$s\": it must start with a letter or underscore and may then contain only letters, digits, underscores, dots and hyphens.</string>
+    <string name="rc_duplicate">Duplicate resource %1$s/%2$s; it is already defined on line %3$d.</string>
+    <string name="rc_invalid_value">Invalid %2$s value \"%1$s\".</string>
+    <string name="rc_invalid_reference">Invalid resource reference \"%1$s\".</string>
+    <string name="rc_expected_reference">A %1$s resource must reference another resource (for example @%1$s/name).</string>
+    <string name="rc_invalid_id_value">An id resource can only be empty or reference another id (@id/name).</string>
+    <string name="rc_unescaped_apostrophe">Unescaped apostrophe: escape it with a backslash or put the text in double quotes.</string>
+    <string name="rc_invalid_unicode_escape">Invalid Unicode escape: it must be followed by four hexadecimal digits.</string>
+    <string name="rc_nested_xliff">&lt;xliff:g> cannot be nested inside another &lt;xliff:g>.</string>
+    <string name="rc_multiple_substitutions">Multiple substitutions in non-positional format: use positional ones such as %%1$s and %%2$s, or set formatted=\"false\".</string>
+    <string name="rc_invalid_bool_attribute">The %1$s attribute must be true or false, not \"%2$s\".</string>
+    <string name="rc_invalid_format">Invalid format \"%1$s\".</string>
+    <string name="rc_invalid_quantity">Invalid quantity \"%1$s\": use zero, one, two, few, many or other.</string>
+    <string name="rc_duplicate_quantity">Duplicate quantity \"%1$s\".</string>
+    <string name="rc_invalid_array_item">Array item \"%1$s\" does not match the format of the array.</string>
+    <string name="rc_invalid_style_parent_type">The parent of a style must be a style, not a %1$s resource.</string>
+    <string name="rc_invalid_style_parent">Invalid style parent \"%1$s\".</string>
+    <string name="rc_invalid_min_max">Invalid %1$s value \"%2$s\": it must be an integer.</string>
+    <string name="rc_min_max_requires_integer">min and max require the format of the attribute to include integer.</string>
+    <string name="rc_enum_flag_mixed">&lt;%1$s> cannot be mixed with &lt;%2$s> in the same attribute.</string>
+    <string name="rc_invalid_enum_value">Invalid value \"%1$s\" for &lt;%2$s>: it must be an integer.</string>
+    <string name="rc_duplicate_symbol">Duplicate symbol \"%1$s\".</string>
+    <string name="rc_invalid_public_id">Invalid resource ID \"%1$s\": it must look like 0x7f010000.</string>
+    <string name="rc_ignored_in_public_group">The %1$s attribute is not allowed on &lt;public> inside &lt;public-group>.</string>
+    <string name="rc_invalid_resource_type">Invalid resource type \"%1$s\" in &lt;%2$s>.</string>
+</resources>

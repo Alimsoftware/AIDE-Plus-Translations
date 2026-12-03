@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="preview_eruda_console">Eruda-Konsole</string>
+    <string name="defer_theme_recreate_title">Designwechsel bei offenen Dialogen aufschieben</string>
+    <string name="defer_theme_recreate_summary">Ist beim Wechsel von Design oder Sprache ein Dialog geöffnet, wird der Hauptbildschirm erst nach dem Schließen neu aufgebaut, damit Eingaben erhalten bleiben</string>
+</resources>

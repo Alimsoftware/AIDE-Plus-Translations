@@ -6,7 +6,6 @@
     <string name="setup_step_tools">构建工具</string>
     <string name="setup_step_preferences">基础设置</string>
     <string name="setup_step_complete">完成</string>
-    <string name="setup_step_indicator">%1$d/%2$d · %3$s</string>
     <string name="setup_previous">上一步</string>
     <string name="setup_next">下一步</string>
     <string name="setup_start">开始使用</string>
@@ -35,12 +34,11 @@
     <string name="setup_tool_ndk">NDK / CMake</string>
     <string name="setup_tool_ndk_summary">管理原生构建工具</string>
     <string name="setup_tool_terminal">终端 Linux 环境</string>
-    <string name="setup_tool_terminal_summary">管理终端运行环境</string>
     <string name="setup_tool_kotlin">Kotlin 编译器</string>
     <string name="setup_checking">正在检查本地文件…</string>
     <string name="setup_status_unknown">打开管理页查看可用状态</string>
     <string name="setup_tool_installed">已安装 · 管理编译器版本</string>
-    <string name="setup_tool_bundled">已内置 · 首次使用时自动安装</string>
+    <string name="setup_tool_kotlin_missing">未安装 · 点按下载或从文件安装</string>
     <string name="setup_tool_missing">未找到 · 打开管理页查看详情</string>
     <string name="setup_tool_present">内置文件已就绪 · 尚未执行构建测试</string>
     <string name="setup_tool_android">Android 构建工具</string>
@@ -62,8 +60,6 @@
     <string name="setup_storage_ready">所有文件访问已授权。</string>
     <string name="setup_storage_warning">尚未授予必需的所有文件访问权限，读写项目或构建产物可能失败。可现在授权，也可继续并稍后授权。</string>
     <string name="setup_complete_later">可选权限、构建工具和其他配置可稍后在设置或本向导中管理。</string>
-    <string name="setup_open_item">打开%1$s</string>
-    <string name="setup_open">打开</string>
     <string name="setup_action_unavailable">没有可处理此操作的应用或系统页面。</string>
     <string name="setup_linux_installed">已安装 Linux 环境 · 管理运行环境</string>
     <string name="setup_linux_missing">未安装 Linux 环境 · 可选</string>

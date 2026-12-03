@@ -9,6 +9,8 @@
     <string name="background_build_title">%1$s wird erstellt</string>
     <string name="background_build_succeeded">Build abgeschlossen: %1$s</string>
     <string name="background_build_failed">Build fehlgeschlagen: %1$s</string>
+    <string name="background_build_result_title">Nach jedem Build benachrichtigen</string>
+    <string name="background_build_result_summary">Zeigt nach jedem Build eine Benachrichtigung, auch wenn AIDE+ gerade geöffnet ist. Wenn aus, nur solange AIDE+ im Hintergrund läuft.</string>
     <string name="background_open_hint">Tippen, um zu AIDE+ zurückzukehren</string>
     <string name="background_agent_title">KI-Assistent arbeitet</string>
     <string name="background_agent_working">Antwort wird erstellt</string>
@@ -17,4 +19,5 @@
     <string name="background_agent_waiting_tool">Wartet auf deine Freigabe für %1$s</string>
     <string name="background_agent_waiting_title">Der KI-Assistent braucht dich</string>
     <string name="background_agent_done_title">KI-Assistent ist fertig</string>
+    <string name="background_agent_failed_title">KI-Assistent mit Fehler beendet</string>
 </resources>

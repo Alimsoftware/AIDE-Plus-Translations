@@ -9,4 +9,19 @@
     <string name="signing_settings_failed">Não foi possível criar ou selecionar o repositório de chaves. Verifique o caminho, o acesso ao armazenamento e os dados do certificado.</string>
     <string name="signing_settings_backup">Guarde uma cópia segura deste repositório de chaves e da respetiva palavra-passe. A sua perda pode impedir futuras atualizações da aplicação.</string>
     <string name="signing_settings_saved">Repositório de chaves criado. O ficheiro e a palavra-passe estão selecionados para a assinatura personalizada.</string>
+    <string name="signing_settings_suffix">Os novos repositórios de chaves são guardados no formato JKS. Utilize a extensão .jks ou .keystore; extensões como .bks, .p12 ou .pk8 fazem com que o Gradle e outras ferramentas leiam o ficheiro no formato errado.</string>
+    <string name="preference_title_check_keystore">Verificar repositório de chaves para o Gradle</string>
+    <string name="preference_summary_check_keystore">Verifica se o Gradle e o keytool num computador conseguem ler o repositório de chaves definido acima. Os repositórios incompatíveis criados por versões antigas podem ser guardados no formato padrão.</string>
+    <string name="signing_check_running">A verificar…</string>
+    <string name="signing_check_missing">Defina primeiro acima o ficheiro do repositório de chaves e a respetiva palavra-passe.</string>
+    <string name="signing_check_ok">%1$s pode ser utilizado diretamente pelo Gradle, keytool e Android Studio.\nFormato: %2$s; aliases: %3$s</string>
+    <string name="signing_check_ok_bks">O ficheiro termina em .bks mas contém JKS: não defina storeType \"BKS\" em signingConfigs.</string>
+    <string name="signing_check_alias">O alias %1$s contém letras maiúsculas (criado por uma versão antiga do AIDE). O Gradle e o keytool num computador não encontram a respetiva chave (\"No key with alias\"). Pode guardá-lo como um novo ficheiro no formato padrão; o ficheiro original e o certificado de assinatura não são alterados.</string>
+    <string name="signing_check_password">A palavra-passe não corresponde ao repositório de chaves. O Gradle indica \"Keystore was tampered with, or password was incorrect\". Ao assinar, o AIDE+ só verifica a palavra-passe do alias, pelo que a assinatura aqui ainda pode funcionar. Introduza a palavra-passe utilizada na criação e verifique novamente.</string>
+    <string name="signing_check_bks">Este é um repositório de chaves BKS. Só pode ser lido no Android; o Gradle e o keytool num computador não o suportam.</string>
+    <string name="signing_check_key_file">Este é um ficheiro de assinatura .pk8 / .x509.pem, não um repositório de chaves. O signingConfigs do Gradle precisa de um repositório de chaves JKS ou PKCS12.</string>
+    <string name="signing_check_unsupported">Formato de repositório de chaves desconhecido (não é JKS, PKCS12 nem BKS).</string>
+    <string name="signing_check_failed">Não é possível verificar este repositório de chaves: %1$s</string>
+    <string name="signing_check_convert">Guardar no formato padrão</string>
+    <string name="signing_check_converted">Guardado como %1$s com o mesmo certificado de assinatura. Utilize este ficheiro como storeFile em signingConfigs.</string>
 </resources>

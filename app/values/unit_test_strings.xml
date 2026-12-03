@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="unit_test_menu">Run unit tests</string>
+    <string name="unit_test_console_title">Unit tests</string>
+    <string name="unit_test_none">This project has no unit tests (src/test/java or src/test/kotlin)</string>
+    <string name="unit_test_scope_title">Run which tests?</string>
+    <string name="unit_test_scope_all">All tests</string>
+    <string name="unit_test_scope_class">Only %1$s</string>
+    <string name="unit_test_engine_unavailable">The code analysis service is not running, so the tests cannot be compiled. Try again in a moment.</string>
+    <string name="unit_test_progress_preparing">Preparing unit tests…</string>
+    <string name="unit_test_progress_libraries">Converting test libraries to dex…</string>
+    <string name="unit_test_progress_tests">Converting test classes to dex…</string>
+    <string name="unit_test_none_compiled">No compiled test classes. Check src/test for errors.</string>
+    <string name="unit_test_no_program">Build output not found: %1$s</string>
+    <string name="unit_test_junit_missing">No test framework is on the test classpath. Add testImplementation \'junit:junit:4.13.2\' (JUnit 4) or testImplementation \'org.junit.jupiter:junit-jupiter:5.14.4\' (JUnit 5) to build.gradle.</string>
+    <string name="unit_test_jupiter_engine_missing">JUnit 5 tests need the Jupiter engine. Use testImplementation \'org.junit.jupiter:junit-jupiter:5.14.4\' instead of junit-jupiter-api alone, or add testRuntimeOnly \'org.junit.jupiter:junit-jupiter-engine\'.</string>
+    <string name="unit_test_platform_launcher_missing">JUnit 5 tests need the JUnit Platform launcher. Add testRuntimeOnly \'org.junit.platform:junit-platform-launcher\' in the version that matches JUnit (1.x for JUnit 5, the same version for JUnit 6).</string>
+    <string name="unit_test_prepare_failed">Could not prepare the unit tests: %1$s</string>
+    <string name="unit_test_out_passed">✓ %1$s (%2$d ms)</string>
+    <string name="unit_test_out_failed">✗ %1$s (%2$d ms)</string>
+    <string name="unit_test_out_skipped">○ %1$s (skipped)</string>
+    <string name="unit_test_out_summary">Tests run: %1$d, passed: %2$d, failed: %3$d, skipped: %4$d, time: %5$s s</string>
+    <string name="unit_test_out_no_tests">No JUnit tests were found.</string>
+    <string name="unit_test_out_load_failed">Cannot load %1$s: %2$s</string>
+    <string name="unit_test_out_platform_failed">JUnit Platform could not run the tests: %1$s</string>
+</resources>

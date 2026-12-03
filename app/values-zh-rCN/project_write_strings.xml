@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pw_mode_root">root</string>
+    <string name="pw_mode_shizuku">Shizuku</string>
+    <string name="pw_mode_file">直接读写</string>
+    <string name="pw_mode_saf">系统文件选择器授权的目录</string>
+    <string name="pw_setting_title">新建项目的写入方式</string>
+    <string name="pw_setting_summary">自动时依次尝试 root、Shizuku、直接读写、系统文件选择器授权的目录；只用已有的权限，不会弹授权框</string>
+    <string name="pw_choose">选择写入方式</string>
+    <string name="pw_status">写入方式：%1$s</string>
+    <string name="pw_status_auto">写入方式：%1$s（自动选择）</string>
+    <string name="pw_status_checking">写入方式：正在检测…</string>
+    <string name="pw_status_unavailable">写入方式：不可用，点按查看原因</string>
+    <string name="pw_status_authorizing">写入方式：等待授权…</string>
+    <string name="pw_request">申请授权</string>
+    <string name="pw_request_root">申请 root 授权</string>
+    <string name="pw_authorize_failed">%1$s 没有授权成功：被拒绝、没有响应或不可用</string>
+    <string name="pw_unavailable_title">无法写入所选位置</string>
+    <string name="pw_unavailable_intro">%1$s 没有可用的写入方式：</string>
+    <string name="pw_unavailable_item">• %1$s：%2$s</string>
+    <string name="pw_next">可以这样做：</string>
+    <string name="pw_next_item">• %1$s</string>
+    <string name="pw_reason_root_not_granted">本应用还没有 root 授权</string>
+    <string name="pw_reason_shizuku_not_running">服务没有运行</string>
+    <string name="pw_reason_shizuku_not_granted">还没有授权给本应用</string>
+    <string name="pw_reason_no_path">这个位置没有文件路径</string>
+    <string name="pw_reason_no_tree">不是经系统文件选择器选的目录</string>
+    <string name="pw_reason_tree_read_only">授权已失效，或来源不允许写入</string>
+    <string name="pw_reason_not_writable">目录不存在或不可写</string>
+    <string name="pw_reason_app_cannot_access">写得进去，但本应用之后读写不了这些文件</string>
+    <string name="pw_reason_timeout">超时没有响应</string>
+    <string name="pw_reason_failed">出错：%1$s</string>
+    <string name="pw_step_all_files">给 AIDE+ 授予“所有文件访问权限”</string>
+    <string name="pw_step_pick">用“浏览文件夹”（系统文件选择器）选一次这个目录</string>
+    <string name="pw_step_pick_again">用“浏览文件夹”重新选这个目录，或换一个目录</string>
+    <string name="pw_step_shizuku">启动 Shizuku，并在其中授权 AIDE+</string>
+    <string name="pw_step_root">点下面的“申请授权”，并在 root 管理器里允许 AIDE+</string>
+    <string name="pw_step_auto">把写入方式改回自动</string>
+    <string name="pw_use_app_workspace">用应用工作区</string>
+    <string name="pw_saf_created">项目已写入所选目录。编辑和编译用本地的 %1$s，改动可在首页的项目信息里写回</string>
+    <string name="pw_link_section">来源目录</string>
+    <string name="pw_write_back">把改动写回来源目录</string>
+    <string name="pw_write_back_start">写回</string>
+    <string name="pw_write_back_checking">正在比对改动…</string>
+    <string name="pw_write_back_progress">正在写回 %1$d / %2$d</string>
+    <string name="pw_write_back_none">没有要写回的改动</string>
+    <string name="pw_write_back_note">不会删除来源目录里的任何文件；构建产物、.git 与 local.properties 不写回</string>
+    <string name="pw_write_back_overwrite">连这些文件一起覆盖</string>
+    <string name="pw_write_back_failed_title">有文件没有写成</string>
+    <string name="pw_write_back_more">以及另外 %1$d 个</string>
+    <string name="pw_write_back_gone">来源目录里的项目已经不在（被移动或删除）</string>
+    <string name="pw_write_back_denied">来源目录的授权已失效或不允许写入，请重新选择同一个目录授权</string>
+    <string name="pw_write_back_reauthorize">选择目录</string>
+    <string name="pw_write_back_wrong_directory">选的不是原来的来源目录，没有改动</string>
+    <plurals name="pw_write_back_changed">
+        <item quantity="other">将写入 %d 个有变化的文件</item>
+    </plurals>
+    <plurals name="pw_write_back_conflicts">
+        <item quantity="other">%d 个文件在来源目录里也被改过，默认跳过：</item>
+    </plurals>
+    <plurals name="pw_write_back_deleted">
+        <item quantity="other">本地已删除 %d 个文件，来源目录里的保留</item>
+    </plurals>
+    <plurals name="pw_write_back_done">
+        <item quantity="other">已写回 %d 个文件</item>
+    </plurals>
+    <string-array name="pw_mode_entries">
+        <item>自动（root → Shizuku → 直接读写 → 系统文件选择器）</item>
+        <item>root</item>
+        <item>Shizuku</item>
+        <item>直接读写</item>
+        <item>系统文件选择器授权的目录</item>
+    </string-array>
+</resources>

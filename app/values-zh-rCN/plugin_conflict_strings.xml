@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="plugin_conflict_summary">部分功能与 %1$s 冲突，已跳过：%2$s</string>
+    <string name="plugin_conflict_separator">、</string>
+    <string name="plugin_conflict_more">%1$s 等（另有 %2$d 项）</string>
+    <string name="plugin_conflict_owner_builtin">内置功能</string>
+    <string name="plugin_conflict_section">冲突</string>
+    <string name="plugin_conflict_import_hint">冲突的项在插件加载时跳过；各类文件由谁处理，以后可在“文件类型与处理者”中更改。</string>
+    <string name="plugin_conflict_shared_section">共用的文件类型</string>
+    <string name="plugin_conflict_shared_hint">两者都会处理这些文件，不跳过；以谁为主，以后可在“文件类型与处理者”中更改。</string>
+    <string name="plugin_conflict_kind_language">语言 %1$s</string>
+    <string name="plugin_conflict_kind_language_file">%1$s 的着色</string>
+    <string name="plugin_conflict_kind_preview">预览 %1$s</string>
+    <string name="plugin_conflict_kind_markdown">Markdown 扩展 %1$s</string>
+    <string name="plugin_conflict_kind_markdown_asset">Markdown 文件 %1$s</string>
+    <string name="plugin_conflict_kind_build_task">构建任务 %1$s</string>
+    <string name="plugin_conflict_kind_project_action">工程动作 %1$s</string>
+    <string name="plugin_conflict_kind_file_action">文件菜单项 %1$s</string>
+    <string name="plugin_conflict_kind_goto">跳转来源 %1$s</string>
+    <string name="plugin_conflict_kind_settings_action">设置页操作 %1$s</string>
+    <string name="plugin_conflict_kind_language_server">语言服务器 %1$s</string>
+    <string name="plugin_conflict_kind_language_server_file">%1$s 的语言服务</string>
+    <string name="plugin_conflict_kind_decompiler">反编译器 %1$s</string>
+    <string name="plugin_conflict_kind_template">项目模板 %1$s</string>
+    <string name="plugin_conflict_kind_learning">学习入口 %1$s</string>
+    <string name="plugin_conflict_kind_guided">引导会话 %1$s</string>
+    <string name="plugin_conflict_owner_items">%1$s：%2$s</string>
+    <string name="plugin_conflict_group_separator">；</string>
+    <string name="file_handlers_title">文件类型与处理者</string>
+    <string name="file_handlers_summary">选择各类文件的着色、语言服务、格式化与预览由内置功能还是哪个插件提供</string>
+    <string name="file_handlers_search">搜索文件类型</string>
+    <string name="file_handlers_show_all">显示全部</string>
+    <string name="file_handlers_reset_all">全部恢复默认</string>
+    <string name="file_handlers_reset_all_confirm">清除本页的全部选择？各类文件恢复默认的处理者。</string>
+    <string name="file_handlers_reset">恢复默认</string>
+    <string name="file_handlers_group_other">其他</string>
+    <string name="file_handlers_aspect_highlight">着色</string>
+    <string name="file_handlers_aspect_lsp">语言服务</string>
+    <string name="file_handlers_aspect_format">格式化</string>
+    <string name="file_handlers_aspect_editor_preview">编辑器预览</string>
+    <string name="file_handlers_aspect_file_preview">文件预览</string>
+    <string name="file_handlers_aspect_line">%1$s：%2$s</string>
+    <string name="file_handlers_builtin">内置</string>
+    <string name="file_handlers_builtin_engine">不用插件语言服务（用内置）</string>
+    <string name="file_handlers_lsp_format">语言服务器（%1$s）</string>
+    <string name="file_handlers_by">%1$s（%2$s）</string>
+    <string name="file_handlers_follow_default">跟随默认：%1$s</string>
+    <string name="file_handlers_customized">已自定义</string>
+    <string name="file_handlers_choose_title">%1$s 的%2$s</string>
+    <string name="file_handlers_empty">没有需要选择处理者的文件类型</string>
+    <string name="file_handlers_empty_message">这里只列有插件参与或有多个候选的文件类型；打开“显示全部”可查看全部类型。</string>
+    <string name="file_handlers_empty_search">没有匹配的文件类型</string>
+    <string name="file_handlers_reopen_hint">更改对之后打开的文件生效</string>
+    <string name="file_handlers_preview_with">预览方式…</string>
+    <plurals name="file_handlers_types">
+        <item quantity="other">%d 种文件类型</item>
+    </plurals>
+    <plurals name="file_handlers_customized_count">
+        <item quantity="other">%d 项已自定义</item>
+    </plurals>
+</resources>

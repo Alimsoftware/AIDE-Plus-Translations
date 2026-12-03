@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="lsp_banner_missing">未安装 %1$s，补全与错误检查暂不可用</string>
+    <string name="lsp_banner_stopped">%1$s 多次启动失败，已停止重试</string>
+    <string name="lsp_banner_install">安装</string>
+    <string name="lsp_banner_details">详情</string>
+    <string name="lsp_banner_dismiss">关闭提示</string>
+    <string name="lsp_prompt_title">未安装 %1$s</string>
+    <string name="lsp_prompt_message">终端环境“%2$s”里没有 %1$s，这个文件的补全与错误检查暂不可用。可以装到这个环境，或者换到已经装好它的环境。</string>
+    <string name="lsp_prompt_message_no_install">终端环境“%2$s”里没有 %1$s，这个文件的补全与错误检查暂不可用。可以自己在这个环境里安装，或者换到已经装好它的环境。</string>
+    <string name="lsp_prompt_switch">换终端环境</string>
+    <string name="lsp_prompt_later">以后再说</string>
+    <string name="lsp_prompt_never">这个语言服务器不再询问</string>
+    <string name="lsp_prompt_pick_title">在哪个终端环境里运行 %1$s</string>
+    <string name="lsp_prompt_switched">%1$s 改为在“%2$s”里启动</string>
+    <string name="lsp_prompt_switch_failed">无法切换环境：%1$s</string>
+</resources>

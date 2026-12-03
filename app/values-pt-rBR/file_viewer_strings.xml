@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="fv_loading">Carregando…</string>
     <string name="fv_busy">Aguarde a abertura do arquivo atual.</string>
     <string name="fv_read_error">Não foi possível ler este arquivo. Verifique se existe e se está acessível.</string>
-    <string name="fv_cancelled">Leitura cancelada</string>
     <string name="fv_path">Caminho do arquivo</string>
     <string name="fv_copy_path">Copiar caminho relativo ao projeto</string>
     <string name="fv_copy_full_path">Copiar caminho completo</string>
@@ -32,27 +30,14 @@
     <string name="fv_sha256">SHA-256</string>
     <string name="fv_calculating">Calculando…</string>
     <string name="fv_hash_error">Não foi possível calcular SHA-256.</string>
-    <string name="fv_hex">Pré-visualização hexadecimal · primeiros 4 KB</string>
-    <string name="fv_archive">Entradas do arquivo</string>
-    <string name="fv_archive_count">%1$d entradas · somente leitura</string>
-    <string name="fv_archive_truncated">Primeiras %1$d entradas · lista limitada por segurança · somente leitura</string>
-    <string name="fv_read_only">Pré-visualização somente leitura</string>
     <string name="fv_entry_info">Informações da entrada</string>
-    <string name="fv_entry_details">Nome: %1$s\nTamanho: %2$s</string>
-    <string name="fv_entry_summary">%1$s · somente leitura</string>
-    <string name="fv_entry_unsupported">Este tipo de entrada do arquivo não pode ser pré-visualizado.</string>
     <string name="fv_entry_binary">Esta entrada contém dados binários, não texto UTF-8.</string>
-    <string name="fv_preview_entry">Pré-visualizar entrada do arquivo</string>
     <string name="fv_text_error">Não foi possível pré-visualizar esta entrada. O texto precisa ser UTF-8 válido e não pode exceder 256 KB.</string>
     <string name="fv_unknown">Desconhecido</string>
     <string name="fv_binary">Arquivo binário</string>
-    <string name="fv_metadata">Tipo: %1$s\nTamanho: %2$s\nModificado: %3$s</string>
-    <string name="fv_folder">Pasta</string>
     <string name="fv_font">Pré-visualização da fonte</string>
     <string name="fv_font_sample">A rápida raposa castanha pula sobre o cão preguiçoso.\nABCDEFGHIJKLMNOPQRSTUVWXYZ ÁÉÍÓÚÇ\nabcdefghijklmnopqrstuvwxyz\n0123456789</string>
     <string name="fv_font_error">Não foi possível carregar esta fonte.</string>
-    <string name="fv_expand">Expandir seção</string>
-    <string name="fv_collapse">Recolher seção</string>
     <string name="fv_type_image">Imagem</string>
     <string name="fv_type_text">Texto</string>
     <string name="fv_type_binary">Binário</string>

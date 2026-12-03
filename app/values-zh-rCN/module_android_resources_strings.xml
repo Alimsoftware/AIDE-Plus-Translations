@@ -9,11 +9,8 @@
     <string name="module_android_resources_locale_invalid">请输入有效的资源语言限定符，例如 en、zh-rCN 或 b+sr+Latn。</string>
     <string name="module_android_resources_parameters_note">aapt2 link 额外参数。每项填写一个参数；选项及其值分成两项。</string>
     <string name="module_android_resources_ignore_note">aapt 模式以 : 分隔，不区分大小写。! 表示静默；&lt;dir&gt;/&lt;file&gt; 限定类型；开头/结尾 * 匹配后缀/前缀。空字符串禁用过滤。AGP 默认值：%1$s</string>
-    <string name="module_android_resources_default">恢复默认 / 未声明</string>
     <string name="module_android_resources_empty_pattern">空字符串（不过滤 assets）</string>
     <string name="module_android_resources_locale_config_note">开启时需要在 res/resources.properties 中声明 unqualifiedResLocale（例如 en-US）。</string>
-    <string name="module_android_resources_inactive_note">仅保存以保持兼容；此选项在 aapt2/AIDE+ 中不生效。</string>
-    <string name="module_android_resources_add">添加项</string>
     <string name="module_android_resources_create">创建 resources.properties</string>
     <string name="module_android_resources_open_locale">打开 resources.properties</string>
     <string name="module_android_resources_default_locale">默认语言（BCP 47）</string>

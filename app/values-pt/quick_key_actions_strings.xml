@@ -69,7 +69,6 @@
     <string name="qk_cursor_right">Mover a marca do cursor para a direita</string>
     <string name="qk_choose_action">Escolher ação</string>
     <string name="qk_search_actions">Pesquisar ações</string>
-    <string name="qk_tap_summary">Toque: %1$s</string>
     <string name="qk_hold_summary">Toque longo: %1$s</string>
     <string name="qk_repeat_summary">Manter premida para repetir</string>
     <string name="qk_insert_summary">Inserir %1$s</string>
@@ -87,6 +86,5 @@
     <string name="qk_minify_unsupported">Compactar só funciona com ficheiros JSON, XML e SVG.</string>
     <string name="qk_minify_failed">Não foi possível compactar: %1$s</string>
     <string name="qk_no_brackets">Não há parêntese nem aspas correspondentes aqui</string>
-    <string name="qk_page_key_description">Página de teclas %1$d de %2$d. Toque para a página seguinte.</string>
     <string name="qk_action_expand_selection">Selecionar código / expandir seleção</string>
 </resources>

@@ -51,14 +51,7 @@
     <string name="toolchain_requires_api">需要 Android API %1$d 或更高版本</string>
     <string name="toolchain_sources">来源与许可</string>
     <string name="toolchain_sources_info">下载清单仅收集自 MrIkso/AndroidIDE-NDK 与 ZeroAicy/AIDE-Ndk-Install，包括它们安装脚本明确引用的第三方资产。标签注明实际托管仓库，每个条目记录来源脚本或发布位置。清单外已安装的旧版本仍可使用（含 OLLVM）；当前不提供 OLLVM 下载。\n\nhttps://github.com/MrIkso/AndroidIDE-NDK\nhttps://github.com/ZeroAicy/AIDE-Ndk-Install\n\n安装适配：ZeroAicy/AIDE-Ndk-Install（AGPL-3.0），原安装脚本作者 MrIkso。安装包原许可文件及 assets/toolchains 中的上游许可保留。下载经 SHA-256 校验，各版本独立目录，不覆盖已安装工具链。</string>
-    <string name="toolchain_kotlin_title">Kotlin 编译器</string>
-    <string name="toolchain_kotlin_import">从文件导入 kotlinc 工具链…</string>
-    <string name="toolchain_kotlin_missing">未安装。用 tools/kotlinc-toolchain 构建工具链包后在此导入 .zip；安装前无法编译 .kt 文件。</string>
-    <string name="toolchain_kotlin_installed">已安装：kotlinc %1$s</string>
-    <string name="toolchain_kotlin_importing">正在校验并安装 Kotlin 工具链…</string>
-    <string name="toolchain_kotlin_import_done">Kotlin 工具链 %1$s 已安装。请重启 AIDE+，使代码引擎加载它。</string>
-    <string name="toolchain_kotlin_import_failed">Kotlin 工具链导入失败：%1$s</string>
-    <string name="toolchain_kotlin_uninstall_confirm">删除已安装的 %1$s？之后需重新导入工具链包才能使用。</string>
+    <string name="toolchain_kotlin_missing">未安装。请在工具链管理中下载 kotlinc 或从文件安装，安装前无法编译 .kt 文件。</string>
     <string name="toolchain_status_heading">状态</string>
     <string name="toolchain_search_versions">搜索版本</string>
     <string name="toolchain_active_overview">NDK（ndk-build）：%1$s\nCMake：由各项目选择</string>
@@ -99,7 +92,7 @@
     <string name="toolchain_mirror_custom_title">自定义镜像前缀</string>
     <string name="toolchain_mirror_hint">加在 GitHub 地址前面的 HTTPS 前缀，形如 https://example.com/https://github.com/… 留空即为官方直连。</string>
     <string name="toolchain_mirror_invalid">请填镜像的 HTTPS 前缀，不要填 GitHub 自身的地址</string>
-    <string name="toolchain_mirror_note">只有 NDK 与 CMake 的下载走这个源。下载完成后仍按目录登记的大小与 SHA-256 校验，镜像无法换成别的文件。公益镜像可能限速、换域名或停服；某个源失败时会自动改用官方直连续传。</string>
+    <string name="toolchain_mirror_note">NDK、CMake、语言服务器与 AI 工具的下载走这个源。NDK 与 CMake 仍按应用内登记的大小与 SHA-256 校验；其他组件的版本列表先从 GitHub 读取，只能经这个源读到时，安装前会说明。公益镜像可能限速、换域名或停服；某个源失败时会自动改用官方直连续传。</string>
     <string name="toolchain_filter_installed">已安装</string>
     <string name="toolchain_filter_available">可下载</string>
     <string name="toolchain_filter_stable">稳定版</string>
@@ -107,18 +100,23 @@
     <string name="toolchain_filter_ollvm">OLLVM</string>
     <string name="toolchain_active">正在使用 · ndk-build</string>
     <string name="toolchain_installing">正在安装…</string>
+    <string name="toolchain_queued">排队中</string>
+    <string name="toolchain_queue_remove">移出队列</string>
+    <string name="toolchain_cancel_this">取消这一项安装</string>
+    <plurals name="toolchain_queue_waiting">
+        <item quantity="other">还有 %d 项排队</item>
+    </plurals>
     <string name="toolchain_update_available">已安装 · 有新版本</string>
     <string name="toolchain_info">工具包详情</string>
     <string name="toolchain_package_summary">%1$s · %2$s</string>
     <string name="toolchain_package_info">版本：%1$s\n\nURL：%2$s\n\nSHA-256：%3$s\n\n压缩包根目录：%4$s\n解压大小：%5$s\n\n来源：%6$s\n\n安装目录：%7$s</string>
     <string name="toolchain_local_title">%1$s %2$s</string>
     <string name="toolchain_local_source">本地目录 · 不在下载目录中</string>
-    <string name="toolchain_bundled_source">应用内置 · 无需下载</string>
     <string name="toolchain_download_storage">下载与存储</string>
     <string name="toolchain_no_matches">没有匹配的版本，请调整搜索或筛选。</string>
     <string name="toolchain_compat_warning">当前 ndk-build NDK 未安装或不兼容。请安装或启用兼容的 NDK；CMake 构建仍使用项目配置的版本。</string>
     <string name="toolchain_refresh">刷新存储清单</string>
-    <string name="toolchain_script_failed">安装脚本失败（退出码 %1$d），请打开状态详情查看诊断输出。</string>
+    <string name="toolchain_extract_memory">解压这个版本要约 %1$d MB 空闲内存。请关闭其他项目后重试，或换一个版本。</string>
     <string name="toolchain_busybox_missing">APK 中缺少 libbusybox.so，请检查原生库是否已解压。</string>
     <string name="toolchain_busybox_permission">无法设置 BusyBox 权限。</string>
     <string name="toolchain_busybox_list_failed">无法读取 BusyBox 小程序列表（退出码 %1$d）。</string>
@@ -126,9 +124,5 @@
     <string name="toolchain_busybox_installing">正在安装 BusyBox…</string>
     <string name="toolchain_command_timeout">命令超时：%1$s</string>
     <string name="toolchain_check_failed">工具检查失败（退出码 %1$d）：%2$s</string>
-    <string name="toolchain_extract_detail">正在解压 %1$s\n%2$s</string>
     <string name="toolchain_unknown_version">未知工具链版本。</string>
-    <string name="toolchain_kotlin_source">本地编译器</string>
-    <string name="toolchain_bundled_title">内置 Kotlin %1$s</string>
-    <string name="toolchain_removing">正在卸载…</string>
 </resources>

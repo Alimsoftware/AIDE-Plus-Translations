@@ -12,7 +12,6 @@
     <string name="pj_git">Git</string>
     <string name="pj_info_branch">分支</string>
     <string name="pj_info_remote">远程仓库（origin）</string>
-    <string name="pj_actions">操作</string>
     <string name="pj_open">打开项目</string>
     <string name="pj_manage">项目管理</string>
     <string name="pj_share">分享项目</string>

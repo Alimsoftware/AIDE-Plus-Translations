@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ai_agent_allow_session">Allow in this chat</string>
+    <string name="ai_agent_continue">Continue</string>
+    <string name="ai_agent_retry">Retry</string>
+    <string name="ai_agent_continue_failed">This turn can\'t be continued.</string>
+    <string name="ai_agent_status_requesting">Step %1$d/%2$d · waiting for the model…</string>
+    <string name="ai_agent_status_streaming">Step %1$d/%2$d · receiving the reply…</string>
+    <string name="ai_agent_status_thinking">Step %1$d/%2$d · thinking…</string>
+    <string name="ai_agent_status_tool">Step %1$d/%2$d · running %3$s</string>
+    <string name="ai_agent_status_continuing">The reply was cut off or empty, asking the model to continue…</string>
+    <string name="ai_agent_status_compacting">Compacting the conversation…</string>
+    <string name="ai_agent_stop_truncated">The reply was still cut off at the output limit after continuing. Tap Continue, or raise the output limit in the model settings.</string>
+    <string name="ai_agent_stop_empty">The model returned empty replies. Tap Continue to ask again, or try another model.</string>
+    <string name="ai_agent_stop_filtered">The provider stopped this reply (content filter or safety).</string>
+    <string name="ai_agent_stop_interrupted">This turn was interrupted because the app was closed.</string>
+</resources>

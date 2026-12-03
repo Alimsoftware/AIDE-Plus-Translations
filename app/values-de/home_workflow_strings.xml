@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="hw_saf_explanation">Eine lokale Arbeitskopie des Ordners importieren. Der Compiler benötigt lokale Dateien. Die Quelle bleibt unverändert; Änderungen werden nicht automatisch zurücksynchronisiert. Bis zu 100.000 Einträge / 2 GiB.</string>
+    <string name="hw_saf_explanation">Eine lokale Arbeitskopie des Ordners importieren. Der Compiler benötigt lokale Dateien. Beim Import bleibt die Quelle unverändert; Änderungen werden nicht automatisch synchronisiert, sondern in den Projektinfos mit „Änderungen zurückschreiben“ zurückgeschrieben. Bis zu 100.000 Einträge / 2 GiB.</string>
     <string name="hw_import">Arbeitskopie importieren</string>
     <string name="hw_importing">Projekt wird importiert</string>
     <string name="hw_already_imported">Bereits importiert: %1$s. Ihre lokale Arbeitskopie bleibt erhalten.</string>

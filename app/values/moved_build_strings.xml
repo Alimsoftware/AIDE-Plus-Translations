@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="build_arm_only_title">Warning</string>
+    <string name="build_arm_only_message">Your app supports only ARM. It may work with reduced performance on Intel Architecture based devices.</string>
+    <string name="build_apk_exported_title">Export APK</string>
+    <string name="build_apk_exported_message">APK file %1$s has been exported and can be published.\n\nThe APK has been signed with your key in %2$s. Make sure to keep this file for future updates.</string>
+    <string name="packaging_worker_unavailable">The packaging service could not start its D8 packaging worker. Restart AIDE+ and build again.</string>
+    <string name="packaging_process_gone">The packaging process exited unexpectedly. Build again; if it keeps happening, restart AIDE+ and free some memory.</string>
+</resources>

@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gradle_project_tab_plugins">Plugins</string>
-    <string name="gradle_project_tab_project">Projekt</string>
-    <string name="gradle_project_draft_note">Änderungen bleiben bis „Speichern und aktualisieren“ auf dieser Seite. Abbrechen ändert keine Dateien.</string>
     <string name="gradle_project_module_plugins">Modul-Plugins</string>
     <string name="gradle_project_root_plugins">Plugins des Stammprojekts</string>
     <string name="gradle_project_root_plugin_note">Root-Versionen und apply false werden separat angezeigt. Jede Quelle ausdrücklich bearbeiten; gemeinsame Kotlin-Versionsdeklarationen auf der Kotlin-Karte wählen.</string>
@@ -57,7 +55,6 @@
     <string name="gradle_project_ambiguous">Mehrere Deklarationen oder widersprüchliche Android-Plugins verhindern eine sichere Änderung. Konflikt zuerst im Skript lösen.</string>
     <string name="gradle_project_missing">Die ausgewählte Deklaration wurde geändert oder entfernt. Plugin- und Funktionsauswahl vor dem Speichern prüfen.</string>
     <string name="gradle_project_open_file">Gradle-Skript öffnen</string>
-    <string name="gradle_project_discard_draft">Ungespeicherte Plugin-, Kotlin- und Projektänderungen verwerfen?</string>
     <string name="gradle_project_read_failed">Projekteinstellungen konnten nicht geladen werden. Vorhandene Modulfelder bleiben verfügbar.</string>
     <string name="gradle_project_save_conflict">%1$s wurde außerhalb dieser Seite geändert und wird nicht überschrieben. Seite erneut öffnen und Änderungen erneut anwenden.</string>
     <string name="gradle_project_save_write_failed">%1$s konnte nicht gespeichert werden. Frühere Schreibvorgänge dieses Speicherns wurden zurückgesetzt; Entwürfe bleiben verfügbar.</string>
@@ -74,9 +71,8 @@
     <string name="gradle_kotlin_compiler_options">Kotlin-Compileroptionen</string>
     <string name="gradle_kotlin_options_note">Nur compilerOptions oder kotlinOptions auf Modulebene bearbeiten. Alle erkannten Deklarationen des gewählten Feldes werden gemeinsam aktualisiert; taskspezifische und dynamische Ausdrücke bleiben erhalten. languageVersion und apiVersion konfigurieren Gradle, nicht die AIDE+-Compilerargumente.</string>
     <string name="gradle_kotlin_effective_target">AIDE+-JVM-Ziel: %1$s (Kotlin-Deklaration, sonst targetCompatibility oder 1.8)</string>
-    <string name="gradle_kotlin_bundled_compiler">Mit AIDE+ gebündelter Kotlin-Compiler</string>
-    <string name="gradle_kotlin_active_compiler">Aktuell installierter Kotlin-Compiler in AIDE+</string>
-    <string name="gradle_kotlin_newer_warning">Plugin %1$s ist neuer als der gebündelte Compiler %2$s. AIDE+ nutzt weiterhin die gewählte Toolchain; eine Gradle-Versionsänderung aktualisiert sie nicht.</string>
+    <string name="gradle_kotlin_active_compiler">Installierter Kotlin-Compiler</string>
+    <string name="gradle_kotlin_newer_warning">Plugin %1$s ist neuer als der installierte Compiler %2$s. AIDE+ kompiliert weiterhin mit dem installierten Compiler; eine andere Gradle-Version aktualisiert ihn nicht.</string>
     <string name="gradle_kotlin_edit_versions">Gewählte Versionsdeklarationen bearbeiten</string>
     <string name="gradle_kotlin_choose_declarations">Zu aktualisierende Deklarationen wählen</string>
     <string name="gradle_kotlin_select_all">Alle auswählen</string>

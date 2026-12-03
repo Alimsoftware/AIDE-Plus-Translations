@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="preview_eruda_console">Console Eruda</string>
+    <string name="defer_theme_recreate_title">Adiar a troca de tema com diálogos abertos</string>
+    <string name="defer_theme_recreate_summary">Se um diálogo estiver aberto ao mudar o tema ou o idioma, a tela principal só é recriada depois que você o fechar, para não perder o que foi digitado</string>
+</resources>

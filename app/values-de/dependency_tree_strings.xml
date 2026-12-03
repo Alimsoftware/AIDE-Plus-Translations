@@ -29,13 +29,6 @@
     <string name="dependency_tree_pom_error">POM im Cache kann nicht gelesen werden</string>
     <string name="dependency_tree_group_count">%1$s · %2$d</string>
     <string name="dependency_tree_group_counts">%1$s · %2$d direkt · %3$d Einträge</string>
-    <string name="dependency_tree_category_androidx">AndroidX</string>
-    <string name="dependency_tree_category_network">Netzwerk</string>
-    <string name="dependency_tree_category_images">Bilder</string>
-    <string name="dependency_tree_category_database">Datenbanken</string>
-    <string name="dependency_tree_category_processors">Annotationsprozessoren</string>
-    <string name="dependency_tree_category_other">Weitere Bibliotheken</string>
-    <string name="dependency_tree_latest_tag">Aktuell %1$s</string>
     <string name="dependency_tree_bom_count">Verwaltete Koordinaten: %1$d</string>
     <string name="dependency_tree_inheritance">Übergeordnete POMs oder importierte BOMs können weitere Abhängigkeiten deklarieren. Die angezeigten Kanten stammen aus lokalen POMs; Projektversionen im Cache haben Vorrang.</string>
     <string name="dependency_tree_actions">Baumaktionen</string>

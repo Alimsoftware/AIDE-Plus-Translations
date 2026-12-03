@@ -9,11 +9,8 @@
     <string name="module_android_resources_locale_invalid">Geben Sie einen gültigen Sprachqualifizierer ein, zum Beispiel en, zh-rCN oder b+sr+Latn.</string>
     <string name="module_android_resources_parameters_note">Zusätzliche Argumente für aapt2 link. Jedes Argument einzeln hinzufügen; Option und Wert in getrennten Einträgen.</string>
     <string name="module_android_resources_ignore_note">aapt-Muster mit : trennen (Groß-/Kleinschreibung wird ignoriert). ! unterdrückt Meldungen; &lt;dir&gt;/&lt;file&gt; begrenzt den Typ; * am Anfang/Ende passt auf Suffix/Präfix. Eine leere Zeichenfolge deaktiviert die Filterung. AGP-Standard: %1$s</string>
-    <string name="module_android_resources_default">Standard wiederherstellen / nicht deklariert</string>
     <string name="module_android_resources_empty_pattern">Leere Zeichenfolge (keine Asset-Filterung)</string>
     <string name="module_android_resources_locale_config_note">Bei Aktivierung muss res/resources.properties unqualifiedResLocale deklarieren (zum Beispiel en-US).</string>
-    <string name="module_android_resources_inactive_note">Nur zur Kompatibilität gespeichert; diese Option ist in aapt2/AIDE+ wirkungslos.</string>
-    <string name="module_android_resources_add">Eintrag hinzufügen</string>
     <string name="module_android_resources_create">resources.properties erstellen</string>
     <string name="module_android_resources_open_locale">resources.properties öffnen</string>
     <string name="module_android_resources_default_locale">Standardsprache (BCP 47)</string>

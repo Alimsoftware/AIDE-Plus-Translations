@@ -23,4 +23,8 @@
         <item>Original names + localized labels (TextView · Text view)</item>
         <item>Localized labels (Text view)</item>
     </string-array>
+    <string-array name="cpp_language_server_entries">
+        <item>clangd (default, from the installed NDK)</item>
+        <item>clice (installed separately, background index + clang-tidy)</item>
+    </string-array>
 </resources>

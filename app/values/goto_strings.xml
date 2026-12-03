@@ -27,5 +27,5 @@
     <string name="goto_section_recent">Recent</string>
     <string name="goto_clear_recent">Clear</string>
     <string name="goto_tip">Name:line opens a file at a line, :line jumps within this file. Long-press a class or member for its documentation.</string>
-    <string name="goto_current_unavailable">The current file is not Java or Kotlin, or has no declarations to list.</string>
+    <string name="goto_current_unavailable">The current file has no declarations to list.</string>
 </resources>

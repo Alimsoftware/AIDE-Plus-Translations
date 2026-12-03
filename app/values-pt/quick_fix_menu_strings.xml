@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="command_more_fixes">Mais correções…</string>
+    <string name="command_generate_kdoc">Gerar KDoc</string>
+    <string name="kdoc_nothing_on_line">Não há classe, função ou propriedade sem KDoc nesta linha</string>
+</resources>

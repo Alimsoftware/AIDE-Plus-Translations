@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="build_arm_only_title">Hinweis</string>
+    <string name="build_arm_only_message">Ihre App unterstützt nur ARM. Auf Geräten mit Intel-Architektur läuft sie möglicherweise langsamer.</string>
+    <string name="build_apk_exported_title">APK exportieren</string>
+    <string name="build_apk_exported_message">Die APK-Datei %1$s wurde exportiert und kann veröffentlicht werden.\n\nDie APK wurde mit Ihrem Schlüssel aus %2$s signiert. Bewahren Sie diese Datei für künftige Updates sorgfältig auf.</string>
+    <string name="packaging_worker_unavailable">Der Packdienst konnte seinen D8-Packvorgang nicht starten. Starten Sie AIDE+ neu und erstellen Sie das Projekt erneut.</string>
+    <string name="packaging_process_gone">Der Packprozess wurde unerwartet beendet. Erstellen Sie das Projekt erneut; tritt der Fehler weiterhin auf, starten Sie AIDE+ neu und geben Sie Arbeitsspeicher frei.</string>
+</resources>

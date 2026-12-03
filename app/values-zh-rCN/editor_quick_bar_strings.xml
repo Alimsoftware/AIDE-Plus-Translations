@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="quick_bar_title">快捷工具栏</string>
+    <string name="quick_bar_subtitle">拖动排序，点 + 或 − 增删</string>
+    <string name="quick_bar_collapse">收起快捷工具栏</string>
+    <string name="quick_bar_expand">展开快捷工具栏</string>
+    <string name="quick_bar_customize">自定义快捷工具栏</string>
+    <string name="quick_bar_restore_defaults">恢复默认</string>
+    <string name="quick_bar_search_hint">搜索操作</string>
+    <string name="quick_bar_section_shown">工具栏中</string>
+    <string name="quick_bar_section_common">常用操作</string>
+    <string name="quick_bar_section_menu">菜单中的其他项</string>
+    <string name="quick_bar_empty">工具栏中还没有操作，从下面添加。</string>
+    <string name="quick_bar_no_match">没有匹配的操作</string>
+    <string name="quick_bar_drag">拖动以移动“%1$s”</string>
+    <string name="quick_bar_remove">移除“%1$s”</string>
+    <string name="quick_bar_add">添加“%1$s”</string>
+    <string name="quick_bar_goto_definition">跳转到定义</string>
+    <string name="quick_bar_expand_selection">扩展选区</string>
+    <string name="st_cat_quick_bar">快捷工具栏</string>
+    <string name="editor_quick_bar_title">显示快捷工具栏</string>
+    <string name="editor_quick_bar_summary">在标题栏下方显示一行常用操作；右侧箭头可收起，最后一个按钮可自定义</string>
+    <string name="editor_quick_bar_hide_menu_title">从菜单隐藏工具栏中的操作</string>
+    <string name="editor_quick_bar_hide_menu_summary">已放到快捷工具栏的操作不再出现在“更多”菜单中；标题栏上的按钮不受影响</string>
+    <string name="quick_bar_wrap_title">放不下时换行</string>
+    <string name="quick_bar_wrap_summary">关闭：只显示一行，放不下的左右滑动查看。开启：放不下的按钮换到下一行。</string>
+</resources>

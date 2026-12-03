@@ -9,5 +9,4 @@
     <string name="home_menu_home">Home</string>
     <string name="home_skip_title">Open editor on launch</string>
     <string name="home_skip_summary">Skip the home page when starting from the launcher</string>
-    <string name="setup_title">Setup</string>
 </resources>

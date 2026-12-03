@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="main_search_bar_line_label">Linha:</string>
+    <string name="logcat_console_header">LogCat</string>
+    <string name="logcat_console_header_filtered">LogCat - %1$s</string>
+    <string name="progress_dialog_hide">Ocultar</string>
+    <string name="commit_message_commit">Fazer commit</string>
+    <string name="create_keystore_create">Criar</string>
+    <string name="export_apk_title">Exportar APK assinado</string>
+    <string name="export_apk_export">Exportar</string>
+    <string name="keybinding_change_title">Alterar atalho</string>
+    <string name="keybinding_change_message">Prima o atalho para “%1$s”</string>
+    <string name="diff_only_line_separators">Apenas as quebras de linha são diferentes</string>
+    <string name="commit_branch_subtitle">Ramo \'%1$s\'</string>
+    <string name="commit_discard_confirm">Descartar mesmo as alterações selecionadas?</string>
+    <string name="diff_new_binary_file">Novo ficheiro binário</string>
+    <string name="diff_binary_files_differ">Os ficheiros binários diferem</string>
+    <string name="diff_removed_binary_file">Ficheiro binário removido</string>
+    <string name="diff_modified_binary_file">Ficheiro binário modificado</string>
+</resources>

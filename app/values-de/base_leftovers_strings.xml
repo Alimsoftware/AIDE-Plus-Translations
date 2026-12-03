@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="output_console_title_program">Programmausgabe</string>
+    <string name="engine_error_internal">Interner Fehler im Codeanalyse-Prozess.</string>
+    <string name="engine_error_out_of_memory">Speichermangel im Codeanalyse-Prozess. Stellen Sie sicher, dass der VM-Heap groß genug ist.</string>
+    <string name="keystroke_default">Standard</string>
+    <string name="project_toast_library_added">Bibliothek wurde hinzugefügt</string>
+    <string name="project_toast_flavor_added">Produktvariante wurde hinzugefügt</string>
+    <string name="project_choose_flavor">Produktvariante wählen</string>
+    <string name="project_info_app">App-Modul %1$s</string>
+    <string name="project_info_library">Bibliothek %1$s</string>
+    <string name="project_info_library_projects">Bibliotheksprojekte:</string>
+    <string name="project_info_libraries">Bibliotheken:</string>
+    <string name="project_info_not_found">(NICHT GEFUNDEN) %1$s</string>
+    <string name="project_info_none">&lt;keine&gt;</string>
+    <string name="project_info_javascript_home">JavaScript-Projektverzeichnis:</string>
+    <string name="project_info_native_executable_home">Verzeichnis des nativen ausführbaren Projekts:</string>
+</resources>

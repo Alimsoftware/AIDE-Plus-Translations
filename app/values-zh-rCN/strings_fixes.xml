@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="fix_msg_imports">修复导入</string>
+    <string name="fix_msg_add_import">添加“import %1$s”</string>
+    <string name="fix_msg_insert_cast">加上类型转换</string>
+    <string name="fix_msg_insert_break">加上 break 语句</string>
+    <string name="fix_msg_insert_return">加上 return 语句</string>
+    <string name="fix_msg_insert">插入“%1$s”</string>
+    <string name="fix_msg_delete">删除</string>
+    <string name="fix_msg_delete_catch">删除 catch 子句</string>
+    <string name="fix_msg_replace">替换为“%1$s”</string>
+    <string name="fix_msg_implement">实现所有抽象方法</string>
+    <string name="fix_msg_generify">给整个项目加上泛型</string>
+    <string name="fix_msg_field">创建字段“%1$s”</string>
+    <string name="fix_msg_field_in_class">创建字段“%1$s”（在类 %2$s 中）</string>
+    <string name="fix_msg_field_in_interface">创建字段“%1$s”（在接口 %2$s 中）</string>
+    <string name="fix_msg_variable">创建变量“%1$s”</string>
+    <string name="fix_msg_parameter">创建参数“%1$s”</string>
+    <string name="fix_msg_method">创建方法“%1$s”</string>
+    <string name="fix_msg_method_in_class">创建方法“%1$s”（在类 %2$s 中）</string>
+    <string name="fix_msg_method_in_interface">创建方法“%1$s”（在接口 %2$s 中）</string>
+    <string name="fix_msg_class">创建类 %1$s（在 %2$s 中）</string>
+    <string name="fix_msg_try_catch">用 try/catch 包围</string>
+    <string name="fix_msg_throws">加到 throws 子句</string>
+    <string name="fix_msg_initialize">初始化变量</string>
+    <string name="fix_msg_remove_cast">去掉类型转换</string>
+    <string name="fix_msg_final">改为 final</string>
+    <string name="fix_msg_quotes">加上引号</string>
+</resources>

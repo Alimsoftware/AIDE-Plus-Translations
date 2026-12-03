@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="engine_command_analyzing">正在分析…</string>
+    <string name="engine_command_busy">代码分析引擎正忙（正在分析或构建），完成后会继续。</string>
+    <string name="engine_command_no_change">这里没有需要修改的地方</string>
+    <string name="engine_command_out_of_date">代码已经变化，这条修复对不上了，请等分析完成后再试</string>
+    <string name="engine_command_failed">操作失败，代码没有改动</string>
+    <string name="engine_command_not_connected">代码分析引擎还没有就绪，请稍后再试</string>
+    <string name="engine_command_disconnected">代码分析引擎重新启动了，操作已取消，请再试一次</string>
+    <string name="engine_command_starting">正在启动…</string>
+    <string name="engine_command_starting_app">正在启动应用…</string>
+</resources>

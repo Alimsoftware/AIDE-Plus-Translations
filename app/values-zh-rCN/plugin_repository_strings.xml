@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pr_local">本地</string>
+    <string name="pr_repository">仓库</string>
+    <string name="pr_filter_all">全部</string>
+    <string name="pr_filter_enabled">已启用 %1$d</string>
+    <string name="pr_filter_disabled">已停用 %1$d</string>
+    <string name="pr_filter_updates">可更新 %1$d</string>
+    <string name="pr_filter_errors">出错 %1$d</string>
+    <string name="pr_official">官方</string>
+    <string name="pr_community">社区</string>
+    <string name="pr_community_plugins">社区插件</string>
+    <string name="pr_category_languages">语言支持</string>
+    <string name="pr_category_templates">项目模板</string>
+    <string name="pr_category_courses">课程</string>
+    <string name="pr_category_tools">功能扩展</string>
+    <string name="pr_not_installed">未安装</string>
+    <string name="pr_installed">已安装</string>
+    <string name="pr_try_other_filter">换个筛选条件，或改一下搜索内容。</string>
+    <string name="pr_catalog_loading">正在获取插件列表…</string>
+    <string name="pr_catalog_checked">%1$s检查过 · 下拉重新检查</string>
+    <string name="pr_check_updates">检查插件更新</string>
+    <string name="pr_check_again">重新检查</string>
+    <string name="pr_failed_community">无法获取社区插件列表</string>
+    <string name="pr_failed_cached">先显示上次的列表，点按重试 · %1$s</string>
+    <string name="pr_community_unpublished">社区仓库还没有开放</string>
+    <string name="pr_community_unpublished_message">开放后，这里会列出社区作者投稿的成品插件。</string>
+    <string name="pr_community_empty">社区仓库里还没有插件</string>
+    <string name="pr_submit">投稿你的插件</string>
+    <string name="pr_submit_summary">仓库只收打包好的 .aplug，不收源代码</string>
+    <string name="pr_submit_message">在 GitHub 上打开 AIDE-Plus-Plugins，按 README 提交：在拉取请求里放上打包好的 .aplug 和一份简短说明。自动检查通过、维护者合并后就会出现在这里。</string>
+    <string name="pr_source_community">社区仓库 AIDE-Plus-Plugins（已核对 SHA-256，非官方发布）</string>
+    <string name="pr_community_warning">这是社区插件，由作者自行投稿，不是 AIDE+ 官方发布的。收录时只检查包的格式，没有审查它的代码。</string>
+    <string name="pr_update_summary_community">来自社区仓库，不是官方发布。点按下载，安装前会再确认。</string>
+    <string name="pr_cancel_download">取消下载</string>
+    <string name="pr_cancel_download_of">取消下载 %1$s：%2$d%%</string>
+    <string name="pr_manage">管理</string>
+    <string name="pr_detail_submitter">投稿账号</string>
+    <string name="pr_detail_license">许可证</string>
+    <string name="pr_detail_published">发布时间</string>
+    <string name="pr_detail_notes">更新说明</string>
+    <string name="pr_detail_category">类别</string>
+    <string name="pr_detail_host_api">需要的插件接口</string>
+    <string name="pr_detail_host_api_value">%1$d（当前 AIDE+ 为 %2$d）</string>
+    <string name="pr_update_to">更新到 %1$s</string>
+    <string name="pr_downloading">正在下载…</string>
+</resources>

@@ -6,7 +6,6 @@
     <string name="setup_step_tools">Ferramentas de compilação</string>
     <string name="setup_step_preferences">Definições básicas</string>
     <string name="setup_step_complete">Conclusão</string>
-    <string name="setup_step_indicator">%1$d/%2$d · %3$s</string>
     <string name="setup_previous">Anterior</string>
     <string name="setup_next">Seguinte</string>
     <string name="setup_start">Começar a usar</string>
@@ -35,12 +34,11 @@
     <string name="setup_tool_ndk">NDK / CMake</string>
     <string name="setup_tool_ndk_summary">Gerir ferramentas de compilação nativa</string>
     <string name="setup_tool_terminal">Ambiente Linux do terminal</string>
-    <string name="setup_tool_terminal_summary">Gerir ambientes do terminal</string>
     <string name="setup_tool_kotlin">Compilador Kotlin</string>
     <string name="setup_checking">A verificar ficheiros locais…</string>
     <string name="setup_status_unknown">Abra o gestor para verificar a disponibilidade</string>
     <string name="setup_tool_installed">Instalado · gerir versões do compilador</string>
-    <string name="setup_tool_bundled">Incluído · instalado automaticamente na primeira utilização</string>
+    <string name="setup_tool_kotlin_missing">Não instalado · toque para transferir ou instalar a partir de um ficheiro</string>
     <string name="setup_tool_missing">Não encontrado · abra o gestor para ver detalhes</string>
     <string name="setup_tool_present">Ficheiros incluídos presentes · compilação não testada</string>
     <string name="setup_tool_android">Ferramentas de compilação Android</string>
@@ -62,8 +60,6 @@
     <string name="setup_storage_ready">O acesso a todos os ficheiros foi concedido.</string>
     <string name="setup_storage_warning">Falta o acesso necessário a todos os ficheiros. A leitura ou gravação de projetos e resultados da compilação pode falhar. Pode concedê-lo agora ou continuar e fazê-lo mais tarde.</string>
     <string name="setup_complete_later">As permissões opcionais, ferramentas e outras definições podem ser geridas mais tarde nas definições ou neste assistente.</string>
-    <string name="setup_open_item">Abrir %1$s</string>
-    <string name="setup_open">Abrir</string>
     <string name="setup_action_unavailable">Nenhuma aplicação ou página do sistema disponível pode executar esta ação.</string>
     <string name="setup_linux_installed">Ambiente Linux instalado · gerir ambientes</string>
     <string name="setup_linux_missing">Sem ambiente Linux instalado · opcional</string>

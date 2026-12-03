@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ai_agent_allow_session">本次对话允许</string>
+    <string name="ai_agent_continue">继续</string>
+    <string name="ai_agent_retry">重试</string>
+    <string name="ai_agent_continue_failed">这一轮无法继续。</string>
+    <string name="ai_agent_status_requesting">第 %1$d/%2$d 步 · 等待模型回复…</string>
+    <string name="ai_agent_status_streaming">第 %1$d/%2$d 步 · 正在接收回复…</string>
+    <string name="ai_agent_status_thinking">第 %1$d/%2$d 步 · 思考中…</string>
+    <string name="ai_agent_status_tool">第 %1$d/%2$d 步 · 正在执行 %3$s</string>
+    <string name="ai_agent_status_continuing">回复被截断或为空，正在请模型接着做…</string>
+    <string name="ai_agent_status_compacting">正在压缩对话…</string>
+    <string name="ai_agent_stop_truncated">自动续写后回复仍被输出上限截断。点“继续”，或在模型设置里提高输出上限。</string>
+    <string name="ai_agent_stop_empty">模型连续返回了空回复。点“继续”再问一次，或换个模型试试。</string>
+    <string name="ai_agent_stop_filtered">服务商拦下了这条回复（内容过滤或安全策略）。</string>
+    <string name="ai_agent_stop_interrupted">这一轮因应用被关闭而中断。</string>
+</resources>

@@ -2,8 +2,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="terminal_title">Terminal</string>
     <string name="terminal_process_failed">Unable to start terminal: %1$s</string>
-    <string name="terminal_environment_active">Active environment: %1$s</string>
-    <string name="terminal_environment_shells">Shells and environments</string>
     <string name="terminal_environment_termux">Termux packages</string>
     <string name="terminal_environment_system_shell">System shell</string>
     <string name="terminal_environment_android_mksh">Android mksh</string>
@@ -13,13 +11,8 @@
     <string name="terminal_environment_debian_trixie">Debian 13 Trixie</string>
     <string name="terminal_environment_archlinux_current">Arch Linux (current)</string>
     <string name="terminal_environment_linux">Linux distributions</string>
-    <string name="terminal_environment_current">Current</string>
-    <string name="terminal_environment_switch">Switch</string>
-    <string name="terminal_environment_open">Open</string>
     <string name="terminal_environment_download_termux">Download official Termux packages</string>
-    <string name="terminal_environment_download_linux">Download distribution</string>
     <string name="terminal_environment_installed">Installed: %1$s</string>
-    <string name="terminal_environment_downloading">Downloading: %1$s</string>
     <string name="terminal_environment_download_failed">Download failed: %1$s</string>
     <string name="terminal_environment_interrupted">The previous environment operation was interrupted</string>
     <string name="terminal_environment_remove_termux">Remove Termux environment</string>
@@ -28,7 +21,6 @@
     <string name="terminal_environment_package_hint">Package name (optional)</string>
     <string name="terminal_environment_shell_path_hint">Executable shell path</string>
     <string name="terminal_environment_add_shell">Add shell</string>
-    <string name="terminal_environment_update">Update</string>
     <string name="terminal_environment_install">Install</string>
     <string name="terminal_environment_remove">Remove</string>
     <string name="terminal_environment_error">Terminal environment error</string>
@@ -38,26 +30,18 @@
     <string name="terminal_environment_action_remove">Remove environment</string>
     <string name="terminal_environment_remove_shell">Remove custom shell</string>
     <string name="terminal_environment_remove_package">Remove Termux package?</string>
-    <string name="terminal_environment_remove_all_packages">Run the package removal command without a package name?</string>
     <string name="terminal_environment_confirm_remove_package">Remove the selected Termux package?</string>
     <string name="terminal_copy">Copy</string>
     <string name="terminal_paste">Paste</string>
     <string name="terminal_select_all">Select all</string>
-    <string name="terminal_copy_visible">Copy visible text</string>
-    <string name="terminal_new_window">New terminal</string>
-    <string name="terminal_close_window">Close terminal</string>
     <string name="terminal_keyboard_title">Keyboard</string>
     <string name="terminal_keyboard_extra_keys">Extra keys</string>
     <string name="terminal_keyboard_extra_keys_summary">Customize the Termux-style extra key rows. Put each row on a new line; separate keys with spaces.</string>
     <string name="terminal_keyboard_extra_keys_hint">ESC / - HOME UP END PGUP&#10;TAB CTRL ALT LEFT DOWN RIGHT PGDN</string>
     <string name="terminal_keyboard_edit">Edit extra keys</string>
     <string name="terminal_keyboard_save">Save</string>
-    <string name="terminal_selection_start">Selection start</string>
-    <string name="terminal_selection_end">Selection end</string>
     <string name="terminal_new_session">New session</string>
     <string name="terminal_find">Find in terminal</string>
-    <string name="terminal_maximize_restore">Maximize or restore terminal</string>
-    <string name="terminal_minimize">Minimize terminal</string>
     <string name="terminal_settings">Terminal settings</string>
     <string name="terminal_resize_window">Resize terminal window</string>
     <string name="terminal_find_hint">Find in terminal</string>
@@ -75,10 +59,7 @@
     <string name="terminal_open_directory">Open directory in file browser</string>
     <string name="terminal_restart_session">Restart session</string>
     <string name="terminal_restart_failed">Could not restart terminal session</string>
-    <string name="terminal_multiline_paste_title">Paste multiple lines?</string>
-    <string name="terminal_multiline_paste_message">The clipboard contains multiple lines. Send them to the shell?</string>
     <string name="terminal_no_matches">No matches</string>
-    <string name="terminal_window_settings">Tool window and appearance</string>
     <string name="terminal_default_environment">Default shell or environment</string>
     <string name="terminal_start_directory">New session directory</string>
     <string name="terminal_directory_project_root">Current project root</string>
@@ -89,21 +70,15 @@
     <string name="terminal_scrollback_value">%1$d rows</string>
     <string name="terminal_extra_keys_visible">Show extra keys</string>
     <string name="terminal_more">More terminal actions</string>
-    <string name="terminal_restore_height">Restore remembered height</string>
     <string name="terminal_clear_screen">Clear screen</string>
-    <string name="terminal_clear_scrollback">Clear scrollback</string>
     <string name="terminal_cursor_style">Cursor style</string>
-    <string name="terminal_cursor_style_summary">Choose block, underline or vertical bar</string>
     <string name="terminal_cursor_block">Block</string>
     <string name="terminal_cursor_underline">Underline</string>
     <string name="terminal_cursor_bar">Vertical bar</string>
     <string name="terminal_action_download">Download environment</string>
-    <string name="terminal_action_delete">Remove environment</string>
     <string name="terminal_action_more">More environment actions</string>
-    <string name="terminal_action_open">Open environment</string>
     <string name="terminal_action_info">Environment details</string>
     <string name="terminal_environment_details">Environment details</string>
-    <string name="terminal_environment_operation_progress">%1$s · %2$s</string>
     <string name="terminal_notification_channel">Terminal sessions</string>
     <string name="terminal_notification_title">Terminal running</string>
     <string name="terminal_notification_close_all">End all sessions</string>
@@ -113,8 +88,6 @@
         <item quantity="other">%1$d terminal sessions running</item>
     </plurals>
     <string name="terminal_collapse">Collapse terminal</string>
-    <string name="terminal_expand_full">Full screen</string>
-    <string name="terminal_expand_half">Half screen</string>
     <string name="terminal_view_copy">Copy</string>
     <string name="terminal_view_paste">Paste</string>
     <string name="terminal_copy_all">Copy all output</string>
@@ -130,7 +103,6 @@
     <string name="terminal_packages_update">Update package lists</string>
     <string name="terminal_packages_upgrade">Upgrade all packages</string>
     <string name="terminal_section_appearance">Appearance</string>
-    <string name="terminal_section_session">Sessions</string>
     <string name="terminal_theme_with_termux_colors">%1$s + ~/.termux/colors.properties</string>
     <string name="terminal_config_overridden">Set by ~/.termux/termux.properties</string>
     <string name="terminal_font_smaller">Smaller font</string>
@@ -143,7 +115,6 @@
     <string name="terminal_keyboard_reset">Reset</string>
     <string name="terminal_environment_default_badge">Default</string>
     <string name="terminal_environment_status_heading">Status</string>
-    <string name="terminal_environment_overview">Default environment: %1$s\nGradle build container: %2$s</string>
     <string name="terminal_environment_default_summary">Default · %1$s</string>
     <string name="terminal_environment_setup_gradle">Set up Gradle build environment</string>
     <string name="terminal_environment_setup_gradle_message">A terminal opens in %1$s and installs JDK 17, prepares an Android SDK in ~/android-sdk (platforms and build tools are downloaded by the Android Gradle plugin on the first build) and makes Gradle use the arm64 aapt2 bundled with AIDE+.\n\n%1$s also becomes the Gradle build container, ANDROID_HOME is added to the build variables and Gradle command build is turned on.</string>
@@ -233,8 +204,6 @@
     <string name="terminal_cortex_warning">PRoot remains the default. This switch affects new Linux commands only. Cortex needs its own compatible runtime; ordinary Linux images are not supported. It is not a sandbox or a complete Linux kernel. Android may deny execution from app storage, especially with target API 29 or later (AIDE+ targets 34). No root, SDK downgrade or silent fallback is used. Download or import a trusted runtime, select that instance, then enable this option to try; turn it off to return to PRoot.</string>
     <string name="terminal_cortex_import">Import Cortex runtime (.tar.gz)</string>
     <string name="terminal_cortex_import_summary">Import a prepared compatible runtime as a named Linux instance; existing environments are not overwritten.</string>
-    <string name="terminal_cortex_import_done">Runtime imported. Select the imported instance as the terminal or build environment and enable the experimental switch. Execution is not guaranteed on this device.</string>
-    <string name="terminal_cortex_import_failed">Cortex import failed: %1$s</string>
     <string name="terminal_cortex_exists">The target environment already exists and will not be overwritten. Use a different instance name.</string>
     <string name="terminal_cortex_environment">Cortex Ubuntu (experimental)</string>
     <string name="terminal_cortex_download">Cortex Ubuntu (experimental, Cortex %1$s, %2$s download)</string>
@@ -266,6 +235,10 @@
     <string name="terminal_shell_auto">Environment default</string>
     <string name="terminal_shell_value">%1$s · applies to new sessions</string>
     <string name="terminal_shell_missing">%1$s · not installed in this environment</string>
+    <string name="terminal_shell_auto_value">Environment default (%1$s)</string>
+    <string name="terminal_shell_will_install">%1$s · installed when the next session opens</string>
+    <string name="terminal_shell_installing">%1$s is not installed in this environment yet. Installing it now, press Ctrl+C to skip.</string>
+    <string name="terminal_shell_install_failed">%1$s was not installed, so another shell is used. Choose %1$s again in the terminal settings to retry.</string>
     <string name="terminal_package_mirror">Package mirror</string>
     <string name="terminal_package_mirror_summary">%1$s · used by newly installed environments</string>
     <string name="terminal_package_mirror_official">Official sources</string>

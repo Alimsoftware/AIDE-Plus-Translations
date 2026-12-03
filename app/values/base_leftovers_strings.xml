@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="output_console_title_program">Program Output</string>
+    <string name="engine_error_internal">Internal exception in the code analysis process.</string>
+    <string name="engine_error_out_of_memory">Out-of-memory exception in code analysis process. Make sure your VM heap size is high enough.</string>
+    <string name="keystroke_default">Default</string>
+    <string name="project_toast_library_added">Library has been added</string>
+    <string name="project_toast_flavor_added">Build flavor has been added</string>
+    <string name="project_choose_flavor">Choose Flavor</string>
+    <string name="project_info_app">App %1$s</string>
+    <string name="project_info_library">Library %1$s</string>
+    <string name="project_info_library_projects">Library Projects:</string>
+    <string name="project_info_libraries">Libraries:</string>
+    <string name="project_info_not_found">(NOT FOUND) %1$s</string>
+    <string name="project_info_none">&lt;none&gt;</string>
+    <string name="project_info_javascript_home">JavaScript Project Home:</string>
+    <string name="project_info_native_executable_home">Native Executable Project Home:</string>
+</resources>

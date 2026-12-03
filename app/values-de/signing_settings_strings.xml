@@ -9,4 +9,19 @@
     <string name="signing_settings_failed">Der Schlüsselspeicher konnte nicht erstellt oder ausgewählt werden. Prüfen Sie Pfad, Speicherzugriff und Zertifikatsangaben.</string>
     <string name="signing_settings_backup">Bewahren Sie eine sichere Kopie dieses Schlüsselspeichers und seines Passworts auf. Bei Verlust sind weitere App-Updates möglicherweise nicht mehr möglich.</string>
     <string name="signing_settings_saved">Schlüsselspeicher erstellt. Datei und Passwort sind jetzt für die eigene Signierung ausgewählt.</string>
+    <string name="signing_settings_suffix">Neue Schlüsselspeicher werden im JKS-Format gespeichert. Verwenden Sie die Endung .jks oder .keystore; Endungen wie .bks, .p12 oder .pk8 führen dazu, dass Gradle und andere Werkzeuge die Datei im falschen Format lesen.</string>
+    <string name="preference_title_check_keystore">Schlüsselspeicher für Gradle prüfen</string>
+    <string name="preference_summary_check_keystore">Prüft, ob Gradle und keytool auf einem Computer den oben eingestellten Schlüsselspeicher lesen können. Inkompatible Schlüsselspeicher älterer Versionen lassen sich im Standardformat speichern.</string>
+    <string name="signing_check_running">Wird geprüft…</string>
+    <string name="signing_check_missing">Legen Sie zuerst oben die Schlüsselspeicher-Datei und ihr Passwort fest.</string>
+    <string name="signing_check_ok">%1$s kann direkt mit Gradle, keytool und Android Studio verwendet werden.\nFormat: %2$s; Aliasse: %3$s</string>
+    <string name="signing_check_ok_bks">Die Datei endet auf .bks, enthält aber JKS: Setzen Sie in signingConfigs nicht storeType \"BKS\".</string>
+    <string name="signing_check_alias">Der Alias %1$s enthält Großbuchstaben (von einer älteren AIDE-Version erstellt). Gradle und keytool auf einem Computer finden seinen Schlüssel nicht (\"No key with alias\"). Sie können ihn als neue Datei im Standardformat speichern; die Originaldatei und das Signaturzertifikat bleiben unverändert.</string>
+    <string name="signing_check_password">Das Passwort passt nicht zum Schlüsselspeicher. Gradle meldet \"Keystore was tampered with, or password was incorrect\". AIDE+ prüft beim Signieren nur das Alias-Passwort, daher kann das Signieren hier trotzdem funktionieren. Geben Sie das beim Erstellen verwendete Passwort ein und prüfen Sie erneut.</string>
+    <string name="signing_check_bks">Dies ist ein BKS-Schlüsselspeicher. Er kann nur unter Android gelesen werden; Gradle und keytool auf einem Computer unterstützen ihn nicht.</string>
+    <string name="signing_check_key_file">Dies ist eine .pk8- / .x509.pem-Signaturdatei, kein Schlüsselspeicher. signingConfigs in Gradle benötigt einen JKS- oder PKCS12-Schlüsselspeicher.</string>
+    <string name="signing_check_unsupported">Unbekanntes Schlüsselspeicher-Format (weder JKS noch PKCS12 noch BKS).</string>
+    <string name="signing_check_failed">Dieser Schlüsselspeicher kann nicht geprüft werden: %1$s</string>
+    <string name="signing_check_convert">Im Standardformat speichern</string>
+    <string name="signing_check_converted">Als %1$s mit demselben Signaturzertifikat gespeichert. Verwenden Sie diese Datei als storeFile in signingConfigs.</string>
 </resources>

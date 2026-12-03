@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="et_hier_call_title">Call hierarchy</string>
+    <string name="et_hier_type_title">Type hierarchy</string>
+    <string name="et_hier_callers">Callers</string>
+    <string name="et_hier_callees">Callees</string>
+    <string name="et_hier_supertypes">Supertypes</string>
+    <string name="et_hier_subtypes">Subtypes</string>
+    <string name="et_hier_refresh">Refresh</string>
+    <string name="et_hier_expand">Expand</string>
+    <string name="et_hier_collapse">Collapse</string>
+    <string name="et_hier_loading">Analyzing…</string>
+    <string name="et_hier_not_connected">Code analysis is not ready yet. Try again in a moment.</string>
+    <string name="et_hier_failed">Code analysis failed. Try again.</string>
+    <string name="et_hier_no_symbol_call">Place the cursor on a method, constructor or field.</string>
+    <string name="et_hier_no_symbol_type">Place the cursor on a class, interface or one of its members.</string>
+    <string name="et_hier_empty_callers">No callers found in this project.</string>
+    <string name="et_hier_empty_callees">This method calls no other methods.</string>
+    <string name="et_hier_empty_supertypes">No supertypes.</string>
+    <string name="et_hier_empty_subtypes">No subtypes in this project.</string>
+    <string name="et_hier_library">Library</string>
+    <string name="et_hier_recursive">Recursive</string>
+    <string name="et_hier_truncated">Partial list</string>
+    <string name="et_hier_no_source">%1$s is declared in a library without source.</string>
+    <string name="et_bm_title">Bookmarks</string>
+    <string name="et_bm_toggle">Toggle bookmark</string>
+    <string name="et_bm_added">Bookmark added</string>
+    <string name="et_bm_removed">Bookmark removed</string>
+    <string name="et_bm_jump">Go to bookmark %1$d</string>
+    <string name="et_bm_edit_title">Edit bookmark</string>
+    <string name="et_bm_description">Description</string>
+    <string name="et_bm_mnemonic">Number (Alt+number jumps here)</string>
+    <string name="et_bm_mnemonic_none">None</string>
+    <string name="et_bm_mnemonic_taken">Number %1$d is used by %2$s; it moves here.</string>
+    <string name="et_bm_delete">Delete</string>
+    <string name="et_bm_delete_confirm">Delete this bookmark?</string>
+    <string name="et_bm_location">%1$s, line %2$d</string>
+    <string name="et_bm_empty">No bookmarks yet. Press F11 or use the editor menu to bookmark the current line.</string>
+    <string name="et_bm_no_match">No bookmarks match.</string>
+    <string name="et_bm_search_hint">Search bookmarks</string>
+    <string name="et_bm_filter_all">All</string>
+    <string name="et_bm_filter_current">Current file</string>
+    <string name="et_bm_filter_numbered">Numbered</string>
+    <string name="et_bm_missing">File not found</string>
+    <string name="et_bm_blank_line">(blank line)</string>
+    <string name="et_lh_title">Local history</string>
+    <string name="et_lh_setting_summary">Keep earlier versions when files are saved, changed outside, deleted or rewritten by the AI assistant (kept for 14 days)</string>
+    <string name="et_lh_all_files">All files</string>
+    <string name="et_lh_loading">Loading…</string>
+    <string name="et_lh_reason_save">Saved</string>
+    <string name="et_lh_reason_external">Before change</string>
+    <string name="et_lh_reason_reload">Changed outside</string>
+    <string name="et_lh_reason_delete">Before deletion</string>
+    <string name="et_lh_reason_restore">Restored</string>
+    <string name="et_lh_reason_agent">AI assistant</string>
+    <string name="et_lh_today">Today</string>
+    <string name="et_lh_yesterday">Yesterday</string>
+    <string name="et_lh_empty_title">No versions yet</string>
+    <string name="et_lh_empty_message">Earlier versions appear here after you save files.</string>
+    <string name="et_lh_disabled_note">Local history is turned off in Settings; new versions are not recorded.</string>
+    <string name="et_lh_deleted">Deleted</string>
+    <string name="et_lh_clear">Clear history</string>
+    <string name="et_lh_clear_file_confirm">Clear all saved versions of “%1$s”? This cannot be undone.</string>
+    <string name="et_lh_clear_dir_confirm">Clear the history of every file listed under “%1$s”? This cannot be undone.</string>
+    <string name="et_lh_restore">Restore this version</string>
+    <string name="et_lh_restore_confirm">Replace the current file with the version from %1$s? The current content is kept in local history first.</string>
+    <string name="et_lh_restored">Version restored</string>
+    <string name="et_lh_restore_failed">Could not restore: %1$s</string>
+    <string name="et_lh_read_failed">This version is damaged or has been cleaned up.</string>
+    <string name="et_lh_identical">Same as the current file</string>
+    <string name="et_lh_diff_header">Version from %1$s → current file</string>
+    <string name="et_lh_diff_header_deleted">Version from %1$s (the file has been deleted)</string>
+    <string name="et_lh_copy">Copy content</string>
+    <string name="et_lh_copied">Copied</string>
+    <plurals name="et_hier_usages">
+        <item quantity="one">%1$d usage</item>
+        <item quantity="other">%1$d usages</item>
+    </plurals>
+    <plurals name="et_bm_count">
+        <item quantity="one">%1$d bookmark</item>
+        <item quantity="other">%1$d bookmarks</item>
+    </plurals>
+    <plurals name="et_lh_versions">
+        <item quantity="one">%1$d version</item>
+        <item quantity="other">%1$d versions</item>
+    </plurals>
+    <plurals name="et_lh_files">
+        <item quantity="one">%1$d file with history</item>
+        <item quantity="other">%1$d files with history</item>
+    </plurals>
+    <plurals name="et_lh_lines">
+        <item quantity="one">%1$d line</item>
+        <item quantity="other">%1$d lines</item>
+    </plurals>
+</resources>

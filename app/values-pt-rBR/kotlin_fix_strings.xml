@@ -9,7 +9,6 @@
     <string name="kotlin_fix_val_to_var">Alterar val %1$s para var</string>
     <string name="kotlin_fix_safe_call">Usar chamada segura ?. em %1$s</string>
     <string name="kotlin_fix_not_null_call">Afirmar que %1$s não é nulo (!!.)</string>
-    <string name="kotlin_fix_choose">Escolher uma correção</string>
     <string name="kotlin_compiler_check_title">Verificação completa com o compilador Kotlin</string>
     <string name="kotlin_compiler_check_summary">Depois de parar de escrever, verificar o módulo em segundo plano com o compilador Kotlin e mostrar todos os erros e avisos (requer compilação Kotlin; usa mais CPU)</string>
     <string name="kotlin_fix_add_suspend">Tornar %1$s suspend</string>

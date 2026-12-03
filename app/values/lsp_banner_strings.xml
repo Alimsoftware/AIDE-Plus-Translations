@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="lsp_banner_missing">%1$s is not installed, so code completion and error checking are unavailable</string>
+    <string name="lsp_banner_stopped">%1$s failed to start several times and stopped retrying</string>
+    <string name="lsp_banner_install">Install</string>
+    <string name="lsp_banner_details">Details</string>
+    <string name="lsp_banner_dismiss">Dismiss</string>
+    <string name="lsp_prompt_title">%1$s is not installed</string>
+    <string name="lsp_prompt_message">The terminal environment “%2$s” has no %1$s, so completion and error checking for this file are unavailable. Install it there, or switch to an environment where it is already installed.</string>
+    <string name="lsp_prompt_message_no_install">The terminal environment “%2$s” has no %1$s, so completion and error checking for this file are unavailable. Install it in that environment yourself, or switch to an environment where it is already installed.</string>
+    <string name="lsp_prompt_switch">Switch environment</string>
+    <string name="lsp_prompt_later">Later</string>
+    <string name="lsp_prompt_never">Don\'t ask again for this language server</string>
+    <string name="lsp_prompt_pick_title">Run %1$s in</string>
+    <string name="lsp_prompt_switched">%1$s now starts in “%2$s”</string>
+    <string name="lsp_prompt_switch_failed">Could not switch the environment: %1$s</string>
+</resources>

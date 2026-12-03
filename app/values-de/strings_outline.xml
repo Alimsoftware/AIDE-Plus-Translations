@@ -10,9 +10,7 @@
     <string name="ol_empty">Keine Deklarationen in dieser Datei</string>
     <string name="ol_no_match">Keine passenden Deklarationen</string>
     <string name="ol_failed">Struktur kann nicht gelesen werden: %1$s</string>
-    <string name="ol_unsupported">Die Dateistruktur gibt es für .java-, .kt- und .class-Dateien</string>
     <string name="ol_flowchart">Flussdiagramm</string>
-    <string name="ol_flowchart_of">Flussdiagramm von %1$s</string>
     <string name="ol_flowchart_failed">Flussdiagramm kann nicht erstellt werden: %1$s</string>
     <string name="ol_flowchart_none">Diese Methode hat keinen Rumpf</string>
     <string name="ol_copy_mermaid">Mermaid-Quelltext kopieren</string>

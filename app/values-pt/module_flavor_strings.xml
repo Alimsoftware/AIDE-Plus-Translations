@@ -3,7 +3,6 @@
     <string name="module_flavors_title">Variantes de compilação</string>
     <string name="module_flavors_keep_script">Declarações de variantes complexas: manter o script. Abra o ficheiro de compilação para editar.</string>
     <string name="module_flavors_gradle_note">O Gradle aplica as variantes; a compilação nativa do AIDE não suporta todas as opções.</string>
-    <string name="module_flavors_empty">Nenhuma variante declarada.</string>
     <string name="module_flavor_add_dimension">Adicionar dimensão</string>
     <string name="module_flavor_edit_dimension">Editar dimensão</string>
     <string name="module_dimension_in_use">Esta dimensão é utilizada por uma variante. Altere primeiro a variante.</string>
@@ -15,7 +14,6 @@
     <string name="module_flavor_delete_confirm">Eliminar esta variante e a respetiva configuração?</string>
     <string name="module_integer_required">%1$s tem de ser um número inteiro não negativo. As expressões existentes podem ser mantidas.</string>
     <string name="module_boolean_required">Selecione true, false ou Não declarado.</string>
-    <string name="module_installed_select">Selecionar %1$s instalado</string>
     <string name="module_installed_title">Versões instaladas</string>
     <string name="module_installed_empty">Não há instalações completas. Instale uma versão no gestor de NDK / CMake ou introduza a versão manualmente.</string>
     <string name="module_toolchain_manage">Gestor de NDK / CMake</string>

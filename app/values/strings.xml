@@ -32,4 +32,9 @@
     <string name="terminal_environment_title">Terminal environments</string>
     <string name="terminal_environment_summary">Manage Termux packages, Linux distributions and system shells</string>
     <string name="command_find_implementations">Find implementations</string>
+    <string name="preference_title_cpp_language_server">C/C++ language server</string>
+    <string name="preference_summary_cpp_language_server">Choose the language server for C/C++ code: clangd (default, uses the installed NDK) or clice (installed separately, background index and clang-tidy). clangd is used while clice is not installed.</string>
+    <string name="cpp_server_rename_not_ready">The C/C++ language server is not ready yet. Try again in a moment.</string>
+    <string name="cpp_server_rename_select_symbol">Select a symbol to rename.</string>
+    <string name="cpp_server_rename_failed">Could not rename this symbol.</string>
 </resources>

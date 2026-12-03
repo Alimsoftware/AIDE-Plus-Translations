@@ -9,6 +9,8 @@
     <string name="background_build_title">正在构建 %1$s</string>
     <string name="background_build_succeeded">构建完成：%1$s</string>
     <string name="background_build_failed">构建失败：%1$s</string>
+    <string name="background_build_result_title">构建结束时通知</string>
+    <string name="background_build_result_summary">每次构建结束都发通知，AIDE+ 在前台时也发；关闭后只在 AIDE+ 切到后台时通知。</string>
     <string name="background_open_hint">点按返回 AIDE+</string>
     <string name="background_agent_title">AI 助手正在工作</string>
     <string name="background_agent_working">正在生成回复</string>
@@ -17,4 +19,5 @@
     <string name="background_agent_waiting_tool">等待你确认 %1$s</string>
     <string name="background_agent_waiting_title">AI 助手需要你确认</string>
     <string name="background_agent_done_title">AI 助手已完成</string>
+    <string name="background_agent_failed_title">AI 助手出错停下了</string>
 </resources>

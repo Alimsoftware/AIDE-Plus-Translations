@@ -41,4 +41,16 @@
         <item quantity="one">+%d outra sobrecarga</item>
         <item quantity="other">+%d outras sobrecargas</item>
     </plurals>
+    <string name="editor_copy_too_large">A seleção é grande demais para a área de transferência. Selecione menos texto e tente de novo.</string>
+    <string name="editor_fold_gutter_title">Marcas de dobragem junto aos números de linha</string>
+    <string name="editor_fold_gutter_summary">Como no Android Studio: os números de linha ficam alinhados à direita e os blocos dobráveis mostram uma seta entre os números de linha e o código, para baixo quando aberto e para a direita quando dobrado. Toque para dobrar ou desdobrar. Um bloco cuja última linha só tem o símbolo de fecho dobra-se numa única linha, mostrada como {…}. Desligado, a marca fica no fim da primeira linha do bloco.</string>
+    <string name="editor_resource_gutter_title">Ícones de recursos na margem</string>
+    <string name="editor_resource_gutter_summary">As linhas que usam um recurso de imagem ou cor (R.drawable, R.mipmap, R.color, @drawable/…, @color/…) mostram uma miniatura ou amostra de cor à esquerda dos números de linha. Toque para abrir o recurso. Só aparecem recursos da pasta res do módulo atual.</string>
+    <string name="editor_run_gutter_title">Botões de execução na margem</string>
+    <string name="editor_run_gutter_summary">Classes de teste, métodos de teste (JUnit 4 e 5) e funções main (Java e Kotlin) de qualquer módulo do projeto mostram um botão de execução à esquerda dos números de linha. Toque para compilar e executar esse teste ou programa.</string>
+    <string name="editor_lsp_format_unavailable">O servidor de linguagem não consegue formatar este arquivo</string>
+    <string name="semantic_highlight_changed_rows_title">Redesenhar só as linhas de realce alteradas</string>
+    <string name="semantic_highlight_changed_rows_summary">Ao receber um novo realce semântico, redesenha apenas as linhas cujas cores mudaram e nada se ficarem iguais. Desative para redesenhar o arquivo inteiro sempre, como antes.</string>
+    <string name="textmate_js_html_title">Realçar JavaScript e HTML com TextMate</string>
+    <string name="textmate_js_html_summary">Utilizar o realce de sintaxe TextMate para ficheiros .js e .html de projetos normais: JavaScript moderno e também scripts e estilos dentro de HTML. Nos projetos de script mantém-se como antes. Se o TextMate estiver desativado, falhar ou exceder o tempo, o realce original colore o ficheiro como antes. Reabra o ficheiro após alterar esta opção.</string>
 </resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="lsp_banner_missing">%1$s ist nicht installiert – Vervollständigung und Fehlerprüfung sind nicht verfügbar</string>
+    <string name="lsp_banner_stopped">%1$s konnte mehrmals nicht starten und wird nicht erneut versucht</string>
+    <string name="lsp_banner_install">Installieren</string>
+    <string name="lsp_banner_details">Details</string>
+    <string name="lsp_banner_dismiss">Hinweis schließen</string>
+    <string name="lsp_prompt_title">%1$s ist nicht installiert</string>
+    <string name="lsp_prompt_message">In der Terminalumgebung „%2$s“ fehlt %1$s, daher sind Vervollständigung und Fehlerprüfung für diese Datei nicht verfügbar. Installieren Sie es dort oder wechseln Sie zu einer Umgebung, in der es bereits installiert ist.</string>
+    <string name="lsp_prompt_message_no_install">In der Terminalumgebung „%2$s“ fehlt %1$s, daher sind Vervollständigung und Fehlerprüfung für diese Datei nicht verfügbar. Installieren Sie es selbst in dieser Umgebung oder wechseln Sie zu einer Umgebung, in der es bereits installiert ist.</string>
+    <string name="lsp_prompt_switch">Umgebung wechseln</string>
+    <string name="lsp_prompt_later">Später</string>
+    <string name="lsp_prompt_never">Für diesen Sprachserver nicht mehr fragen</string>
+    <string name="lsp_prompt_pick_title">%1$s ausführen in</string>
+    <string name="lsp_prompt_switched">%1$s startet jetzt in „%2$s“</string>
+    <string name="lsp_prompt_switch_failed">Umgebung konnte nicht gewechselt werden: %1$s</string>
+</resources>

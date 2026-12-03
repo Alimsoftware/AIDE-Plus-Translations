@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="quick_bar_title">Quick toolbar</string>
+    <string name="quick_bar_subtitle">Drag to reorder · tap + or − to add or remove</string>
+    <string name="quick_bar_collapse">Collapse quick toolbar</string>
+    <string name="quick_bar_expand">Show quick toolbar</string>
+    <string name="quick_bar_customize">Customize quick toolbar</string>
+    <string name="quick_bar_restore_defaults">Restore defaults</string>
+    <string name="quick_bar_search_hint">Search actions</string>
+    <string name="quick_bar_section_shown">On the toolbar</string>
+    <string name="quick_bar_section_common">Common actions</string>
+    <string name="quick_bar_section_menu">Other menu items</string>
+    <string name="quick_bar_empty">The toolbar is empty. Add actions below.</string>
+    <string name="quick_bar_no_match">No matching actions</string>
+    <string name="quick_bar_drag">Drag to move %1$s</string>
+    <string name="quick_bar_remove">Remove %1$s</string>
+    <string name="quick_bar_add">Add %1$s</string>
+    <string name="quick_bar_goto_definition">Go to definition</string>
+    <string name="quick_bar_expand_selection">Expand selection</string>
+    <string name="st_cat_quick_bar">Quick toolbar</string>
+    <string name="editor_quick_bar_title">Show quick toolbar</string>
+    <string name="editor_quick_bar_summary">A row of common actions under the title bar. Collapse it with the arrow on the right; customize it with its last button.</string>
+    <string name="editor_quick_bar_hide_menu_title">Hide toolbar actions from the menu</string>
+    <string name="editor_quick_bar_hide_menu_summary">Actions on the quick toolbar no longer appear in the overflow menu. Title bar buttons are not affected.</string>
+    <string name="quick_bar_wrap_title">Wrap to more rows</string>
+    <string name="quick_bar_wrap_summary">Off: one row, swipe sideways for the rest. On: actions that do not fit move to the next row.</string>
+</resources>

@@ -9,7 +9,7 @@
     <string name="ai_mode_accept_edits_summary">Dateiänderungen ohne Rückfrage; Befehle und Builds fragen weiter nach.</string>
     <string name="ai_mode_full_auto">Vollautomatisch</string>
     <string name="ai_mode_full_auto_summary">Änderungen und Befehle laufen ohne Rückfrage, außer bei Werkzeugen mit Bestätigung oder Sperre.</string>
-    <string name="ai_mode_note">Bestätigung und Sperre je Werkzeug bleiben unter „Erweiterungen › Werkzeuge und Sicherheit“.</string>
+    <string name="ai_mode_note">Bestätigung und Sperre je Werkzeug findest du unter „Verwalten › Erweiterungen und Sicherheit › Sicherheit“.</string>
     <string name="ai_model_picker_title">Modell</string>
     <string name="ai_model_current">Aktuell: %1$s</string>
     <string name="ai_model_unset">Nicht gesetzt</string>
@@ -24,7 +24,6 @@
     <string name="ai_model_settings">Modelleinstellungen</string>
     <string name="ai_model_applied">Gewechselt zu %1$s</string>
     <string name="ai_choice_title">Deine Wahl</string>
-    <string name="ai_choice_answered">Beantwortet</string>
     <string name="ai_choice_skipped">Nicht beantwortet</string>
     <string name="ai_choice_submit">Antwort senden</string>
     <string name="ai_choice_skip">Überspringen</string>
@@ -45,9 +44,6 @@
     <string name="ai_plan_keep_planning">Nicht freigegeben · weiter planen</string>
     <string name="ai_approve_deny_confirm">Ablehnung senden</string>
     <string name="ai_approve_reason_hint">Warum nicht? (optional, geht an den Assistenten)</string>
-    <string name="ai_approve_allowed">%1$s erlaubt</string>
-    <string name="ai_approve_denied">%1$s abgelehnt</string>
-    <string name="ai_approve_denied_reason">%1$s abgelehnt: %2$s</string>
     <string name="ai_changes_title">Dateiänderungen</string>
     <plurals name="ai_changes_files">
         <item quantity="one">%1$d Datei geändert</item>
@@ -84,13 +80,8 @@
     </plurals>
     <string name="ai_rewind_summarize">Bis hierher zusammenfassen</string>
     <string name="ai_rewind_summarize_message">Alles vor dieser Nachricht wird durch eine Zusammenfassung ersetzt; diese Nachricht und die danach bleiben erhalten.</string>
-    <string name="ai_queued_queue">In die Warteschlange</string>
     <string name="ai_queued_added">Eingereiht — geht raus, wenn diese Runde endet</string>
-    <string name="ai_queued_send">Jetzt senden</string>
     <string name="ai_queued_waiting">Warte, bis die aktuelle Runde endet.</string>
-    <string name="ai_queued_one">Eingereiht: %1$s</string>
-    <string name="ai_queued_many">%1$d eingereiht: %2$s</string>
-    <string name="ai_attach_title">Anhang</string>
     <string name="ai_attach_image">Bild aus der Galerie</string>
     <string name="ai_attach_camera">Foto aufnehmen</string>
     <string name="ai_attach_document">Dokument (PDF, Text)</string>
@@ -106,7 +97,6 @@
     <string name="ai_attach_reading">Wird gelesen…</string>
     <string name="ai_attach_gone">Dieser Anhang ist nicht mehr auf dem Gerät und kann nicht erneut gesendet werden.</string>
     <string name="ai_attach_document_info">%1$s · %2$d KB. Wenn der Endpunkt Dokumente akzeptiert, bekommt der Assistent die Datei selbst.</string>
-    <string name="ai_attach_unsupported">Dieser Endpunkt akzeptiert keine Dokumente. Dem Assistenten wird nur mitgeteilt, dass eines angehängt war.</string>
     <string name="ai_usage_title">Nutzung und Kosten</string>
     <string name="ai_usage_total">Etwa %1$s in diesem Gespräch</string>
     <string name="ai_usage_tokens">%1$d Anfragen · %2$d Tokens rein · %3$d raus</string>
@@ -155,17 +145,6 @@
     <string name="ai_checkpoint_failed">Commit fehlgeschlagen: %1$s</string>
     <string name="ai_checkpoint_no_git">Dieses Projekt ist kein Git-Repository.</string>
     <string name="ai_agent_api_gemini">Gemini (Google, nativ)</string>
-    <string name="ai_tool_verb_read">Lesen · %1$s</string>
-    <string name="ai_tool_verb_edit">Ändern · %1$s</string>
-    <string name="ai_tool_verb_delete">Löschen · %1$s</string>
-    <string name="ai_tool_verb_search">Suchen · %1$s</string>
-    <string name="ai_tool_verb_run">Ausführen · %1$s</string>
-    <string name="ai_tool_verb_build">Bauen · %1$s</string>
-    <string name="ai_tool_verb_diagnose">Prüfen · %1$s</string>
-    <string name="ai_tool_verb_plan">Planen · %1$s</string>
-    <string name="ai_tool_verb_agent">Subagent · %1$s</string>
-    <string name="ai_tool_verb_other">%1$s</string>
-    <string name="ai_reasoning_seconds">%1$d s</string>
     <string name="ai_voice_input">Diktieren</string>
     <string name="ai_voice_prompt">Sag, was geändert werden soll</string>
     <string name="ai_voice_unavailable">Auf diesem Gerät gibt es keine Spracherkennung.</string>

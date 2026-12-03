@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="website_run_no_home">Keine Startseite zum Öffnen: %1$s wurde nicht gefunden.</string>
+    <string name="website_run_console">Konsole</string>
+    <string name="website_run_console_count">Konsole (%1$d)</string>
+    <string name="website_run_console_empty">Noch keine Konsolenausgabe. Meldungen von console.log, console.warn und console.error sowie Skriptfehler erscheinen hier.</string>
+    <plurals name="website_run_console_dropped">
+        <item quantity="one">%1$d ältere Meldung wurde verworfen.</item>
+        <item quantity="other">%1$d ältere Meldungen wurden verworfen.</item>
+    </plurals>
+    <string name="website_run_console_clear">Leeren</string>
+    <string name="website_run_console_copied">Konsolenausgabe kopiert</string>
+    <string name="website_run_link_failed">Keine App zum Öffnen dieses Links verfügbar.</string>
+</resources>

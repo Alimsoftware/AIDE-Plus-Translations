@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="engine_command_analyzing">Analisando…</string>
+    <string name="engine_command_busy">O mecanismo de análise de código está ocupado analisando ou compilando. A operação continua assim que ele terminar.</string>
+    <string name="engine_command_no_change">Não há nada para alterar aqui</string>
+    <string name="engine_command_out_of_date">O código mudou e esta correção não corresponde mais. Tente novamente após a análise.</string>
+    <string name="engine_command_failed">A operação falhou, o código não foi alterado</string>
+    <string name="engine_command_not_connected">O mecanismo de análise de código ainda não está pronto. Tente novamente em instantes.</string>
+    <string name="engine_command_disconnected">O mecanismo de análise de código foi reiniciado e a operação foi cancelada. Tente novamente.</string>
+    <string name="engine_command_starting">Iniciando…</string>
+    <string name="engine_command_starting_app">Iniciando o aplicativo…</string>
+</resources>

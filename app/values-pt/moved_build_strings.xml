@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="build_arm_only_title">Aviso</string>
+    <string name="build_arm_only_message">A sua aplicação só suporta ARM. Em dispositivos com arquitetura Intel pode funcionar mais devagar.</string>
+    <string name="build_apk_exported_title">Exportar APK</string>
+    <string name="build_apk_exported_message">O ficheiro APK %1$s foi exportado e pode ser publicado.\n\nO APK foi assinado com a sua chave em %2$s. Guarde este ficheiro para futuras atualizações.</string>
+    <string name="packaging_worker_unavailable">O serviço de empacotamento não conseguiu iniciar o empacotamento com D8. Reinicie o AIDE+ e volte a compilar.</string>
+    <string name="packaging_process_gone">O processo de empacotamento terminou inesperadamente. Volte a compilar; se continuar a acontecer, reinicie o AIDE+ e liberte memória.</string>
+</resources>

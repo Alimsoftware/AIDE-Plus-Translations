@@ -9,6 +9,8 @@
     <string name="background_build_title">A compilar %1$s</string>
     <string name="background_build_succeeded">Compilação concluída: %1$s</string>
     <string name="background_build_failed">Falha na compilação: %1$s</string>
+    <string name="background_build_result_title">Notificar no fim da compilação</string>
+    <string name="background_build_result_summary">Mostra uma notificação após cada compilação, mesmo com o AIDE+ aberto. Se desativado, só notifica quando o AIDE+ está em segundo plano.</string>
     <string name="background_open_hint">Toque para voltar ao AIDE+</string>
     <string name="background_agent_title">O assistente de IA está a trabalhar</string>
     <string name="background_agent_working">A gerar uma resposta</string>
@@ -17,4 +19,5 @@
     <string name="background_agent_waiting_tool">A aguardar a sua aprovação para %1$s</string>
     <string name="background_agent_waiting_title">O assistente de IA precisa de você</string>
     <string name="background_agent_done_title">O assistente de IA terminou</string>
+    <string name="background_agent_failed_title">O assistente de IA parou com um erro</string>
 </resources>

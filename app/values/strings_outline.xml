@@ -10,9 +10,7 @@
     <string name="ol_empty">No declarations in this file</string>
     <string name="ol_no_match">No matching declarations</string>
     <string name="ol_failed">Cannot read the structure: %1$s</string>
-    <string name="ol_unsupported">File structure is available for .java, .kt and .class files</string>
     <string name="ol_flowchart">Flow chart</string>
-    <string name="ol_flowchart_of">Flow chart of %1$s</string>
     <string name="ol_flowchart_failed">Cannot build the flow chart: %1$s</string>
     <string name="ol_flowchart_none">This method has no body</string>
     <string name="ol_copy_mermaid">Copy Mermaid source</string>

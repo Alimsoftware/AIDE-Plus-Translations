@@ -4,7 +4,6 @@
     <string name="share_discover">Discover</string>
     <string name="share_all_tags">All tags</string>
     <string name="share_tags">Filter tags</string>
-    <string name="share_search_tags">Search tags</string>
     <string name="share_loading">Loading…</string>
     <string name="share_empty">No projects to show</string>
     <string name="share_empty_hint">Try another search, refresh, or switch to Discover.</string>
@@ -13,8 +12,6 @@
     <string name="share_rate_limit">GitHub rate limit or access restriction. Retry in %1$d seconds.</string>
     <string name="share_offline">Network unavailable. Tap here to retry.</string>
     <string name="share_invalid">Invalid index data or unsupported format.</string>
-    <string name="share_count">%1$d projects · Tap to refresh</string>
-    <string name="share_count_more">%1$d projects · Scroll or tap for more</string>
     <string name="share_cached">Cached · %1$s</string>
     <string name="share_incomplete">%1$s · GitHub returned partial results</string>
     <string name="share_search">Search projects</string>
@@ -28,16 +25,12 @@
     <string name="share_https_required">Enter a valid HTTPS address without credentials.</string>
     <string name="share_details">Project details</string>
     <string name="share_row_title">%1$s · %2$s</string>
-    <string name="share_stars">★ %1$d</string>
     <string name="share_author">Author: %1$s</string>
     <string name="share_example">Example data only; not an importable project.</string>
     <string name="share_unavailable">This repository is currently unavailable.</string>
     <string name="share_archived">Archived repository</string>
-    <string name="share_info">%1$s · %2$s · ★ %3$d\nUpdated: %4$s\nLicense: %5$s\nBranch / tag: %6$s\nMinimum SDK: %7$s</string>
     <string name="share_default_branch">Repository default</string>
     <string name="share_unknown">Not specified</string>
-    <string name="share_tag_values">Tags: %1$s</string>
-    <string name="share_added">Added: %1$s</string>
     <string name="share_no_description">No description provided.</string>
     <string name="share_screenshots">Screenshots</string>
     <string name="share_screenshot">Screenshot %1$d</string>

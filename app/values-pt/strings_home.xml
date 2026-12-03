@@ -9,5 +9,4 @@
     <string name="home_menu_home">Início</string>
     <string name="home_skip_title">Abrir editor ao iniciar</string>
     <string name="home_skip_summary">Pular a página inicial ao abrir pelo launcher</string>
-    <string name="setup_title">Configuração inicial</string>
 </resources>

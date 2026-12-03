@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pw_mode_root">Root</string>
+    <string name="pw_mode_shizuku">Shizuku</string>
+    <string name="pw_mode_file">direktes Lesen/Schreiben</string>
+    <string name="pw_mode_saf">in der Systemdateiauswahl freigegebener Ordner</string>
+    <string name="pw_setting_title">Schreibmethode für neue Projekte</string>
+    <string name="pw_setting_summary">Automatisch versucht nacheinander Root, Shizuku, direktes Lesen/Schreiben und den in der Systemdateiauswahl freigegebenen Ordner. Es werden nur bereits erteilte Rechte genutzt, es erscheint keine Anfrage.</string>
+    <string name="pw_choose">Schreibmethode wählen</string>
+    <string name="pw_status">Schreibmethode: %1$s</string>
+    <string name="pw_status_auto">Schreibmethode: %1$s (automatisch)</string>
+    <string name="pw_status_checking">Schreibmethode: wird geprüft…</string>
+    <string name="pw_status_unavailable">Schreibmethode: keine verfügbar, für den Grund tippen</string>
+    <string name="pw_status_authorizing">Schreibmethode: warte auf Freigabe…</string>
+    <string name="pw_request">Freigeben</string>
+    <string name="pw_request_root">Root freigeben</string>
+    <string name="pw_authorize_failed">%1$s wurde nicht freigegeben: abgelehnt, keine Antwort oder nicht verfügbar</string>
+    <string name="pw_unavailable_title">In diesen Ordner kann nicht geschrieben werden</string>
+    <string name="pw_unavailable_intro">Für %1$s ist keine Schreibmethode verfügbar:</string>
+    <string name="pw_unavailable_item">• %1$s: %2$s</string>
+    <string name="pw_next">Mögliche Schritte:</string>
+    <string name="pw_next_item">• %1$s</string>
+    <string name="pw_reason_root_not_granted">Root wurde dieser App noch nicht erlaubt</string>
+    <string name="pw_reason_shizuku_not_running">der Dienst läuft nicht</string>
+    <string name="pw_reason_shizuku_not_granted">diese App ist nicht autorisiert</string>
+    <string name="pw_reason_no_path">der Ort hat keinen Dateipfad</string>
+    <string name="pw_reason_no_tree">der Ordner wurde nicht in der Systemdateiauswahl gewählt</string>
+    <string name="pw_reason_tree_read_only">die Freigabe ist abgelaufen oder der Anbieter erlaubt kein Schreiben</string>
+    <string name="pw_reason_not_writable">der Ordner fehlt oder ist nicht beschreibbar</string>
+    <string name="pw_reason_app_cannot_access">Schreiben gelingt, aber diese App könnte die Dateien danach nicht lesen</string>
+    <string name="pw_reason_timeout">keine Antwort innerhalb der Zeit</string>
+    <string name="pw_reason_failed">Fehler: %1$s</string>
+    <string name="pw_step_all_files">„Zugriff auf alle Dateien“ für AIDE+ erlauben</string>
+    <string name="pw_step_pick">Den Ordner einmal über „Ordner durchsuchen“ (Systemdateiauswahl) wählen</string>
+    <string name="pw_step_pick_again">Den Ordner erneut über „Ordner durchsuchen“ wählen oder einen anderen nehmen</string>
+    <string name="pw_step_shizuku">Shizuku starten und AIDE+ darin autorisieren</string>
+    <string name="pw_step_root">Unten „Freigeben“ wählen und AIDE+ im Root-Manager erlauben</string>
+    <string name="pw_step_auto">Schreibmethode wieder auf automatisch stellen</string>
+    <string name="pw_use_app_workspace">App-Arbeitsbereich</string>
+    <string name="pw_saf_created">Projekt in den gewählten Ordner geschrieben. Bearbeitet und gebaut wird die lokale Kopie %1$s; Änderungen lassen sich in der Projektinfo auf dem Startbildschirm zurückschreiben.</string>
+    <string name="pw_link_section">Quellordner</string>
+    <string name="pw_write_back">Änderungen zurückschreiben</string>
+    <string name="pw_write_back_start">Zurückschreiben</string>
+    <string name="pw_write_back_checking">Änderungen werden verglichen…</string>
+    <string name="pw_write_back_progress">Zurückschreiben %1$d / %2$d</string>
+    <string name="pw_write_back_none">Keine Änderungen zum Zurückschreiben</string>
+    <string name="pw_write_back_note">Im Quellordner wird nie etwas gelöscht. Build-Ausgaben, .git und local.properties werden nicht geschrieben.</string>
+    <string name="pw_write_back_overwrite">Auch diese Dateien überschreiben</string>
+    <string name="pw_write_back_failed_title">Einige Dateien wurden nicht geschrieben</string>
+    <string name="pw_write_back_more">und %1$d weitere</string>
+    <string name="pw_write_back_gone">Das Projekt ist im Quellordner nicht mehr vorhanden (verschoben oder gelöscht).</string>
+    <string name="pw_write_back_denied">Der Zugriff auf den Quellordner ist abgelaufen oder erlaubt kein Schreiben. Wählen Sie denselben Ordner erneut, um ihn freizugeben.</string>
+    <string name="pw_write_back_reauthorize">Ordner wählen</string>
+    <string name="pw_write_back_wrong_directory">Das ist nicht der ursprüngliche Quellordner; es wurde nichts geändert.</string>
+    <plurals name="pw_write_back_changed">
+        <item quantity="one">%d geänderte Datei wird geschrieben.</item>
+        <item quantity="other">%d geänderte Dateien werden geschrieben.</item>
+    </plurals>
+    <plurals name="pw_write_back_conflicts">
+        <item quantity="one">%d Datei wurde auch im Quellordner geändert und wird übersprungen:</item>
+        <item quantity="other">%d Dateien wurden auch im Quellordner geändert und werden übersprungen:</item>
+    </plurals>
+    <plurals name="pw_write_back_deleted">
+        <item quantity="one">%d Datei wurde lokal gelöscht; im Quellordner bleibt sie erhalten.</item>
+        <item quantity="other">%d Dateien wurden lokal gelöscht; im Quellordner bleiben sie erhalten.</item>
+    </plurals>
+    <plurals name="pw_write_back_done">
+        <item quantity="one">%d Datei zurückgeschrieben</item>
+        <item quantity="other">%d Dateien zurückgeschrieben</item>
+    </plurals>
+    <string-array name="pw_mode_entries">
+        <item>Automatisch (Root → Shizuku → direkt → Dateiauswahl)</item>
+        <item>Root</item>
+        <item>Shizuku</item>
+        <item>Direktes Lesen/Schreiben</item>
+        <item>In der Systemdateiauswahl freigegebener Ordner</item>
+    </string-array>
+</resources>

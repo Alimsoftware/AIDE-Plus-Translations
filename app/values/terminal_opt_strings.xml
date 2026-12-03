@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="terminal_session_starting">Starting terminal…</string>
+    <string name="terminal_restart_failed_reason">Could not restart terminal: %1$s</string>
+    <string name="terminal_environment_fallback">Environment %1$s no longer exists; the system shell was used instead</string>
+    <string name="terminal_link_confirm_title">Open this link?</string>
+    <string name="terminal_link_confirm_message">The link text differs from where it leads.\n\nShown as: %1$s\nOpens: %2$s</string>
+    <string name="terminal_link_confirm_message_no_text">This link opens:\n%1$s</string>
+    <string name="terminal_link_copy_address">Copy address</string>
+    <plurals name="terminal_paste_confirm_title">
+        <item quantity="one">Paste %d line?</item>
+        <item quantity="other">Paste %d lines?</item>
+    </plurals>
+    <string name="terminal_paste_confirm_message">Each line break runs like pressing Enter, so the shell may run these lines as commands:\n\n%1$s</string>
+    <string name="terminal_paste_confirm_paste">Paste</string>
+    <string name="terminal_confirm_links">Confirm before opening terminal links</string>
+    <string name="terminal_confirm_multiline_paste">Confirm before pasting multiple lines</string>
+    <string name="terminal_error_replacing">This environment is being reset or replaced. Try again when it finishes.</string>
+    <string name="terminal_error_busy">This environment is in use. Close its terminal sessions and wait for other operations to finish.</string>
+    <string name="terminal_error_system_shell">The system shell is unavailable.</string>
+    <string name="terminal_error_proot">The PRoot runtime is missing from this installation (unsupported CPU architecture or an incomplete install).</string>
+    <string name="terminal_error_rootfs_missing">The environment files are missing. Reset or reinstall the environment.</string>
+    <string name="terminal_error_no_space">Not enough free storage.</string>
+    <string name="terminal_error_no_space_detail">Not enough free storage: about %1$s is needed, %2$s is available.</string>
+    <string name="terminal_error_network_unavailable">Could not reach the server. Check the network connection.</string>
+    <string name="terminal_error_network">The connection was interrupted. Retry to resume the download.</string>
+    <string name="terminal_error_timeout">The server did not respond in time. Try again later.</string>
+    <string name="terminal_error_http">The server returned an error (HTTP %1$s).</string>
+    <string name="terminal_error_checksum">The downloaded file is damaged (checksum mismatch) and was discarded. Download it again.</string>
+    <string name="terminal_error_offline_archive">No complete downloaded package is available for offline installation.</string>
+    <string name="terminal_environment_disk_calculating">Storage used: calculating…</string>
+    <string name="terminal_environment_disk_used">Storage used: %1$s</string>
+    <string name="terminal_environment_disk_apt_cache">apt cache: %1$s</string>
+    <string name="terminal_environment_clean_apt_cache">Clear apt cache</string>
+    <string name="terminal_environment_clean_apt_cache_message">Delete the packages apt downloaded in %1$s (var/cache/apt/archives/*.deb) and unfinished package list downloads? Installed software is not affected.</string>
+    <string name="terminal_environment_clean_apt_cache_action">Clear</string>
+    <string name="terminal_environment_clean_apt_cache_done">Freed %1$s</string>
+</resources>

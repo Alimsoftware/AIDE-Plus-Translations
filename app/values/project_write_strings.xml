@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pw_mode_root">root</string>
+    <string name="pw_mode_shizuku">Shizuku</string>
+    <string name="pw_mode_file">direct read/write</string>
+    <string name="pw_mode_saf">directory granted in the system file picker</string>
+    <string name="pw_setting_title">Write method for new projects</string>
+    <string name="pw_setting_summary">Automatic tries root, Shizuku, direct read/write and then the directory granted in the system file picker. Only access you have already granted is used; no permission prompt is shown.</string>
+    <string name="pw_choose">Choose write method</string>
+    <string name="pw_status">Write method: %1$s</string>
+    <string name="pw_status_auto">Write method: %1$s (automatic)</string>
+    <string name="pw_status_checking">Write method: checking…</string>
+    <string name="pw_status_unavailable">Write method: none available, tap for the reason</string>
+    <string name="pw_status_authorizing">Write method: waiting for authorization…</string>
+    <string name="pw_request">Authorize</string>
+    <string name="pw_request_root">Authorize root</string>
+    <string name="pw_authorize_failed">%1$s was not authorized: it was refused, did not respond or is not available</string>
+    <string name="pw_unavailable_title">Cannot write to this location</string>
+    <string name="pw_unavailable_intro">No write method works for %1$s:</string>
+    <string name="pw_unavailable_item">• %1$s: %2$s</string>
+    <string name="pw_next">What you can do:</string>
+    <string name="pw_next_item">• %1$s</string>
+    <string name="pw_reason_root_not_granted">root has not been granted to this app</string>
+    <string name="pw_reason_shizuku_not_running">the service is not running</string>
+    <string name="pw_reason_shizuku_not_granted">this app is not authorized</string>
+    <string name="pw_reason_no_path">the location has no file path</string>
+    <string name="pw_reason_no_tree">the directory was not chosen in the system file picker</string>
+    <string name="pw_reason_tree_read_only">the grant has expired or the provider does not allow writing</string>
+    <string name="pw_reason_not_writable">the directory does not exist or is not writable</string>
+    <string name="pw_reason_app_cannot_access">writing works, but this app could not read the files afterwards</string>
+    <string name="pw_reason_timeout">no response in time</string>
+    <string name="pw_reason_failed">error: %1$s</string>
+    <string name="pw_step_all_files">Allow “All files access” for AIDE+</string>
+    <string name="pw_step_pick">Choose the directory once with “Browse folders” (system file picker)</string>
+    <string name="pw_step_pick_again">Choose the directory again with “Browse folders”, or choose another one</string>
+    <string name="pw_step_shizuku">Start Shizuku and authorize AIDE+ in it</string>
+    <string name="pw_step_root">Use “Authorize” below and allow AIDE+ in the root manager</string>
+    <string name="pw_step_auto">Set the write method back to automatic</string>
+    <string name="pw_use_app_workspace">Use app workspace</string>
+    <string name="pw_saf_created">Project written to the chosen directory. The local copy used for editing and building is %1$s; write changes back from the project info on the home screen.</string>
+    <string name="pw_link_section">Source directory</string>
+    <string name="pw_write_back">Write changes back</string>
+    <string name="pw_write_back_start">Write back</string>
+    <string name="pw_write_back_checking">Comparing changes…</string>
+    <string name="pw_write_back_progress">Writing back %1$d / %2$d</string>
+    <string name="pw_write_back_none">Nothing to write back</string>
+    <string name="pw_write_back_note">Files in the source directory are never deleted. Build output, .git and local.properties are not written.</string>
+    <string name="pw_write_back_overwrite">Overwrite these files too</string>
+    <string name="pw_write_back_failed_title">Some files were not written</string>
+    <string name="pw_write_back_more">and %1$d more</string>
+    <string name="pw_write_back_gone">The project no longer exists in the source directory (moved or deleted).</string>
+    <string name="pw_write_back_denied">Access to the source directory has expired or does not allow writing. Choose the same directory again to allow it.</string>
+    <string name="pw_write_back_reauthorize">Choose directory</string>
+    <string name="pw_write_back_wrong_directory">This is not the original source directory; nothing was changed.</string>
+    <plurals name="pw_write_back_changed">
+        <item quantity="one">%d changed file will be written.</item>
+        <item quantity="other">%d changed files will be written.</item>
+    </plurals>
+    <plurals name="pw_write_back_conflicts">
+        <item quantity="one">%d file was also changed in the source directory and is skipped:</item>
+        <item quantity="other">%d files were also changed in the source directory and are skipped:</item>
+    </plurals>
+    <plurals name="pw_write_back_deleted">
+        <item quantity="one">%d file was deleted locally; it stays in the source directory.</item>
+        <item quantity="other">%d files were deleted locally; they stay in the source directory.</item>
+    </plurals>
+    <plurals name="pw_write_back_done">
+        <item quantity="one">%d file written back</item>
+        <item quantity="other">%d files written back</item>
+    </plurals>
+    <string-array name="pw_mode_entries">
+        <item>Automatic (root → Shizuku → direct → file picker)</item>
+        <item>root</item>
+        <item>Shizuku</item>
+        <item>Direct read/write</item>
+        <item>Directory granted in the system file picker</item>
+    </string-array>
+</resources>

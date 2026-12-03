@@ -29,7 +29,6 @@
     <string name="split_apk_merge">Zusammenführen und signieren</string>
     <string name="split_apk_merging">Wird zusammengeführt…</string>
     <string name="split_apk_signing_progress">Wird signiert…</string>
-    <string name="split_apk_done">Zusammengeführte APK</string>
     <string name="split_apk_done_detail">%1$s · signiert mit %2$s</string>
     <string name="split_apk_install">Installieren</string>
     <string name="split_apk_removed">Beim Zusammenführen entfernt</string>

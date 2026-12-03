@@ -25,7 +25,7 @@
     <string name="compose_preview_compile_failed">编译失败，保留上一次能运行的预览。点按错误可跳到对应行。</string>
     <string name="compose_preview_needs_full_build">%1$s 在上次构建后有修改，预览中的资源、清单或依赖可能不是最新的，请完整构建一次。</string>
     <string name="compose_preview_incremental_unavailable">无法编译预览（%1$s），显示上次构建的结果。</string>
-    <string name="compose_preview_need_compiler">请在设置中开启 ECJ 和 Kotlin 编译</string>
+    <string name="compose_preview_need_compiler">请在设置中开启 Kotlin 编译</string>
     <string name="compose_preview_not_in_module">文件不在模块的源码目录中</string>
     <string name="compose_preview_engine_unavailable">代码分析服务未连接</string>
 </resources>

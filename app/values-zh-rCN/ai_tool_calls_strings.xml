@@ -15,6 +15,5 @@
     <string name="ai_calls_previous">上一页</string>
     <string name="ai_calls_next">下一页</string>
     <string name="ai_calls_copy_section">复制完整内容</string>
-    <string name="ai_calls_item_summary">%1$s · %2$s</string>
     <string name="ai_calls_copy_failed">无法复制此内容，仍可通过翻页完整查看。</string>
 </resources>

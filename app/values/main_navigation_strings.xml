@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="main_no_handler_for_type">No app can open files of type %1$s</string>
+    <string name="main_open_files_title">Open files</string>
+    <string name="main_close_files_action">Close files…</string>
+    <string name="main_close_files_title">Close files</string>
+</resources>

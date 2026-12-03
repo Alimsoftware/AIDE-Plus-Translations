@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="terminal_session_starting">Terminal wird gestartet…</string>
+    <string name="terminal_restart_failed_reason">Terminal konnte nicht neu gestartet werden: %1$s</string>
+    <string name="terminal_environment_fallback">Umgebung %1$s existiert nicht mehr; stattdessen wurde die System-Shell verwendet</string>
+    <string name="terminal_link_confirm_title">Diesen Link öffnen?</string>
+    <string name="terminal_link_confirm_message">Der Linktext weicht vom Ziel ab.\n\nAngezeigt: %1$s\nÖffnet: %2$s</string>
+    <string name="terminal_link_confirm_message_no_text">Dieser Link öffnet:\n%1$s</string>
+    <string name="terminal_link_copy_address">Adresse kopieren</string>
+    <plurals name="terminal_paste_confirm_title">
+        <item quantity="one">%d Zeile einfügen?</item>
+        <item quantity="other">%d Zeilen einfügen?</item>
+    </plurals>
+    <string name="terminal_paste_confirm_message">Jeder Zeilenumbruch wirkt wie die Eingabetaste, die Shell führt diese Zeilen daher womöglich als Befehle aus:\n\n%1$s</string>
+    <string name="terminal_paste_confirm_paste">Einfügen</string>
+    <string name="terminal_confirm_links">Vor dem Öffnen von Terminal-Links bestätigen</string>
+    <string name="terminal_confirm_multiline_paste">Vor dem Einfügen mehrerer Zeilen bestätigen</string>
+    <string name="terminal_error_replacing">Diese Umgebung wird gerade zurückgesetzt oder ersetzt. Versuche es nach Abschluss erneut.</string>
+    <string name="terminal_error_busy">Diese Umgebung wird verwendet. Schließe ihre Terminalsitzungen und warte, bis andere Vorgänge abgeschlossen sind.</string>
+    <string name="terminal_error_system_shell">Die System-Shell ist nicht verfügbar.</string>
+    <string name="terminal_error_proot">Die PRoot-Laufzeitbibliothek fehlt in dieser Installation (nicht unterstützte CPU-Architektur oder unvollständige Installation).</string>
+    <string name="terminal_error_rootfs_missing">Die Dateien der Umgebung fehlen. Setze die Umgebung zurück oder installiere sie neu.</string>
+    <string name="terminal_error_no_space">Nicht genügend freier Speicher.</string>
+    <string name="terminal_error_no_space_detail">Nicht genügend freier Speicher: etwa %1$s werden benötigt, %2$s sind verfügbar.</string>
+    <string name="terminal_error_network_unavailable">Der Server ist nicht erreichbar. Prüfe die Netzwerkverbindung.</string>
+    <string name="terminal_error_network">Die Verbindung wurde unterbrochen. Erneut versuchen setzt den Download fort.</string>
+    <string name="terminal_error_timeout">Der Server hat nicht rechtzeitig geantwortet. Versuche es später erneut.</string>
+    <string name="terminal_error_http">Der Server hat einen Fehler gemeldet (HTTP %1$s).</string>
+    <string name="terminal_error_checksum">Die heruntergeladene Datei ist beschädigt (Prüfsumme stimmt nicht) und wurde verworfen. Lade sie erneut herunter.</string>
+    <string name="terminal_error_offline_archive">Für die Offline-Installation ist kein vollständig heruntergeladenes Paket vorhanden.</string>
+    <string name="terminal_environment_disk_calculating">Belegter Speicher: wird berechnet…</string>
+    <string name="terminal_environment_disk_used">Belegter Speicher: %1$s</string>
+    <string name="terminal_environment_disk_apt_cache">apt-Cache: %1$s</string>
+    <string name="terminal_environment_clean_apt_cache">apt-Cache leeren</string>
+    <string name="terminal_environment_clean_apt_cache_message">Die von apt in %1$s heruntergeladenen Pakete (var/cache/apt/archives/*.deb) und unvollständige Paketlisten-Downloads löschen? Installierte Software bleibt erhalten.</string>
+    <string name="terminal_environment_clean_apt_cache_action">Leeren</string>
+    <string name="terminal_environment_clean_apt_cache_done">%1$s freigegeben</string>
+</resources>

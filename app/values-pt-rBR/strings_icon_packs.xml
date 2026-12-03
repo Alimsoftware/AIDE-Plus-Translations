@@ -16,8 +16,6 @@
     <string name="icon_packs_export">Exportar ícone</string>
     <string name="icon_packs_directory">Diretório de destino</string>
     <string name="icon_packs_filename">Nome do recurso Android</string>
-    <string name="icon_packs_size">Tamanho (1–2048 dp / px)</string>
-    <string name="icon_packs_color">Cor monocromática (#RRGGBB); as cores existentes são mantidas</string>
     <string name="icon_packs_export_notice">A licença também é exportada (assets/icon-licenses para recursos Android; licenses nos demais diretórios). Recursos não compatíveis com Vector exigem SVG ou PNG. SVG não pode ficar em res/drawable.</string>
     <string name="icon_packs_overwrite">O ícone ou a licença já existe. Substituir os dois arquivos?</string>
     <string name="icon_packs_saved">Ícone: %1$s\nLicença: %2$s</string>

@@ -45,7 +45,6 @@
     <string name="hm_detail_installed">Instalado em</string>
     <string name="hm_detail_sha256">SHA-256</string>
     <string name="hm_plugin_uninstall">Desinstalar</string>
-    <string name="hm_plugin_uninstall_confirm">Desinstalar %1$s? Os dados também serão excluídos.</string>
     <string name="hm_plugin_confirm_upgrade">%1$s → %2$s</string>
     <string name="hm_plugin_warning">Os plugins são executados com todas as permissões do AIDE+ e podem ler e alterar seus projetos e arquivos. Instale apenas plugins de fontes de confiança.</string>
     <string name="hm_plugin_confirm_title">Instalar plugin?</string>

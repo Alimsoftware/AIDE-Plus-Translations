@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="plugin_conflict_summary">Some features conflict with %1$s and were skipped: %2$s</string>
+    <string name="plugin_conflict_separator">", "</string>
+    <string name="plugin_conflict_more">%1$s and %2$d more</string>
+    <string name="plugin_conflict_owner_builtin">built-in features</string>
+    <string name="plugin_conflict_section">Conflicts</string>
+    <string name="plugin_conflict_import_hint">Conflicting items are skipped when the plugin loads. Which handler a file type uses can be changed later in File types and handlers.</string>
+    <string name="plugin_conflict_shared_section">Shared file types</string>
+    <string name="plugin_conflict_shared_hint">Both handle these files; nothing is skipped. Which one is primary can be changed later in File types and handlers.</string>
+    <string name="plugin_conflict_kind_language">language %1$s</string>
+    <string name="plugin_conflict_kind_language_file">highlighting of %1$s</string>
+    <string name="plugin_conflict_kind_preview">preview %1$s</string>
+    <string name="plugin_conflict_kind_markdown">Markdown extension %1$s</string>
+    <string name="plugin_conflict_kind_markdown_asset">Markdown file %1$s</string>
+    <string name="plugin_conflict_kind_build_task">build task %1$s</string>
+    <string name="plugin_conflict_kind_project_action">project action %1$s</string>
+    <string name="plugin_conflict_kind_file_action">file action %1$s</string>
+    <string name="plugin_conflict_kind_goto">Go to source %1$s</string>
+    <string name="plugin_conflict_kind_settings_action">settings action %1$s</string>
+    <string name="plugin_conflict_kind_language_server">language server %1$s</string>
+    <string name="plugin_conflict_kind_language_server_file">language service for %1$s</string>
+    <string name="plugin_conflict_kind_decompiler">decompiler %1$s</string>
+    <string name="plugin_conflict_kind_template">project template %1$s</string>
+    <string name="plugin_conflict_kind_learning">learning entry %1$s</string>
+    <string name="plugin_conflict_kind_guided">guided session %1$s</string>
+    <string name="plugin_conflict_owner_items">%1$s: %2$s</string>
+    <string name="plugin_conflict_group_separator">"; "</string>
+    <string name="file_handlers_title">File types and handlers</string>
+    <string name="file_handlers_summary">Choose whether a built-in feature or a plugin highlights, analyses, formats and previews each file type</string>
+    <string name="file_handlers_search">Search file types</string>
+    <string name="file_handlers_show_all">Show all file types</string>
+    <string name="file_handlers_reset_all">Reset all to default</string>
+    <string name="file_handlers_reset_all_confirm">Clear every choice made on this page? Each file type goes back to its default handlers.</string>
+    <string name="file_handlers_reset">Reset to default</string>
+    <string name="file_handlers_group_other">Other</string>
+    <string name="file_handlers_aspect_highlight">Highlighting</string>
+    <string name="file_handlers_aspect_lsp">Language service</string>
+    <string name="file_handlers_aspect_format">Formatting</string>
+    <string name="file_handlers_aspect_editor_preview">Editor preview</string>
+    <string name="file_handlers_aspect_file_preview">File preview</string>
+    <string name="file_handlers_aspect_line">%1$s: %2$s</string>
+    <string name="file_handlers_builtin">Built-in</string>
+    <string name="file_handlers_builtin_engine">No plugin language service (use built-in)</string>
+    <string name="file_handlers_lsp_format">Language server (%1$s)</string>
+    <string name="file_handlers_by">%1$s (%2$s)</string>
+    <string name="file_handlers_follow_default">Default: %1$s</string>
+    <string name="file_handlers_customized">Customized</string>
+    <string name="file_handlers_choose_title">%2$s for %1$s</string>
+    <string name="file_handlers_empty">No file type to choose a handler for</string>
+    <string name="file_handlers_empty_message">Only file types with a plugin involved or several candidates are listed. Turn on Show all file types to see every type.</string>
+    <string name="file_handlers_empty_search">No matching file types</string>
+    <string name="file_handlers_reopen_hint">The change applies to files opened from now on</string>
+    <string name="file_handlers_preview_with">Preview with…</string>
+    <plurals name="file_handlers_types">
+        <item quantity="one">%d file type</item>
+        <item quantity="other">%d file types</item>
+    </plurals>
+    <plurals name="file_handlers_customized_count">
+        <item quantity="one">%d customized</item>
+        <item quantity="other">%d customized</item>
+    </plurals>
+</resources>

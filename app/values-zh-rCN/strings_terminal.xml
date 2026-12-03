@@ -2,8 +2,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="terminal_title">终端</string>
     <string name="terminal_process_failed">无法启动终端：%1$s</string>
-    <string name="terminal_environment_active">当前环境：%1$s</string>
-    <string name="terminal_environment_shells">Shell 与环境</string>
     <string name="terminal_environment_termux">Termux 软件包</string>
     <string name="terminal_environment_system_shell">系统 Shell</string>
     <string name="terminal_environment_ubuntu_jammy">Ubuntu 22.04 LTS</string>
@@ -12,13 +10,8 @@
     <string name="terminal_environment_debian_trixie">Debian 13 Trixie</string>
     <string name="terminal_environment_archlinux_current">Arch Linux（当前）</string>
     <string name="terminal_environment_linux">Linux 发行版</string>
-    <string name="terminal_environment_current">当前</string>
-    <string name="terminal_environment_switch">切换</string>
-    <string name="terminal_environment_open">打开</string>
     <string name="terminal_environment_download_termux">下载官方 Termux 软件包</string>
-    <string name="terminal_environment_download_linux">下载发行版</string>
     <string name="terminal_environment_installed">已安装：%1$s</string>
-    <string name="terminal_environment_downloading">正在下载：%1$s</string>
     <string name="terminal_environment_download_failed">下载失败：%1$s</string>
     <string name="terminal_environment_interrupted">上一次环境操作已中断</string>
     <string name="terminal_environment_remove_termux">删除 Termux 环境</string>
@@ -27,7 +20,6 @@
     <string name="terminal_environment_package_hint">软件包名称（可选）</string>
     <string name="terminal_environment_shell_path_hint">可执行 Shell 路径</string>
     <string name="terminal_environment_add_shell">添加 Shell</string>
-    <string name="terminal_environment_update">更新</string>
     <string name="terminal_environment_install">安装</string>
     <string name="terminal_environment_remove">删除</string>
     <string name="terminal_environment_error">终端环境错误</string>
@@ -37,26 +29,18 @@
     <string name="terminal_environment_action_remove">删除环境</string>
     <string name="terminal_environment_remove_shell">删除自定义 Shell</string>
     <string name="terminal_environment_remove_package">删除 Termux 软件包？</string>
-    <string name="terminal_environment_remove_all_packages">未填写软件包名称，仍要运行删除命令吗？</string>
     <string name="terminal_environment_confirm_remove_package">删除所选 Termux 软件包？</string>
     <string name="terminal_copy">复制</string>
     <string name="terminal_paste">粘贴</string>
     <string name="terminal_select_all">全选</string>
-    <string name="terminal_copy_visible">复制可见文本</string>
-    <string name="terminal_new_window">新建终端</string>
-    <string name="terminal_close_window">关闭终端</string>
     <string name="terminal_keyboard_title">键盘</string>
     <string name="terminal_keyboard_extra_keys">额外按键</string>
     <string name="terminal_keyboard_extra_keys_summary">自定义 Termux 风格额外按键行；每行换行输入，按键之间用空格分隔。</string>
     <string name="terminal_keyboard_extra_keys_hint">ESC / - HOME UP END PGUP&#10;TAB CTRL ALT LEFT DOWN RIGHT PGDN</string>
     <string name="terminal_keyboard_edit">编辑额外按键</string>
     <string name="terminal_keyboard_save">保存</string>
-    <string name="terminal_selection_start">选区起点</string>
-    <string name="terminal_selection_end">选区终点</string>
     <string name="terminal_new_session">新建会话</string>
     <string name="terminal_find">在终端中查找</string>
-    <string name="terminal_maximize_restore">最大化或还原终端</string>
-    <string name="terminal_minimize">最小化终端</string>
     <string name="terminal_settings">终端设置</string>
     <string name="terminal_resize_window">调整终端窗口高度</string>
     <string name="terminal_find_hint">在终端中查找</string>
@@ -74,10 +58,7 @@
     <string name="terminal_open_directory">在文件浏览器中打开目录</string>
     <string name="terminal_restart_session">重新启动会话</string>
     <string name="terminal_restart_failed">无法重新启动终端会话</string>
-    <string name="terminal_multiline_paste_title">粘贴多行内容？</string>
-    <string name="terminal_multiline_paste_message">剪贴板包含多行内容。是否将其发送到 Shell？</string>
     <string name="terminal_no_matches">没有匹配项</string>
-    <string name="terminal_window_settings">工具窗口与外观</string>
     <string name="terminal_default_environment">默认 Shell 或环境</string>
     <string name="terminal_start_directory">新会话目录</string>
     <string name="terminal_directory_project_root">当前项目根目录</string>
@@ -88,21 +69,15 @@
     <string name="terminal_scrollback_value">%1$d 行</string>
     <string name="terminal_extra_keys_visible">显示额外按键栏</string>
     <string name="terminal_more">更多终端操作</string>
-    <string name="terminal_restore_height">还原记忆高度</string>
     <string name="terminal_clear_screen">清屏</string>
-    <string name="terminal_clear_scrollback">清空回滚内容</string>
     <string name="terminal_cursor_style">光标样式</string>
-    <string name="terminal_cursor_style_summary">选择块状、下划线或竖线</string>
     <string name="terminal_cursor_block">块状</string>
     <string name="terminal_cursor_underline">下划线</string>
     <string name="terminal_cursor_bar">竖线</string>
     <string name="terminal_action_download">下载环境</string>
-    <string name="terminal_action_delete">删除环境</string>
     <string name="terminal_action_more">更多环境操作</string>
-    <string name="terminal_action_open">打开环境</string>
     <string name="terminal_action_info">环境详情</string>
     <string name="terminal_environment_details">环境详情</string>
-    <string name="terminal_environment_operation_progress">%1$s · %2$s</string>
     <string name="terminal_notification_channel">终端会话</string>
     <string name="terminal_notification_title">终端正在运行</string>
     <string name="terminal_notification_close_all">结束全部会话</string>
@@ -111,8 +86,6 @@
         <item quantity="other">%1$d 个终端会话正在运行</item>
     </plurals>
     <string name="terminal_collapse">收起终端</string>
-    <string name="terminal_expand_full">全屏</string>
-    <string name="terminal_expand_half">半屏</string>
     <string name="terminal_view_copy">复制</string>
     <string name="terminal_view_paste">粘贴</string>
     <string name="terminal_copy_all">复制全部输出</string>
@@ -128,7 +101,6 @@
     <string name="terminal_packages_update">更新软件源</string>
     <string name="terminal_packages_upgrade">升级全部软件包</string>
     <string name="terminal_section_appearance">外观</string>
-    <string name="terminal_section_session">会话</string>
     <string name="terminal_theme_with_termux_colors">%1$s + ~/.termux/colors.properties</string>
     <string name="terminal_config_overridden">由 ~/.termux/termux.properties 决定</string>
     <string name="terminal_font_smaller">缩小字体</string>
@@ -142,7 +114,6 @@
     <string name="terminal_environment_android_mksh">Android 系统 mksh</string>
     <string name="terminal_environment_default_badge">默认</string>
     <string name="terminal_environment_status_heading">状态</string>
-    <string name="terminal_environment_overview">默认环境：%1$s\nGradle 构建容器：%2$s</string>
     <string name="terminal_environment_default_summary">默认 · %1$s</string>
     <string name="terminal_environment_setup_gradle">一键配置 Gradle 构建环境</string>
     <string name="terminal_environment_setup_gradle_message">将在 %1$s 中打开终端：安装 JDK 17，在 ~/android-sdk 准备 Android SDK（平台与 build-tools 由 Android Gradle 插件在首次构建时下载），并让 Gradle 使用 AIDE+ 自带的 arm64 aapt2。\n\n同时把 %1$s 设为 Gradle 构建容器、在构建环境变量中加入 ANDROID_HOME，并开启 Gradle 命令构建。</string>
@@ -231,8 +202,6 @@
     <string name="terminal_cortex_warning">默认仍使用 PRoot，此开关只影响新启动的 Linux 命令。Cortex 需要专门适配的运行包，不能直接使用普通 Linux 镜像；它不是安全沙箱，也不提供完整 Linux 内核。Android 可能拒绝从应用目录执行，尤其是目标 API 29 及以上（AIDE+ 为 34）。不会申请 Root、降低目标 SDK 或静默回退。请下载或导入可信运行包，选择该实例后开启试用；关闭即可恢复 PRoot。</string>
     <string name="terminal_cortex_import">导入 Cortex 运行包（.tar.gz）</string>
     <string name="terminal_cortex_import_summary">将准备好的兼容运行包导入为可命名的 Linux 实例，不覆盖现有环境。</string>
-    <string name="terminal_cortex_import_done">运行包已导入。请选择 已导入的实例 作为终端或构建环境，再开启试验开关；不保证当前设备能够执行。</string>
-    <string name="terminal_cortex_import_failed">Cortex 导入失败：%1$s</string>
     <string name="terminal_cortex_exists">目标环境已存在，不会覆盖。请使用其它实例名称。</string>
     <string name="terminal_cortex_environment">Cortex Ubuntu（试验）</string>
     <string name="terminal_cortex_download">Cortex Ubuntu（试验，Cortex %1$s，下载 %2$s）</string>
@@ -264,6 +233,10 @@
     <string name="terminal_shell_auto">环境默认</string>
     <string name="terminal_shell_value">%1$s · 对新会话生效</string>
     <string name="terminal_shell_missing">%1$s · 本环境未安装</string>
+    <string name="terminal_shell_auto_value">环境默认（%1$s）</string>
+    <string name="terminal_shell_will_install">%1$s · 下次新建会话时自动安装</string>
+    <string name="terminal_shell_installing">这个环境里还没有 %1$s，正在安装，按 Ctrl+C 可以跳过。</string>
+    <string name="terminal_shell_install_failed">%1$s 没有装上，先用其他 Shell。在终端设置里重新选择 %1$s 可以再试。</string>
     <string name="terminal_package_mirror">软件源镜像</string>
     <string name="terminal_package_mirror_summary">%1$s · 新装的环境自动使用</string>
     <string name="terminal_package_mirror_official">官方源</string>

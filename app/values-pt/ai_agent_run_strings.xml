@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ai_agent_allow_session">Permitir nesta conversa</string>
+    <string name="ai_agent_continue">Continuar</string>
+    <string name="ai_agent_retry">Repetir</string>
+    <string name="ai_agent_continue_failed">Não é possível continuar esta rodada.</string>
+    <string name="ai_agent_status_requesting">Passo %1$d/%2$d · aguardando o modelo…</string>
+    <string name="ai_agent_status_streaming">Passo %1$d/%2$d · recebendo a resposta…</string>
+    <string name="ai_agent_status_thinking">Passo %1$d/%2$d · pensando…</string>
+    <string name="ai_agent_status_tool">Passo %1$d/%2$d · executando %3$s</string>
+    <string name="ai_agent_status_continuing">Resposta cortada ou vazia, pedindo ao modelo que continue…</string>
+    <string name="ai_agent_status_compacting">Compactando a conversa…</string>
+    <string name="ai_agent_stop_truncated">A resposta continuou cortada no limite de saída mesmo após continuar. Toque em Continuar ou aumente o limite de saída nas configurações do modelo.</string>
+    <string name="ai_agent_stop_empty">O modelo retornou respostas vazias. Toque em Continuar para perguntar de novo ou tente outro modelo.</string>
+    <string name="ai_agent_stop_filtered">O provedor interrompeu esta resposta (filtro de conteúdo ou segurança).</string>
+    <string name="ai_agent_stop_interrupted">Esta rodada foi interrompida porque o app foi fechado.</string>
+</resources>

@@ -58,9 +58,6 @@
     <string name="logcat_shizuku_start_failed">无法启动 Shizuku 日志服务: %1$s</string>
     <string name="logcat_shizuku_read_failed">Shizuku 日志读取失败: %1$s</string>
     <string name="logcat_process_exited">日志进程已退出（状态 %1$d）</string>
-    <string name="file_log_overlay_close">关闭悬浮窗</string>
-    <string name="file_log_overlay_open">开启悬浮窗</string>
-    <string name="file_log_overlay_path">修改悬浮窗日志路径</string>
     <string name="git_commit_action">提交…</string>
     <string name="git_discard_action">丢弃…</string>
     <string name="trainer_show_errors">显示错误</string>
@@ -93,8 +90,8 @@
     <string name="api_added">在 API %1$d 中添加</string>
     <string name="api_deprecated">在 API %1$d 中弃用</string>
     <string name="api_removed">在 API %1$d 中移除</string>
+    <string name="completion_view_full">查看完整内容</string>
     <string name="completion_view_docs">查看文档</string>
-    <string name="kotlin_no_fix">光标所在行没有可用的 Kotlin 修复</string>
     <string name="logs_compressing">压缩日志中</string>
     <string name="app_main_activity_missing">应用程序已成功安装，但找不到主活动</string>
     <string name="app_install_failed">安装失败</string>
@@ -117,10 +114,6 @@
     <string name="crash_share">分享</string>
     <string name="crash_share_image">分享图片</string>
     <string name="crash_logs_saved">异常日志保存在 %1$s 目录</string>
-    <string name="log_inject_title">注入日志工具</string>
-    <string name="log_inject_done">已注入日志工具</string>
-    <string name="log_inject_failed">注入失败</string>
-    <string name="log_inject_error">注入失败：%1$s</string>
     <string name="errors_filter_errors">错误</string>
     <string name="errors_filter_warnings">警告</string>
     <string name="errors_filter_all">全部</string>
@@ -129,7 +122,6 @@
     <string name="module_kotlin_plugins_note">写入标准 Gradle 插件声明（plugins { id … }），Gradle 与 AIDE+ 编译行为一致；启用 Parcelize、kotlinx.serialization 时会补上所需的运行库依赖。</string>
     <string name="permission_notifications_required">为了前台服务，您需要手动为 %1$s 授予通知权限。点击确认后进入设置界面，选择 %1$s 并开启授权。</string>
     <string name="permission_all_files_required">为了访问您设备上的文件，您需要手动为 %1$s 授予所有文件访问权限。点击确认后进入设置界面，选择 %1$s 并开启授权。</string>
-    <string name="log_inject_message">正在给当前项目注入日志工具。\n\n注入完成后请自行检查 settings.gradle 与主模块 build.gradle 是否正确。\n\n默认在项目根目录解压名为 liblog 的 library 模块。生成前请确认根目录没有同名模块，否则可能导致打包失败。</string>
     <plurals name="module_dependencies_count">
         <item quantity="one">%1$d 个依赖 · 长按多选</item>
         <item quantity="other">%1$d 个依赖 · 长按多选</item>
@@ -202,11 +194,8 @@
         <item quantity="other">编译错误 %1$d 处</item>
     </plurals>
     <string name="build_errors_listed">%1$s（列出前 %2$d 处）</string>
+    <string name="build_aapt1_removal_notice">本次构建使用 aapt1，它将在下个版本移除。请在构建设置里打开“启用aapt2”。</string>
     <string name="build_aapt2_phase">AAPT2：资源编译与链接</string>
-    <string name="file_log_debug">调试 (D)</string>
-    <string name="file_log_warning">警告 (W)</string>
-    <string name="file_log_error">错误 (E)</string>
-    <string name="file_log_info">信息 (I)</string>
     <string name="project_library_added">已添加依赖库</string>
     <string-array name="maven_query_modes">
         <item>模糊搜索</item>
@@ -243,22 +232,7 @@
     <string name="files_create_class">创建类</string>
     <string name="java_main_method_missing">此项目中没有可运行的 main 方法！</string>
     <string name="build_error_clip_title">AIDE 构建错误</string>
-    <string name="ndk_project_native_code">此项目包含本机代码。</string>
     <string name="ndk_native_development">原生开发（C/C++）</string>
-    <string name="ndk_install_binaries">安装原生代码二进制包（C/C++）</string>
-    <string name="ndk_binaries_outdated">AIDE NDK Binaries 软件包已过时</string>
-    <string name="ndk_support_outdated">NDK Support 软件包已过时</string>
-    <string name="ndk_aide_outdated">AIDE 已过时</string>
-    <string name="ndk_install_support">安装原生代码支持（C/C++）</string>
-    <string name="ndk_download_support">下载原生代码支持（C/C++）</string>
-    <string name="ndk_insufficient_space">内部存储空间似乎不足，至少需要 200MB。是否仍要继续？</string>
-    <string name="ndk_install_urls">%1$s\n\n请使用下列网址安装：\n%2$s\n\n%3$s</string>
-    <string name="ndk_x86_unsupported">%1$s\n\n运行 Android 10 及以上版本的 x86 设备不支持原生开发。</string>
-    <string name="ndk_binaries_download_prompt">%1$s\n\n安装 AIDE NDK Binaries（适用于 Android 10+）和 AIDE NDK Support 后，即可使用 C、C++ 等语言构建应用。现在下载 AIDE NDK Binaries（适用于 Android 10+）吗？</string>
-    <string name="ndk_binaries_update_prompt">%1$s\n\nAIDE NDK Binaries（适用于 Android 10+）已过时。打开 Play 商店更新吗？</string>
-    <string name="ndk_support_update_prompt">%1$s\n\nAIDE NDK Support 已过时。打开 Play 商店更新吗？</string>
-    <string name="ndk_aide_update_prompt">%1$s\n\n您的 AIDE 版本已过时，不支持更新后的 AIDE NDK Support。打开 Play 商店更新吗？</string>
-    <string name="ndk_support_incomplete_prompt">%1$s\n\nAIDE NDK Support 未完全安装。打开它下载扩展文件吗？</string>
-    <string name="ndk_support_download_prompt">%1$s\n\n安装原生代码支持后，即可使用 C、C++ 等语言构建应用；安装后约占用 750MB 内部存储空间。现在下载支持包吗？</string>
+    <string name="ndk_install_prompt">此项目包含原生代码（C/C++），构建时需要 NDK，请在工具链管理中安装。</string>
     <string name="terminal_show">显示终端</string>
 </resources>

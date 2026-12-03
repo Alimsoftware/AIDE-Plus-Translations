@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="run_target_not_in_project">Diese Datei gehört nicht zu den Quellen des geöffneten Projekts und kann nicht ausgeführt werden</string>
+    <string name="run_target_not_ready">Das Projekt wird noch geladen. Versuche es gleich noch einmal</string>
+    <string name="run_target_downloading">Abhängigkeiten werden heruntergeladen. Führe das Programm nach dem Download erneut aus</string>
+    <string name="run_target_switch_title">Modul wechseln?</string>
+    <string name="run_target_switch_message">Diese Datei gehört zum Modul „%1$s“, von dem das geöffnete Modul „%2$s“ nicht abhängt. Sie wird daher nicht mitkompiliert. „%1$s“ öffnen und dort ausführen?</string>
+    <string name="run_target_switch_run">Wechseln und ausführen</string>
+    <string name="run_java_dex_missing">Nichts auszuführen: %1$s wurde nicht gefunden. Erstelle das Projekt erneut.</string>
+    <string name="run_java_copy_failed">Das Programm konnte nicht vorbereitet werden: %1$s</string>
+    <string name="run_java_class_missing">Die Klasse %1$s ist nicht im Build-Ergebnis. Prüfe, ob ihre Datei in einem Quellordner des geöffneten Projekts liegt, und erstelle neu.</string>
+    <string name="run_java_main_missing">Die Klasse %1$s hat keine ausführbare main-Methode.</string>
+    <string name="run_java_constructor_missing">Die main-Methode der Klasse %1$s ist eine Instanzmethode, aber es fehlt ein nicht privater Konstruktor ohne Parameter.</string>
+    <string name="run_java_abstract_class">Die Klasse %1$s ist abstrakt, ihre main-Instanzmethode kann nicht ausgeführt werden.</string>
+    <string name="run_java_arguments">Programmargumente</string>
+    <string name="run_java_arguments_hint">Durch Leerzeichen getrennt, Anführungszeichen erhalten Leerzeichen</string>
+    <string name="run_java_arguments_save">Speichern</string>
+    <string name="run_java_again">Erneut ausführen</string>
+</resources>

@@ -41,4 +41,16 @@
         <item quantity="one">+%d weitere Überladung</item>
         <item quantity="other">+%d weitere Überladungen</item>
     </plurals>
+    <string name="editor_copy_too_large">Die Auswahl ist zu groß für die Zwischenablage. Wähle weniger Text aus und versuche es erneut.</string>
+    <string name="editor_fold_gutter_title">Faltmarken neben den Zeilennummern</string>
+    <string name="editor_fold_gutter_summary">Wie in Android Studio: Zeilennummern sind rechtsbündig, und faltbare Blöcke zeigen zwischen Zeilennummern und Code einen Pfeil, nach unten wenn offen, nach rechts wenn gefaltet. Antippen faltet zu oder auf. Ein Block, dessen letzte Zeile nur die schließende Klammer enthält, wird zu einer Zeile gefaltet und als {…} angezeigt. Ausgeschaltet bleibt die Marke am Ende der ersten Blockzeile.</string>
+    <string name="editor_resource_gutter_title">Ressourcensymbole in der Leiste</string>
+    <string name="editor_resource_gutter_summary">Zeilen, die eine Bild- oder Farbressource verwenden (R.drawable, R.mipmap, R.color, @drawable/…, @color/…), zeigen links neben den Zeilennummern ein Vorschaubild oder Farbfeld. Antippen öffnet die Ressource. Es werden nur Ressourcen aus dem res-Ordner des aktuellen Moduls angezeigt.</string>
+    <string name="editor_run_gutter_title">Ausführen-Schaltflächen in der Leiste</string>
+    <string name="editor_run_gutter_summary">Testklassen, Testmethoden (JUnit 4 und 5) und main-Funktionen (Java und Kotlin) aller Module des Projekts zeigen links neben den Zeilennummern eine Ausführen-Schaltfläche. Antippen erstellt und startet diesen Test bzw. dieses Programm.</string>
+    <string name="editor_lsp_format_unavailable">Der Sprachserver kann diese Datei nicht formatieren</string>
+    <string name="semantic_highlight_changed_rows_title">Nur geänderte Hervorhebungszeilen neu zeichnen</string>
+    <string name="semantic_highlight_changed_rows_summary">Bei neuer semantischer Hervorhebung nur die Zeilen neu zeichnen, deren Farben sich geändert haben, und gar nichts, wenn sie gleich bleiben. Ausschalten, um wie bisher jedes Mal die ganze Datei neu zu zeichnen.</string>
+    <string name="textmate_js_html_title">JavaScript und HTML mit TextMate hervorheben</string>
+    <string name="textmate_js_html_summary">.js- und .html-Dateien normaler Projekte mit der TextMate-Syntaxhervorhebung färben: modernes JavaScript sowie in HTML eingebettete Skripte und Stile. In Skriptprojekten bleibt es wie bisher. Ist TextMate aus, schlägt fehl oder läuft in eine Zeitüberschreitung, färbt die ursprüngliche Hervorhebung die Datei wie zuvor. Nach Änderung dieser Option die Datei erneut öffnen.</string>
 </resources>

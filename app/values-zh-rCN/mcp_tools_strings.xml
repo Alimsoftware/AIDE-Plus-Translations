@@ -6,7 +6,7 @@
     <string name="mcp_tools_loading">正在读取工具…</string>
     <string name="mcp_tools_server_off">本机 MCP 服务未开启，开启后按这里的设置提供工具。</string>
     <string name="mcp_tools_writes_off">开启“允许修改文件”之前，修改类工具不对外开放。</string>
-    <string name="mcp_tools_execute_note">外部客户端调用这一组工具时，默认每次先在 AIDE+ 里询问（AIDE+ 要在前台）；点按工具把它设为“自动”后不再询问。</string>
+    <string name="mcp_tools_execute_note">外部客户端调用这一组工具时，默认每次先在 AIDE+ 里询问（AIDE+ 要在前台）。在请求里点“总是允许”、把工具设为“自动”，或打开上面的“静默允许”后不再询问。</string>
     <string name="mcp_tools_group_read">只读</string>
     <string name="mcp_tools_group_write">修改文件</string>
     <string name="mcp_tools_group_execute">执行命令与外部服务</string>
@@ -17,4 +17,11 @@
     <string name="mcp_tools_empty">没有找到工具</string>
     <string name="mcp_tools_reload">重新读取</string>
     <string name="mcp_tools_writes_needed">请先在 MCP 服务设置中开启“允许修改文件”</string>
+    <string name="mcp_tools_silent">静默允许（不再询问）</string>
+    <string name="mcp_tools_silent_summary">外部客户端的调用直接执行，AIDE+ 在后台也不用切回来；单独设为“每次确认”或不开放的工具照旧。</string>
+    <string name="mcp_tools_silent_confirm">没有单独设置的工具（包括执行命令、构建与联网）都会在已连接的客户端请求时直接执行，不再弹出请求。只在信任所有持有令牌的客户端时打开。</string>
+    <string name="mcp_tools_silent_enable">打开</string>
+    <string name="mcp_tools_batch_open">向外部客户端开放所选</string>
+    <string name="mcp_tools_batch_close">不向外部客户端开放所选</string>
+    <string name="mcp_tools_batch_blocked">有 %1$d 个工具要先开启“允许修改文件”才会开放</string>
 </resources>

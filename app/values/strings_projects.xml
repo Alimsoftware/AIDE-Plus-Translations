@@ -12,7 +12,6 @@
     <string name="pj_git">Git</string>
     <string name="pj_info_branch">Branch</string>
     <string name="pj_info_remote">Remote (origin)</string>
-    <string name="pj_actions">Actions</string>
     <string name="pj_open">Open project</string>
     <string name="pj_manage">Manage project</string>
     <string name="pj_share">Share project</string>

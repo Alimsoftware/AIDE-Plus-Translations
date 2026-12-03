@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="quick_bar_title">Barra rápida</string>
+    <string name="quick_bar_subtitle">Arraste para reordenar · toque em + ou − para adicionar ou remover</string>
+    <string name="quick_bar_collapse">Recolher barra rápida</string>
+    <string name="quick_bar_expand">Mostrar barra rápida</string>
+    <string name="quick_bar_customize">Personalizar barra rápida</string>
+    <string name="quick_bar_restore_defaults">Restaurar padrões</string>
+    <string name="quick_bar_search_hint">Pesquisar ações</string>
+    <string name="quick_bar_section_shown">Na barra</string>
+    <string name="quick_bar_section_common">Ações comuns</string>
+    <string name="quick_bar_section_menu">Outros itens do menu</string>
+    <string name="quick_bar_empty">A barra está vazia. Adicione ações abaixo.</string>
+    <string name="quick_bar_no_match">Nenhuma ação correspondente</string>
+    <string name="quick_bar_drag">Arrastar para mover “%1$s”</string>
+    <string name="quick_bar_remove">Remover “%1$s”</string>
+    <string name="quick_bar_add">Adicionar “%1$s”</string>
+    <string name="quick_bar_goto_definition">Ir para a definição</string>
+    <string name="quick_bar_expand_selection">Expandir seleção</string>
+    <string name="st_cat_quick_bar">Barra rápida</string>
+    <string name="editor_quick_bar_title">Mostrar barra rápida</string>
+    <string name="editor_quick_bar_summary">Uma linha de ações comuns sob a barra de título. Recolha com a seta à direita e personalize com o último botão.</string>
+    <string name="editor_quick_bar_hide_menu_title">Ocultar do menu as ações da barra</string>
+    <string name="editor_quick_bar_hide_menu_summary">As ações da barra rápida deixam de aparecer no menu de opções. Os botões da barra de título não mudam.</string>
+    <string name="quick_bar_wrap_title">Quebrar em mais linhas</string>
+    <string name="quick_bar_wrap_summary">Desligado: uma linha, deslize para o lado para ver o resto. Ligado: as ações que não cabem passam para a linha seguinte.</string>
+</resources>

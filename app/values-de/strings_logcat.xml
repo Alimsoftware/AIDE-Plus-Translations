@@ -29,6 +29,7 @@
     <string name="logcat_ui_source_su">su (root)</string>
     <string name="logcat_ui_source_shizuku">Shizuku</string>
     <string name="logcat_ui_source_adrt">ADRT (aus AIDE+ gestartete Apps)</string>
+    <string name="logcat_ui_source_file">Protokolldatei…</string>
     <string name="logcat_ui_source_status">Quellstatus</string>
     <string name="logcat_ui_mode_automatic">Automatisch</string>
     <string name="logcat_ui_mode_manual">Manuell</string>
@@ -61,4 +62,16 @@
         <item quantity="one">%1$d Zeile kopiert</item>
         <item quantity="other">%1$d Zeilen kopiert</item>
     </plurals>
+    <!-- 工具菜单“注入日志”：改由 ADRT 送回日志，旧版加进工程的 liblog 可以移除 -->
+    <string name="project_logging_message">Aus AIDE+ gestartete Debug-Builds senden ihr Protokoll über ADRT an LogCat. Dem Projekt wird nichts hinzugefügt, Release-Builds bleiben unberührt. Nach dem Einschalten neu bauen und starten.</string>
+    <string name="project_logging_old">Dieses Projekt enthält noch das Modul liblog, das eine frühere Version dieses Befehls hinzugefügt hat. Es funktioniert weiterhin und kann entfernt werden.</string>
+    <string name="project_logging_enable">Einschalten und LogCat öffnen</string>
+    <string name="project_logging_open">LogCat öffnen</string>
+    <string name="project_logging_remove">liblog entfernen</string>
+    <string name="project_logging_remove_message">Wird wiederhergestellt oder entfernt:\n%1$s\n\nVon dir geänderte oder hinzugefügte Dateien bleiben erhalten.</string>
+    <string name="project_logging_usages">Diese Dateien verwenden noch Klassen aus liblog und lassen sich danach nicht kompilieren:\n%1$s</string>
+    <string name="project_logging_blocked">liblog wurde nicht entfernt, weil diese Skripte weitere Verweise enthalten. Entferne sie zuerst:\n%1$s</string>
+    <string name="project_logging_removed">liblog wurde aus dem Projekt entfernt.</string>
+    <string name="project_logging_kept">liblog wurde aus dem Projekt entfernt. Von dir geändert oder hinzugefügt und daher behalten:\n%1$s</string>
+    <string name="project_logging_failed">liblog konnte nicht entfernt werden: %1$s</string>
 </resources>

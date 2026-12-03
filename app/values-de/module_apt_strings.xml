@@ -7,11 +7,9 @@
     <string name="module_apt_kapt_note">kapt ist für Kotlin-Quellen vorgesehen. AIDE+ ECJ verarbeitet nur Java-Quellen; verwenden Sie KSP für Kotlin-Quellen.</string>
     <string name="module_apt_lombok">Lombok benötigt einen Compiler-Agenten, der mit ECJ auf ART nicht ausgeführt werden kann. Annotationen wie @Data bleiben wirkungslos.</string>
     <string name="module_apt_butterknife">ButterKnife benötigt interne javac-APIs und funktioniert nicht mit ECJ. Verwenden Sie stattdessen ViewBinding.</string>
-    <string name="module_apt_unconfigured">Nicht konfiguriert · Prozessor hinzufügen</string>
     <string name="module_apt_add">Prozessor hinzufügen</string>
     <string name="module_apt_arguments">Prozessorargumente (-A)</string>
     <string name="module_apt_complex">Komplexe Argumente · Skript ansehen (schreibgeschützt)</string>
-    <string name="module_apt_arguments_unconfigured">Nicht konfiguriert · Argument hinzufügen</string>
     <string name="module_apt_argument_add">Argument hinzufügen</string>
     <string name="module_apt_key">Argumentschlüssel</string>
     <string name="module_apt_value">Argumentwert</string>

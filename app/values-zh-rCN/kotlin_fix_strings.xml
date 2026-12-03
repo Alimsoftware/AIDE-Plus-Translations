@@ -9,7 +9,6 @@
     <string name="kotlin_fix_val_to_var">将 val %1$s 改为 var</string>
     <string name="kotlin_fix_safe_call">对 %1$s 使用安全调用 ?.</string>
     <string name="kotlin_fix_not_null_call">断言 %1$s 不为空（!!.）</string>
-    <string name="kotlin_fix_choose">选择修复</string>
     <string name="kotlin_compiler_check_title">用 Kotlin 编译器完整检查</string>
     <string name="kotlin_compiler_check_summary">停止输入后在后台用 Kotlin 编译器检查当前模块，显示编译器给出的全部错误与警告（需要开启 Kotlin 编译，会额外占用 CPU）</string>
     <string name="kotlin_fix_add_suspend">将 %1$s 改为 suspend 函数</string>

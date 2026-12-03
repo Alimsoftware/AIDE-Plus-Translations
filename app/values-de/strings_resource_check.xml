@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="values_resource_check_title">values-Ressourcen prüfen</string>
+    <string name="values_resource_check_summary">Beim Bearbeiten von XML-Dateien in res/values Fehler markieren, die aapt2 beim Packen ablehnt, etwa doppelte Namen, ungültige Werte und nicht maskierte Apostrophe</string>
+    <string name="rc_root_not_resources">Das Wurzelelement einer values-Datei muss &lt;resources> sein.</string>
+    <string name="rc_unbound_prefix">Das Namensraum-Präfix „%1$s“ ist nicht deklariert.</string>
+    <string name="rc_text_not_allowed">Text ist direkt in &lt;resources> nicht erlaubt.</string>
+    <string name="rc_unknown_type">Unbekannter Ressourcentyp „%1$s“.</string>
+    <string name="rc_missing_attribute">Bei &lt;%1$s> fehlt das erforderliche Attribut %2$s.</string>
+    <string name="rc_unknown_child">&lt;%1$s> ist in &lt;%2$s> nicht erlaubt.</string>
+    <string name="rc_invalid_name">Ungültiger Ressourcenname „%1$s“: Er muss mit einem Buchstaben oder Unterstrich beginnen und darf danach nur Buchstaben, Ziffern, Unterstriche, Punkte und Bindestriche enthalten.</string>
+    <string name="rc_duplicate">Doppelte Ressource %1$s/%2$s; sie ist bereits in Zeile %3$d definiert.</string>
+    <string name="rc_invalid_value">Ungültiger %2$s-Wert „%1$s“.</string>
+    <string name="rc_invalid_reference">Ungültiger Ressourcenverweis „%1$s“.</string>
+    <string name="rc_expected_reference">Eine %1$s-Ressource muss auf eine andere Ressource verweisen (z. B. @%1$s/name).</string>
+    <string name="rc_invalid_id_value">Eine id-Ressource darf nur leer sein oder auf eine andere id verweisen (@id/name).</string>
+    <string name="rc_unescaped_apostrophe">Nicht maskierter Apostroph: Stellen Sie einen Backslash davor oder setzen Sie den Text in doppelte Anführungszeichen.</string>
+    <string name="rc_invalid_unicode_escape">Ungültige Unicode-Escape-Sequenz: Es müssen vier Hexadezimalziffern folgen.</string>
+    <string name="rc_nested_xliff">&lt;xliff:g> darf nicht in einem anderen &lt;xliff:g> verschachtelt werden.</string>
+    <string name="rc_multiple_substitutions">Mehrere Platzhalter ohne Position: Verwenden Sie positionsbezogene wie %%1$s und %%2$s oder setzen Sie formatted=\"false\".</string>
+    <string name="rc_invalid_bool_attribute">Das Attribut %1$s muss true oder false sein, nicht „%2$s“.</string>
+    <string name="rc_invalid_format">Ungültiges Format „%1$s“.</string>
+    <string name="rc_invalid_quantity">Ungültige Menge „%1$s“: erlaubt sind zero, one, two, few, many und other.</string>
+    <string name="rc_duplicate_quantity">Doppelte Menge „%1$s“.</string>
+    <string name="rc_invalid_array_item">Das Array-Element „%1$s“ passt nicht zum Format des Arrays.</string>
+    <string name="rc_invalid_style_parent_type">Das parent eines Stils muss ein Stil sein, keine %1$s-Ressource.</string>
+    <string name="rc_invalid_style_parent">Ungültiges Stil-parent „%1$s“.</string>
+    <string name="rc_invalid_min_max">Ungültiger Wert „%2$s“ für %1$s: Er muss eine ganze Zahl sein.</string>
+    <string name="rc_min_max_requires_integer">Für min oder max muss das format des Attributs integer enthalten.</string>
+    <string name="rc_enum_flag_mixed">&lt;%1$s> und &lt;%2$s> dürfen nicht im selben Attribut gemischt werden.</string>
+    <string name="rc_invalid_enum_value">Ungültiger Wert „%1$s“ für &lt;%2$s>: Er muss eine ganze Zahl sein.</string>
+    <string name="rc_duplicate_symbol">Doppeltes Symbol „%1$s“.</string>
+    <string name="rc_invalid_public_id">Ungültige Ressourcen-ID „%1$s“: Sie muss wie 0x7f010000 aussehen.</string>
+    <string name="rc_ignored_in_public_group">Das Attribut %1$s ist bei &lt;public> innerhalb von &lt;public-group> nicht erlaubt.</string>
+    <string name="rc_invalid_resource_type">Ungültiger Ressourcentyp „%1$s“ in &lt;%2$s>.</string>
+</resources>

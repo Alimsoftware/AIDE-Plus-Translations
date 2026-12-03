@@ -23,9 +23,6 @@
     <string name="tm_replace_import">Ersetzen und importieren</string>
     <string name="tm_conflicts">Der vorhandene Scope oder ausgewählte Dateizuordnungen werden ersetzt. Andere Einstellungen und integrierte Assets bleiben erhalten.</string>
     <string name="tm_missing">Fehlende lokale Includes: %1$s. Sie werden nicht heruntergeladen.</string>
-    <string name="tm_enabled">Aktiviert</string>
-    <string name="tm_disabled">Deaktiviert</string>
-    <string name="tm_empty">Keine passenden Einträge</string>
     <string name="tm_details">Details</string>
     <string name="tm_remove">Externe Grammatik deinstallieren</string>
     <string name="tm_restore">Integrierte Grammatik wiederherstellen</string>

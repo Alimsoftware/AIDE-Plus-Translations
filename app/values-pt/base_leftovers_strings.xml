@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="output_console_title_program">Saída do programa</string>
+    <string name="engine_error_internal">Exceção interna no processo de análise de código.</string>
+    <string name="engine_error_out_of_memory">Memória esgotada no processo de análise de código. Verifique se o tamanho do heap da VM é suficiente.</string>
+    <string name="keystroke_default">Predefinição</string>
+    <string name="project_toast_library_added">A biblioteca foi adicionada</string>
+    <string name="project_toast_flavor_added">A variante de compilação foi adicionada</string>
+    <string name="project_choose_flavor">Escolher variante</string>
+    <string name="project_info_app">Módulo de app %1$s</string>
+    <string name="project_info_library">Biblioteca %1$s</string>
+    <string name="project_info_library_projects">Projetos de biblioteca:</string>
+    <string name="project_info_libraries">Bibliotecas:</string>
+    <string name="project_info_not_found">(NÃO ENCONTRADO) %1$s</string>
+    <string name="project_info_none">&lt;nenhuma&gt;</string>
+    <string name="project_info_javascript_home">Pasta do projeto JavaScript:</string>
+    <string name="project_info_native_executable_home">Pasta do projeto executável nativo:</string>
+</resources>

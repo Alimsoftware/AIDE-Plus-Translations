@@ -27,5 +27,4 @@
     <string name="tx_too_large">Text oder Antwort überschreitet das Limit. Anfrage verkleinern.</string>
     <string name="tx_cancelled">Übersetzung abgebrochen.</string>
     <string name="tx_open_settings">Übersetzungsdienst konfigurieren</string>
-    <string name="tx_profile_selected">Profil: %1$s</string>
 </resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="website_run_no_home">没有可以打开的首页：找不到 %1$s。</string>
+    <string name="website_run_console">控制台</string>
+    <string name="website_run_console_count">控制台（%1$d）</string>
+    <string name="website_run_console_empty">页面还没有输出。console.log、console.warn、console.error 的消息与脚本错误会显示在这里。</string>
+    <plurals name="website_run_console_dropped">
+        <item quantity="other">更早的 %1$d 条消息已丢弃。</item>
+    </plurals>
+    <string name="website_run_console_clear">清空</string>
+    <string name="website_run_console_copied">已复制控制台输出</string>
+    <string name="website_run_link_failed">没有可以打开这个链接的应用。</string>
+</resources>
